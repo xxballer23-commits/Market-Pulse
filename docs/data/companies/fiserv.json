@@ -10,10 +10,10 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zOUFkSXAwR2FLaGEzY3BNRGhSNUduQXdHZUxHMFhGWEhaZWZOQ3dRY3pRX3FPT0F2ckk3Q3JyRTB3LWtobEFaZG1DYnhtY2FLT2p1eFI0bm9TSGZSWm9vUnJB?oc=5",
    "source": "Fortune",
    "source_type": "gnews",
-   "published": "2026-11-19T14:17:58Z",
-   "relevance": 1,
-   "why": "Fiserv held its fourth-quarter 2025 earnings call, with the transcript now published.",
-   "summary_ai": "Fiserv held its fourth-quarter 2025 earnings call, with the transcript now published.",
+   "published": "2026-11-27T16:02:59Z",
+   "relevance": 2,
+   "why": "Fiserv discussed its fourth-quarter 2025 results on an earnings call. It is a payments processor, not a Wells Fargo item.",
+   "summary_ai": "Fiserv discussed its fourth-quarter 2025 results on an earnings call. It is a payments processor, not a Wells Fargo item.",
    "take": null,
    "take_kind": null,
    "partner": null,
@@ -22,7 +22,9 @@
    "low_confidence": null,
    "sections": [],
    "breaking": false,
-   "data_points": [],
+   "data_points": [
+    "Q4 2025"
+   ],
    "also": []
   }
  ]
