@@ -68,12 +68,15 @@ def _save(kind: str, body: str, items: list[dict], cites: list[dict], title_extr
     body, stats = finalize(body, allowed)
     store.write_text(f"digests/{did}.md", body)
     idx = _index()
+    prior = next((e for e in idx["entries"] if e["id"] == did), None)
     idx["entries"] = [e for e in idx["entries"] if e["id"] != did]
     entry = {"id": did, "type": kind, "product": PRODUCT[kind], "date": date, "title": title,
              "file": f"digests/{did}.md", "generated": config.iso(config.now_utc()),
              "item_count": len(items), "high_signal": sum(1 for i in items if i.get("relevance", 0) >= 4),
              "item_ids": [i["id"] for i in items][:200], "curator": curator(), "status": "draft",
              "cut": "internal", **stats, **(extra or {})}
+    if prior and prior.get("status") == "reviewed":
+        entry["regenerated_after_review"] = True  # content changed, so it needs a fresh review
     idx["entries"].insert(0, entry)
     idx["entries"].sort(key=lambda e: e["generated"], reverse=True)
     store.write_json(INDEX, idx)
@@ -129,8 +132,20 @@ def _week_items(days: int = 7, min_rel: int = 3) -> list[dict]:
 
 # ---------- Luxury Trends Briefing ----------
 
-def monday(refresh_living: bool = True) -> dict | None:
+def _already(kind: str) -> dict | None:
+    did = f"{config.now_local().strftime('%Y-%m-%d')}-{kind}"
+    return next((e for e in _index()["entries"] if e["id"] == did), None)
+
+
+def monday(refresh_living: bool = True, force: bool = False) -> dict | None:
     s = config.settings()
+    done = _already("monday")
+    if done and not force:
+        # Late or duplicate scheduled runs must not overwrite (or un-approve) this morning's edition.
+        print(f"[digest] {done['id']} already published, skipping")
+        if not _already("radar"):
+            radar()
+        return done
     if refresh_living:
         living.run_weekly()
     items = _week_items()
@@ -266,8 +281,12 @@ def radar_update() -> dict | None:
 
 # ---------- Week in Review ----------
 
-def friday() -> dict:
+def friday(force: bool = False) -> dict:
     s = config.settings()
+    done = _already("friday")
+    if done and not force:
+        print(f"[digest] {done['id']} already published, skipping")
+        return done
     n = config.now_local()
     monday_start = (n - timedelta(days=n.weekday())).replace(hour=0, minute=0, second=0, microsecond=0)
     items = [i for i in _week_items() if store.parse_ts(i["published"]) >= monday_start]

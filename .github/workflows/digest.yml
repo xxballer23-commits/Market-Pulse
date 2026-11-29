@@ -3,8 +3,8 @@ name: Digest
 # Fri 5:50pm ET: Week in Review.
 on:
   schedule:
-    - cron: "40 11 * * 1-5"
-    - cron: "50 22 * * 5"
+    - cron: "47 10 * * 1-5"
+    - cron: "17 22 * * 5"
   workflow_dispatch:
     inputs:
       kind:
@@ -45,7 +45,7 @@ jobs:
           if [ "${{ github.event_name }}" = "push" ] && [ -f .github/triggers/digest ]; then
             kind=$(head -c 20 .github/triggers/digest | tr -cd 'a-z' )
           fi
-          if [ "$SCHED" = "50 22 * * 5" ]; then kind=friday; fi
+          if [ "$SCHED" = "17 22 * * 5" ]; then kind=friday; fi
           case "$kind" in auto|daily|monday|friday) ;; *) echo "bad kind"; exit 1;; esac
           echo "kind=$kind" >> "$GITHUB_OUTPUT"
       - name: Write digest

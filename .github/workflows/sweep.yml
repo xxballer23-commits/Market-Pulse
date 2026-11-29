@@ -2,7 +2,7 @@ name: Sweep
 # 6am, 12pm, 5pm Eastern (standard time). GitHub cron is UTC; during daylight time these land an hour later.
 on:
   schedule:
-    - cron: "0 11,17,22 * * *"
+    - cron: "23 10,16,21 * * *"
   workflow_dispatch: {}
   # Editing this file also starts a sweep (lets a commit trigger a run).
   push:
@@ -49,7 +49,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY || secrets.CLAUDE_API_KEY }}
         run: |
           kind=$(head -c 20 .github/triggers/sweep 2>/dev/null | tr -cd 'a-z')
-          case "$kind" in daily|monday|friday|briefing) python -m pulse digest "$kind";; *) echo "sweep only";; esac
+          case "$kind" in auto|daily|monday|friday|briefing) python -m pulse digest "$kind";; *) echo "sweep only";; esac
       - name: Commit digest
         if: always() && github.event_name == 'push'
         run: |
