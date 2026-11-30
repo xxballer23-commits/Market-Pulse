@@ -45,12 +45,12 @@
    "benefit": "Qantas and Cathay Pacific transfer partners",
    "partner": "Qantas and Cathay Pacific",
    "category": "travel",
-   "status": "announced",
+   "status": "live",
    "announced": "2026-11-19",
-   "note": "Take: widens Chase's Oneworld and Asia-Pacific transfer set. Worth checking our own airline transfer coverage for gaps.",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWFBzekwyUF9WY0QtNXlzcTE4Tm5hMmczTmhPdjVwVU85YXJIand3ZFo0blV3YnhGRmRuejFUYVJ2RTctSEVrNVNUYWJqaDJDN2ZSNERCQUY0dmJfQ3U0VU9ka3hqc0tNQ2YxeEUyZDRyVFRoRkl6R0UzTFdiQXpKc9IBhgFBVV95cUxQSHJfQmJ3WXV6MjAxYkVoeF9XU0JyRVF0SjJ5dGJqQTlOQ0xZX3pSeUJJVEdYNzcwZ0ZBeDVMU2RlLUoxbkZSTUtvRmUyNHhUNTRMb1VGMDVoQ09kYTFuTlFqZnZTNVB4ZUprVGIzVmxZa3V1bk1GcG90TnNoc2tWRDBCaGdIdw?oc=5",
+   "note": "Cathay joined Ultimate Rewards, then raised partner award prices by 20% on some routes and ended companion ticket awards about a week later. Recheck value before pitching.",
+   "url": "https://www.doctorofcredit.com/chase-sapphire-reserve-spend-250-on-simplisafe-get-250-back/",
    "added": "2026-11-23",
-   "updated": "2026-11-23"
+   "updated": "2026-11-30"
   },
   {
    "issuer": "Chase",
@@ -123,12 +123,12 @@
    "benefit": "GigSky eSIM data (5GB/15 days)",
    "partner": "GigSky",
    "category": "travel",
-   "status": "ended",
+   "status": "live",
    "announced": "2026-11-21",
-   "note": "Confirmed the benefit may end 11/30/26 (the 125+ country GigSky addition is a separate report). Cardholders can reportedly claim now and activate within 365 days.",
-   "url": "https://frequentmiler.com/us-bank-altitude-connect-gigsky-benefit-may-end-11-30-26/",
+   "note": "New item shows the benefit as live, giving a 1 GB/15-day plan in 125+ countries. This conflicts with the tracker's 'ended' status and the 5GB figure; plan size and status need verification.",
+   "url": "https://www.doctorofcredit.com/u-s-bank-adding-new-benefits-to-altitude-connect-card-with-gigsky-mobile-data-in-125-countries/",
    "added": "2026-11-23",
-   "updated": "2026-11-23"
+   "updated": "2026-11-30"
   },
   {
    "issuer": "Bilt",
@@ -220,7 +220,111 @@
    "url": "https://www.doctorofcredit.com/amex-offers-platinum-walmart-com-20-off-60-2x-or-25-back-up-to-25/",
    "added": "2026-11-23",
    "updated": "2026-11-23"
+  },
+  {
+   "issuer": "American Express",
+   "card": "Business Platinum and Business Gold",
+   "benefit": "Up to $300/yr ChatGPT Business credit (single seat now eligible)",
+   "partner": "OpenAI",
+   "category": "other",
+   "status": "live",
+   "announced": "2026-11-25",
+   "note": "Single-seat purchases ($25/mo) let solo operators use the full credit. Take: a software/AI credit template Wells Fargo could counter on small-business cards.",
+   "url": "https://www.doctorofcredit.com/chatgpt-business-now-allows-one-seat-25-month-covered-by-amex-credit/",
+   "added": "2026-11-30",
+   "updated": "2026-11-30"
+  },
+  {
+   "issuer": "Citi",
+   "card": "Citigold",
+   "benefit": "Annual subscription benefit ($200/$400): ChatGPT replaces Spotify and Hulu",
+   "partner": "OpenAI",
+   "category": "entertainment",
+   "status": "announced",
+   "announced": "2026-11-24",
+   "note": "Change to the $200/$400 subscription benefit. Take: AI tools are becoming subscription-credit currency for affluent clients; review our own subscription mix.",
+   "url": "https://www.doctorofcredit.com/citigold-making-changes-to-200-400-annual-subscription-benefit-spotify-hulu-to-be-removed-chatgpt-added/",
+   "added": "2026-11-30",
+   "updated": "2026-11-30"
+  },
+  {
+   "issuer": "Chase",
+   "card": "Sapphire cards (access terms by tier to be confirmed)",
+   "benefit": "Chase Sapphire Lounges (Chase-owned)",
+   "partner": null,
+   "category": "lounge",
+   "status": "live",
+   "announced": "2026-11-25",
+   "note": "Chase is opening its own Sapphire Lounges; check tier access terms. Take: owned lounges raise the bar against Amex Centurion and weigh on any third-party lounge pitch.",
+   "url": "https://thepointsguy.com/credit-cards/chase-sapphire-airport-lounge/",
+   "added": "2026-11-30",
+   "updated": "2026-11-30"
+  },
+  {
+   "issuer": "Citi",
+   "card": "Premier Card",
+   "benefit": "Airport lounge access added",
+   "partner": null,
+   "category": "lounge",
+   "status": "announced",
+   "announced": "2026-11-24",
+   "note": "Lounge network and eligibility terms not confirmed in the source. Take: pushes lounge access down to mid-tier travel cards.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU0hpVG4yMlNwSWV5WEhwaUFNT0Q1ZHFyZGtBU1ZWMVJKOTFuMURwRHBCVUZhOWxEb0tyLWgzMVFFWVNpYm1UcXFoVlF2VlBaSXJqaFMyT1pOWlFidW0ybk5USTdrT2lLTnFEVTJzMTR3TjNyX0MtdkN1emdydmxCWDBZRktZLUF6R24zM0VzTWhnQQ?oc=5",
+   "added": "2026-11-30",
+   "updated": "2026-11-30"
+  },
+  {
+   "issuer": "Capital One",
+   "card": "Venture",
+   "benefit": "Welcome offer: 75K miles + $300 credit after $4,000 spend in 3 months",
+   "partner": null,
+   "category": "credit",
+   "status": "live",
+   "announced": "2026-11-23",
+   "note": "Eligibility and end date not stated. Take: pairing a travel credit with the bonus is the acquisition benchmark to compare against.",
+   "url": "https://onemileatatime.com/reviews/credit-cards/capital-one/capital-one-venture-card-bonus/",
+   "added": "2026-11-30",
+   "updated": "2026-11-30"
+  },
+  {
+   "issuer": "Citi",
+   "card": "Strata Elite",
+   "benefit": "Welcome offer: 75K ThankYou points after $6,000 spend in 3 months",
+   "partner": null,
+   "category": "other",
+   "status": "live",
+   "announced": "2026-11-29",
+   "note": "Benchmark for premium welcome offers.",
+   "url": "https://onemileatatime.com/reviews/credit-cards/citi/citi-strata-elite-card-bonus/",
+   "added": "2026-11-30",
+   "updated": "2026-11-30"
+  },
+  {
+   "issuer": "Barclays",
+   "card": "Mastercard Luxury Black Card",
+   "benefit": "75,000 point welcome bonus after $5,000 spend",
+   "partner": "Mastercard",
+   "category": "other",
+   "status": "live",
+   "announced": "2026-11-24",
+   "note": "Offer ends 11/30/2026; future terms unclear. Take: ultra-premium acquisition benchmark.",
+   "url": "https://www.doctorofcredit.com/barclays-luxury-card-black-card-offering-75000-point-bonus/",
+   "added": "2026-11-30",
+   "updated": "2026-11-30"
+  },
+  {
+   "issuer": "Chase",
+   "card": "Sapphire Reserve (targeted, also Sapphire Preferred)",
+   "benefit": "SimpliSafe offer: $250 back on $250+ spend ($150 on Preferred)",
+   "partner": "SimpliSafe",
+   "category": "retail",
+   "status": "live",
+   "announced": "2026-11-30",
+   "note": "Targeted, eligibility unknown. Take: shows premium card-linked offers with home security brands.",
+   "url": "https://www.doctorofcredit.com/chase-sapphire-reserve-spend-250-on-simplisafe-get-250-back/",
+   "added": "2026-11-30",
+   "updated": "2026-11-30"
   }
  ],
- "updated": "2026-11-23T22:54:55Z"
+ "updated": "2026-11-30T10:54:27Z"
 }

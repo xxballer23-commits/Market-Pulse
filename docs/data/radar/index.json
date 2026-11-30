@@ -1,6 +1,80 @@
 {
  "entries": [
   {
+   "digest_id": "2026-11-30-radar",
+   "kind": "weekly",
+   "date": "2026-11-30",
+   "generated": "2026-11-30T10:57:25Z",
+   "intro": "A thin week for true new-partner sourcing, but a few credible plays: Rove is building a serious loyalty currency, Klarna is scaling pay-over-time rails, and concierge-led villa access and card-credit software perks are worth a look.",
+   "items": [
+    {
+     "company": "Rove",
+     "what": "Travel rewards platform with its own points currency, travel portal, dining program and a growing list of transfer partners.",
+     "signal": "Launched an elite status program with up to every third hotel night free, shopping bonuses and bigger transfer bonuses, plus personalized offers.",
+     "why_fit": "Fast-moving rewards player already adding transfer partners, so it could be an early-mover partner for premium cardholders before rivals lock it up.",
+     "angle": "Transfer partner or co-marketed hotel and dining perk for premium cardholders.",
+     "partner_type": "loyalty",
+     "item_id": "6761e29d3a35",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtZEhLX21WSUZ6NVhWZDJwOEhGZnYyUTRPa05XMjJGWjk0NzM1SEdBdDRodlRfbU03NHoxN2JHdzVZSWVfUWdkWl9kQXNhWE5HLXRvU0RCUnlFbTA?oc=5",
+     "source": "The Points Guy",
+     "published": "2026-11-23T11:06:23Z",
+     "relevance": 4
+    },
+    {
+     "company": "Klarna",
+     "what": "Pay-over-time fintech that is widening distribution through Visa and major retailers.",
+     "signal": "Expanded its Visa partnership to offer flexible payment options across four major markets, and deepened its Wayfair tie-up in the US and Canada.",
+     "why_fit": "Block data shows affluent shoppers are using BNPL, so installment features are no longer a low-income-only product.",
+     "angle": "Klarna-powered pay-over-time option embedded on premium cards, subject to how rate-cap talk plays out.",
+     "partner_type": "fintech",
+     "item_id": "0953be61cc1a",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWlVRdURXS2FmRTZ1UEtHSFlxZFZPcHY2cGlqYVNyNE5CX292NGlHN3AtRlM1cm5aa05TRUZUWGp1dmlfTENkTEhveGZrU3JWMVJvYndMVU5wSm04OERCN1lpVUUtOW5pMmZuYThmbTFTUmdQRmdBODFfa1RwRkdTT1dIeUZWemlRWkgtTnFoWW10V0NLbUttLXp6ZE1jSWIzYUY2NA?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-11-23T15:01:46Z",
+     "relevance": 4
+    },
+    {
+     "company": "OpenAI (ChatGPT Business)",
+     "what": "AI software subscription now purchasable as a single seat at $25 a month.",
+     "signal": "Amex Business Platinum and Gold added up to $300 a year in ChatGPT Business credits, and Citigold is swapping Spotify and Hulu for ChatGPT in its subscription benefit.",
+     "why_fit": "Two issuers moved on the same partner in one week, showing AI tools are becoming premium subscription currency for business and affluent cardholders.",
+     "angle": "AI or software subscription credit for business and private-client cards, with the same single-seat design.",
+     "partner_type": "other",
+     "item_id": "ae1d0dbbf161",
+     "url": "https://www.doctorofcredit.com/chatgpt-business-now-allows-one-seat-25-month-covered-by-amex-credit/",
+     "source": "Doctor of Credit",
+     "published": "2026-11-25T13:46:45Z",
+     "relevance": 4
+    },
+    {
+     "company": "Eugenes",
+     "what": "Travel company, founded by a former Four Seasons executive, offering access to top Greek villas with concierge service.",
+     "signal": "Robb Report profiled its insider access to villas not bookable elsewhere.",
+     "why_fit": "Concierge-led, invite-style inventory matches what UHNW travelers value and is hard for competitors to replicate.",
+     "angle": "Villa access and concierge booking benefit for top-tier cardholders.",
+     "partner_type": "concierge",
+     "item_id": "63168ccb7318",
+     "url": "https://robbreport.com/travel/luxury-travel/new-villa-company-greece-the-eugenes-exclusive-properties-1238861425/",
+     "source": "Robb Report",
+     "published": "2026-11-29T16:00:00Z",
+     "relevance": 3
+    },
+    {
+     "company": "Plaza Premium Lounge",
+     "what": "Paid lounge operator with locations across airports.",
+     "signal": "Opened a Sydney Airport Terminal 2 lounge with access priced at $29.",
+     "why_fit": "Lounge access is tightening elsewhere (Priority Pass fee and plan changes from January 6, 2027, and a 10-visit cap at Mitsubishi UFJ NICOS), which opens room for alternative lounge networks.",
+     "angle": "Complementary lounge network or discounted access for cardholders where Priority Pass is capped.",
+     "partner_type": "lounge",
+     "item_id": "ea8d49246e6f",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEZTh1TmJWUWVHcDVsaGt0UjZLdHZlQ2FHcXZXM2lyOG8tY29FUVI3QnpyaTg1Ukd5Y3FERTN5bkxiWkRwMXRIVzI3QVFmOVYwNy0wT3ZtOGxNdUZpWXJ3U2NOaFRKV2JHOEpUNHpyVlJvOG9UUWtDcGR3?oc=5",
+     "source": "Flight Hacks",
+     "published": "2026-11-29T13:00:00Z",
+     "relevance": 3
+    }
+   ]
+  },
+  {
    "digest_id": "2026-11-26-radar_update",
    "kind": "update",
    "date": "2026-11-26",

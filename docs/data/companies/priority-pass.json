@@ -1,7 +1,24 @@
 {
  "name": "Priority Pass",
  "slug": "priority-pass",
- "watch": null,
+ "watch": {
+  "name": "Priority Pass",
+  "slug": "priority-pass",
+  "category": "lounge",
+  "what": "Global airport lounge access network used by many issuers as a card benefit.",
+  "why_fit": "Core lounge-access supplier for premium cards, and its terms directly shape lounge benefit costs and design.",
+  "status": "emerging",
+  "added": "2026-11-30",
+  "updated": "2026-11-30",
+  "history": [
+   {
+    "date": "2026-11-30",
+    "status": "emerging",
+    "note": "Plans fee increases and plan revisions effective January 6, 2027. Also expanding lounge access for CTBC Bank's Marriott Bonvoy cardholders in Taiwan and capping free visits for Mitsubishi UFJ NICOS cardholders at 10.",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13RHRPV3A4a2hOdlhMaHBvcTZsMjhkYkctdXRiYkY2TFpMTmRFYW1FTVpkMTJITGdYWktscG0xYm1LcFBaRmJqZlF4bWgtbXJRWHU1TQ?oc=5"
+   }
+  ]
+ },
  "vets": [],
  "items": [
   {

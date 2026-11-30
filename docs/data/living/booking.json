@@ -1,92 +1,92 @@
 {
- "updated": "2026-11-23T22:55:26Z",
+ "updated": "2026-11-30T10:55:01Z",
  "entries": [
+  {
+   "name": "Sofitel Rio de Janeiro Ipanema",
+   "type": "hotel",
+   "location": "Ipanema, Rio de Janeiro, Brazil",
+   "window": "Opens December 1, 2026. Reservations are available through Sofitel's official website. 170 rooms and suites, a rooftop infinity pool and five dining venues including Lasai (two Michelin stars). It is Sofitel's first flagship in Latin America.",
+   "next_open": null,
+   "event_date": "2026-12-01",
+   "cadence": null,
+   "url": "https://press.accor.com/sofitel-unveils-a-new-front-beach-property-sofitel-rio-de-janeiro-ipanema-where-french-zest-meets-rios-carioca/?lang=eng",
+   "note": "No fixed starting rate was published in the sources found. The 21st floor Club Millésime lounge is reserved for club room guests and top Accor loyalty tiers. It is a renovated building, not a new build."
+  },
   {
    "name": "Art Basel Miami Beach",
    "type": "event",
    "location": "Miami Beach, FL",
-   "window": "Public days run December 4 to 6, 11am to 6pm, at the Miami Beach Convention Center. Tickets are sold online only through Art Basel's official shop, with limited availability. December 2 and 3 are invitation only VIP days.",
+   "window": "Public days run December 4 to 6, 11am to 6pm, at the Miami Beach Convention Center. Tickets are sold online through Art Basel's shop and availability is limited. December 2 and 3 are invitation only VIP preview days.",
    "next_open": null,
    "event_date": "2026-12-04",
    "cadence": null,
    "url": "https://www.artbasel.com/miami-beach/buy-tickets",
-   "note": "Listed prices: day ticket $92, First Access $105 (11am entry), weekend $170, Art Basel plus Design Miami combo $132. Art Basel says tickets are exclusively online, so skip third-party listings."
+   "note": "Listed prices: day ticket $92 (entry from noon by time slot), First Access $105 (11am entry), weekend $170, Art Basel plus Design Miami combo $132. A roundup lists Premium Passes from $1,250 that include the December 3 Vernissage. Buy only through Art Basel's own shop."
   },
   {
-   "name": "Six Senses The Palm, Dubai",
+   "name": "Park Hyatt Riviera Maya",
    "type": "hotel",
-   "location": "Palm Jumeirah, Dubai, UAE",
-   "window": "Opened November 23, 2026, and reservations are open. The resort has 61 suites and 172 private residences on the West Crescent, and a 5,500 sq m spa and longevity clinic.",
-   "next_open": null,
-   "event_date": "2026-11-23",
-   "cadence": null,
-   "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/six-senses-the-palm-dubai-opens-on-palm-jumeirah",
-   "note": "First Six Senses in the UAE, part of IHG. A launch package called Discover Six Senses The Palm is on offer, but no rates were published in the sources found."
-  },
-  {
-   "name": "Park Hyatt Riviera Maya Cancun",
-   "type": "hotel",
-   "location": "Riviera Maya, Mexico",
-   "window": "Reservations are open. It is Park Hyatt's first all-inclusive, with 148 rooms and suites in the AMAI enclave between Cancun and Puerto Morelos.",
+   "location": "Between Cancun and Puerto Morelos, Mexico",
+   "window": "Opens December 3, 2026 and is bookable now. Park Hyatt's first all-inclusive, with 148 rooms and suites, seven restaurants and bars, and all dining served à la carte.",
    "next_open": null,
    "event_date": "2026-12-03",
    "cadence": null,
-   "url": "https://larevuedeshotels.com/en/park-hyatt-riviera-maya-first-all-inclusive-opening-2026",
-   "note": "Sources conflict on the opening date: December 3, 2026 (La Revue des Hotels, The Opening List) versus January 8, 2027 (Caribbean Journal). Confirm the first bookable date on hyatt.com. One source cites opening offers from about $1,105 per night for two (checked October 5)."
+   "url": "https://theopeninglist.com/hotel/park-hyatt-riviera-maya",
+   "note": "The date conflict is resolved: multiple sources now confirm December 3 (the earlier January 8 date is outdated). One source cites an opening offer from about $1,105 per night for two, checked October 5, and another source says early guests may see opening kinks, so late winter or spring 2027 may suit those wanting a polished stay."
   },
   {
    "name": "Carbone",
    "type": "restaurant",
    "location": "New York, NY",
-   "window": "Tables are released on Resy 30 days ahead at 10am. Release day is the best shot. Lunch is a softer target (Tuesday to Sunday, 11:30am to 2pm, per the restaurant's site as cited by one roundup).",
+   "window": "Tables release on Resy 30 days ahead at 10am. Carbone also takes requests by email. Prime weekend slots go within minutes of the drop.",
    "next_open": null,
    "event_date": null,
    "cadence": "30 days out at 10am ET (Resy)",
    "url": "https://happy-hour.nyc/deals/hardest-reservations-nyc",
-   "note": "Older guides say 7 days out, but the current roundup citing The Infatuation (October 2026) says 30 days at 10am. Treat 30 days as current."
+   "note": "Cadence confirmed by several sources (Infatuation, Besteatsnyc, Reservationfinder)."
   },
   {
    "name": "Torrisi Bar & Restaurant",
    "type": "restaurant",
    "location": "New York, NY",
-   "window": "Tables are released online 30 days ahead at 10am. Walk-in waits can run very long (a four hour quote was reported), and lunch is easier to book.",
+   "window": "The dining room books on Resy 30 days ahead at 10am, for parties of up to six. The bar has 12 seats for parties of one or two.",
    "next_open": null,
    "event_date": null,
-   "cadence": "30 days out at 10am ET (online)",
-   "url": "https://www.theinfatuation.com/new-york/guides/toughest-restaurant-reservations-nyc",
-   "note": "Try lunch if dinner is gone."
+   "cadence": "30 days out at 10am ET (Resy)",
+   "url": "https://besteatsnyc.com/nyc-restaurant-reservation-release-times/",
+   "note": "Try lunch or the bar if dinner is gone."
   },
   {
    "name": "4 Charles Prime Rib",
    "type": "restaurant",
    "location": "New York, NY",
-   "window": "Tables are released on Resy 21 days ahead at 9am. Diners already verified in the restaurant's system get priority.",
+   "window": "Tables release on Resy 21 days ahead at 9am. Diners already verified in the restaurant's system get priority.",
    "next_open": null,
    "event_date": null,
    "cadence": "21 days out at 9am ET (Resy)",
-   "url": "https://www.theinfatuation.com/new-york/guides/toughest-restaurant-reservations-nyc",
-   "note": "Verification comes from dining there and asking to be added to the list. This is a relationship lever. Holiday season demand is high, and a recent roundup says tables vanish within seconds."
+   "url": "https://snagres.com/guides/hardest-reservations-nyc",
+   "note": "One tracker lists it as ranked hardest (0% availability). One verification site shows 20 days, but most sources say 21. Verification comes from dining there and asking to be added. This is a relationship lever."
   },
   {
    "name": "Tatiana",
    "type": "restaurant",
    "location": "New York, NY",
-   "window": "New tables drop on Resy 28 days ahead at noon.",
+   "window": "New tables drop on Resy 28 days ahead at noon. There is a six seat bar and a no show list.",
    "next_open": null,
    "event_date": null,
    "cadence": "28 days out at 12pm ET (Resy)",
-   "url": "https://diningout.com/new-york/nycs-impossible-reservations/",
-   "note": "Confirmed again by multiple roundups, including Restomojo and Tasting Table. If dinner is gone, a source suggests showing up before the 5pm opening."
+   "url": "https://besteatsnyc.com/nyc-restaurant-reservation-release-times/",
+   "note": "Confirmed again in a November 2026 cheat sheet and other roundups."
   },
   {
    "name": "The Four Horsemen",
    "type": "restaurant",
    "location": "New York, NY",
-   "window": "Tables are released online 30 days ahead at 7am and usually go right away.",
+   "window": "Tables release 30 days ahead at 7am and usually go right away. Lunch is easier than dinner.",
    "next_open": null,
    "event_date": null,
-   "cadence": "30 days out at 7am ET (online)",
-   "url": "https://www.theinfatuation.com/new-york/guides/toughest-restaurant-reservations-nyc",
+   "cadence": "30 days out at 7am ET",
+   "url": "https://restomojo.com/restaurants/new-york",
    "note": "The early release time catches people out."
   },
   {
@@ -120,7 +120,7 @@
    "event_date": null,
    "cadence": "30 days out at 9am ET (OpenTable only)",
    "url": "https://happy-hour.nyc/deals/hardest-reservations-nyc",
-   "note": "From the Don Angie chefs. Its window is much longer than Don Angie's seven days."
+   "note": "From the Don Angie chefs. Not re-verified this run."
   },
   {
    "name": "Four Kings",
@@ -131,7 +131,7 @@
    "event_date": null,
    "cadence": "21 days out at 12pm PT (OpenTable)",
    "url": "https://restomojo.com/blog/hardest-reservations-san-francisco-2026",
-   "note": "Not re-verified this run. Check the release time after daylight saving changes. Cancellations and a limited counter line are the backup."
+   "note": "Not re-verified this run. Cancellations and a limited counter line are the backup."
   },
   {
    "name": "State Bird Provisions",
@@ -175,7 +175,7 @@
    "event_date": "2027-02-01",
    "cadence": null,
    "url": "https://ca.news.yahoo.com/hotels-europe-2027-most-anticipated-060039241.html",
-   "note": "A new London luxury address for Auberge. Check Auberge's own site for current availability."
+   "note": "Not re-verified this run. Check Auberge's own site for current availability."
   },
   {
    "name": "Super Bowl LXI",
@@ -186,7 +186,7 @@
    "event_date": "2027-02-14",
    "cadence": null,
    "url": "https://www.nfl.com/news/on-location-super-bowl-lxi-hospitality-packages",
-   "note": "On The Fifty sold out in presales, and On Location's own site now shows its Elite tier as sold out. Studio 61 concerts run Feb 12 to 13 at the Hollywood Palladium. Earlier price points (resale from $5,356, packages from $7,350 per person) date from a November 5 check, so verify."
+   "note": "Package tiers seen include Touchdown Club, Champions Club Premier, Club 67 and On the Fifty, plus Studio 61 weekend access passes. One On Location listing shows Touchdown Club from $6,615 and On the Fifty from $45,000. Earlier notes said On The Fifty sold out in presales, so check live availability. Verify all prices."
   },
   {
    "name": "Omni Pontoque Resort at Punta de Mita",
@@ -197,7 +197,7 @@
    "event_date": "2027-03-02",
    "cadence": null,
    "url": "https://hotel-online.com/news/omni-pontoque-resort-at-punta-de-mita-appoints-oscar-rito-as-executive-chef",
-   "note": "Five dining venues are planned."
+   "note": "Five dining venues are planned. Not re-verified this run."
   },
   {
    "name": "Park Hyatt Mexico City Polanco",
@@ -208,7 +208,7 @@
    "event_date": "2027-04-01",
    "cadence": null,
    "url": "https://notanatlas.com/new-hotels-opening/",
-   "note": "Rosewood Mexico City is also listed as a 2027 Polanco opening, so the area gets two new luxury hotels."
+   "note": "Rosewood Mexico City is also listed as a 2027 Polanco opening. Not re-verified this run."
   },
   {
    "name": "F1 Japanese Grand Prix 2027",
@@ -230,7 +230,7 @@
    "event_date": "2027-04-30",
    "cadence": null,
    "url": "https://f1miamigp.com/news/press-release/tickets-on-sale-2027/",
-   "note": "Race weekend is April 30 to May 2. The promoter says the first five editions all sold out."
+   "note": "Race weekend is April 30 to May 2. The promoter says the first five editions all sold out. Not re-verified this run."
   },
   {
    "name": "F1 Monaco Grand Prix 2027",
@@ -252,7 +252,7 @@
    "event_date": "2027-06-15",
    "cadence": null,
    "url": "https://www.sportonspec.co.uk/event/horse-racing-royal-ascot/",
-   "note": "Ticket plus luxury hotel bundles are being sold from £159pp (per The Sun). Royal Enclosure access is priced on application in one price guide. Confirm 2027 prices with Ascot."
+   "note": "Confirm 2027 prices with Ascot. Not re-verified this run."
   },
   {
    "name": "F1 British Grand Prix 2027",
@@ -263,7 +263,7 @@
    "event_date": "2027-07-02",
    "cadence": null,
    "url": "https://ticketing.formula1.com/great-britain/",
-   "note": "Race weekend is July 2 to 4. General sale opened September 24. Hospitality sold out for the 2026 race, per Motor Sport."
+   "note": "Race weekend is July 2 to 4. General sale opened September 24. Not re-verified this run."
   },
   {
    "name": "F1 United States Grand Prix 2027",
@@ -274,7 +274,7 @@
    "event_date": "2027-10-22",
    "cadence": null,
    "url": "https://circuitoftheamericas.com/event/f1/tickets/",
-   "note": "Race weekend is October 22 to 24."
+   "note": "Race weekend is October 22 to 24. Not re-verified this run."
   },
   {
    "name": "F1 Las Vegas Grand Prix 2027",
@@ -285,7 +285,7 @@
    "event_date": "2027-11-18",
    "cadence": null,
    "url": "https://www.f1lasvegasgp.com/",
-   "note": "Race weekend is November 18 to 20. Placing a deposit is the earliest way in. Grand Prix Plaza reopens January 8, 2027."
+   "note": "Race weekend is November 18 to 20. Placing a deposit is the earliest way in. Grand Prix Plaza reopens January 8, 2027. Not re-verified this run."
   },
   {
    "name": "F1 Abu Dhabi Grand Prix 2027",
@@ -296,7 +296,7 @@
    "event_date": "2027-12-10",
    "cadence": null,
    "url": "https://ticketing.formula1.com/abu-dhabi/",
-   "note": "Season finale held at sunset into floodlights. Availability varies by channel, so confirm which package tiers are live."
+   "note": "Availability varies by channel, so confirm which package tiers are live. Not re-verified this run."
   }
  ]
 }

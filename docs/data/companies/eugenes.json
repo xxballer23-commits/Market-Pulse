@@ -1,7 +1,24 @@
 {
  "name": "Eugenes",
  "slug": "eugenes",
- "watch": null,
+ "watch": {
+  "name": "Eugenes",
+  "slug": "eugenes",
+  "category": "travel",
+  "what": "Travel company founded by a former Four Seasons executive, offering access to top Greek villas with concierge service.",
+  "why_fit": "Concierge-led villa access suits HNW and UHNW travel benefits that cardholders cannot book elsewhere.",
+  "status": "emerging",
+  "added": "2026-11-30",
+  "updated": "2026-11-30",
+  "history": [
+   {
+    "date": "2026-11-30",
+    "status": "emerging",
+    "note": "Profiled by Robb Report for insider access to Greek villas that cannot be booked anywhere else.",
+    "url": "https://robbreport.com/travel/luxury-travel/new-villa-company-greece-the-eugenes-exclusive-properties-1238861425/"
+   }
+  ]
+ },
  "vets": [],
  "items": [
   {

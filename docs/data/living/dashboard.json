@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23T22:55:46Z",
+ "updated": "2026-11-30T10:55:10Z",
  "indicators": [
   {
    "id": "citi_luxury_spend",
@@ -67,6 +67,15 @@
      "note": "Week of Nov 9 to Nov 15. Down from 45 the prior week, which was the highest tally since 2021.",
      "url": "https://therealdeal.com/new-york/2026/11/16/uptown-sponsor-units-top-manhattan-luxury-contracts/",
      "added": "2026-11-20"
+    },
+    {
+     "period": "2026-W47",
+     "date": "2026-11-22",
+     "value": 28.0,
+     "display": "28 contracts",
+     "note": "Week of Nov 16 to Nov 22. Down from 34 the prior week. Priciest deal was the 176 Perry Street condo asking $28.8M.",
+     "url": "https://therealdeal.com/new-york/2026/11/23/hugh-jackman-inks-deal-to-sell-wv-triplex-asking-29m/",
+     "added": "2026-11-30"
     }
    ],
    "group": "real_estate"

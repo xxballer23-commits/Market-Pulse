@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23T22:56:08Z",
+ "updated": "2026-11-30T10:55:31Z",
  "entries": [
   {
    "date": "2026-11-30",
@@ -58,6 +58,14 @@
    "confirmed": true
   },
   {
+   "date": "2027-01-04",
+   "title": "CES 2027 media days begin (Jan 4-5, Mandalay Bay); exhibits run Jan 6-9 at Las Vegas Convention Center. Consumer tech and payments partnership announcements often land here",
+   "type": "event",
+   "company": null,
+   "url": "https://www.cta.tech/events/ces-2027/",
+   "confirmed": true
+  },
+  {
    "date": "2027-01-14",
    "title": "JPMorgan Chase Q4 2026 earnings (call 8:30am ET). Just outside the 6-week window, listed as the first big-bank report",
    "type": "earnings",
@@ -90,19 +98,19 @@
    "confirmed": true
   },
   {
-   "date": "2027-01-22",
-   "title": "American Express Q4 2026 earnings (aggregator-projected date; other aggregators show Jan 29, so treat as unconfirmed). Outside the 6-week window",
+   "date": "2027-01-21",
+   "title": "Capital One Q4 2026 earnings (estimated; sources split between Jan 19, Jan 21 and Jan 26, no company confirmation found). Outside the 6-week window",
    "type": "earnings",
-   "company": "American Express",
-   "url": "https://www.investing.com/equities/american-express-earnings",
+   "company": "Capital One",
+   "url": "https://quartr.com/companies/capital-one-financial-corporation_4980",
    "confirmed": false
   },
   {
-   "date": "2027-01-26",
-   "title": "Capital One Q4 2026 earnings (tentative per aggregators, other sources show Jan 21; not company-confirmed). Outside the 6-week window",
+   "date": "2027-01-22",
+   "title": "American Express Q4 2026 earnings (estimated; company has announced 2026 call dates only through Q3, and aggregators split between Jan 22 and Jan 29). Outside the 6-week window",
    "type": "earnings",
-   "company": "Capital One",
-   "url": "https://www.tipranks.com/stocks/cof/earnings",
+   "company": "American Express",
+   "url": "https://www.tipranks.com/stocks/axp/earnings",
    "confirmed": false
   },
   {

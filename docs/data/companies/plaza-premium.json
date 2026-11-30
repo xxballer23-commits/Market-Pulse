@@ -1,7 +1,24 @@
 {
  "name": "Plaza Premium",
  "slug": "plaza-premium",
- "watch": null,
+ "watch": {
+  "name": "Plaza Premium",
+  "slug": "plaza-premium",
+  "category": "lounge",
+  "what": "Paid airport lounge operator with locations worldwide.",
+  "why_fit": "Alternative lounge network that could supplement or compete with Priority Pass in a card lounge benefit mix.",
+  "status": "emerging",
+  "added": "2026-11-30",
+  "updated": "2026-11-30",
+  "history": [
+   {
+    "date": "2026-11-30",
+    "status": "emerging",
+    "note": "Opened a Sydney Airport Terminal 2 lounge with access at a $29 price point.",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEZTh1TmJWUWVHcDVsaGt0UjZLdHZlQ2FHcXZXM2lyOG8tY29FUVI3QnpyaTg1Ukd5Y3FERTN5bkxiWkRwMXRIVzI3QVFmOVYwNy0wT3ZtOGxNdUZpWXJ3U2NOaFRKV2JHOEpUNHpyVlJvOG9UUWtDcGR3?oc=5"
+   }
+  ]
+ },
  "vets": [],
  "items": [
   {

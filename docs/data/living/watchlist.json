@@ -92,7 +92,7 @@
    "why_fit": "A loyalty currency with offer based earning could work as an offer or transfer partner for card benefits.",
    "status": "emerging",
    "added": "2026-11-20",
-   "updated": "2026-11-23",
+   "updated": "2026-11-30",
    "history": [
     {
      "date": "2026-11-20",
@@ -110,6 +110,12 @@
      "date": "2026-11-23",
      "status": "emerging",
      "note": "Rove launched an elite status tier with up to every third hotel night free, shopping bonuses and bigger transfer bonuses. Coverage says it has added its own points currency, travel portal, dining program and transfer partners over about 18 months. Take: assess as a transfer or hotel-perk partner before competitors do.",
+     "url": "https://thepointsguy.com/news/rove-elite-status/"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "emerging",
+     "note": "Launched an elite status tier with up to every third hotel night free, shopping bonuses and bigger transfer bonuses, and ran a Travel Tuesday promo of up to 10,000 bonus miles on a first eligible hotel booking. Continues to add transfer partners. Still no issuer deal reported.",
      "url": "https://thepointsguy.com/news/rove-elite-status/"
     }
    ]
@@ -234,15 +240,21 @@
    "category": "travel",
    "what": "eSIM travel data provider that powers a prepaid international data perk on a rival premium card.",
    "why_fit": "Low-cost, high-use travel benefit that fills the gap if US Bank's Altitude Connect perk ends, and could be pitched to premium card teams.",
-   "status": "emerging",
+   "status": "signed",
    "added": "2026-11-23",
-   "updated": "2026-11-23",
+   "updated": "2026-11-30",
    "history": [
     {
      "date": "2026-11-23",
      "status": "emerging",
      "note": "US Bank confirmed its Altitude Connect GigSky benefit (15 days / 5GB eSIM data) may end 11/30/26, which could open a travel data benefit gap.",
      "url": "https://frequentmiler.com/us-bank-altitude-connect-gigsky-benefit-may-end-11-30-26/"
+    },
+    {
+     "date": "2026-11-30",
+     "status": "signed",
+     "note": "U.S. Bank Altitude Connect Visa Signature cardholders now get complimentary GigSky mobile data in over 125 countries (1 GB on a 15-day plan), a confirmed issuer benefit.",
+     "url": "https://www.doctorofcredit.com/u-s-bank-adding-new-benefits-to-altitude-connect-card-with-gigsky-mobile-data-in-125-countries/"
     }
    ]
   },
@@ -353,7 +365,79 @@
      "url": "https://frequentmiler.com/save-up-to-40-on-accor-all-signature-subscriptions/"
     }
    ]
+  },
+  {
+   "name": "Priority Pass",
+   "slug": "priority-pass",
+   "category": "lounge",
+   "what": "Global airport lounge access network used by many issuers as a card benefit.",
+   "why_fit": "Core lounge-access supplier for premium cards, and its terms directly shape lounge benefit costs and design.",
+   "status": "emerging",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "status": "emerging",
+     "note": "Plans fee increases and plan revisions effective January 6, 2027. Also expanding lounge access for CTBC Bank's Marriott Bonvoy cardholders in Taiwan and capping free visits for Mitsubishi UFJ NICOS cardholders at 10.",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13RHRPV3A4a2hOdlhMaHBvcTZsMjhkYkctdXRiYkY2TFpMTmRFYW1FTVpkMTJITGdYWktscG0xYm1LcFBaRmJqZlF4bWgtbXJRWHU1TQ?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "Plaza Premium",
+   "slug": "plaza-premium",
+   "category": "lounge",
+   "what": "Paid airport lounge operator with locations worldwide.",
+   "why_fit": "Alternative lounge network that could supplement or compete with Priority Pass in a card lounge benefit mix.",
+   "status": "emerging",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "status": "emerging",
+     "note": "Opened a Sydney Airport Terminal 2 lounge with access at a $29 price point.",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEZTh1TmJWUWVHcDVsaGt0UjZLdHZlQ2FHcXZXM2lyOG8tY29FUVI3QnpyaTg1Ukd5Y3FERTN5bkxiWkRwMXRIVzI3QVFmOVYwNy0wT3ZtOGxNdUZpWXJ3U2NOaFRKV2JHOEpUNHpyVlJvOG9UUWtDcGR3?oc=5"
+    }
+   ]
+  },
+  {
+   "name": "OpenAI (ChatGPT Business)",
+   "slug": "openai-chatgpt-business",
+   "category": "other",
+   "what": "AI software maker whose ChatGPT Business subscription is now used as a card statement credit.",
+   "why_fit": "AI subscriptions are replacing streaming as premium subscription-credit currency, a fit for business and premium card credits.",
+   "status": "signed",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "status": "signed",
+     "note": "Amex Business Platinum and Business Gold offer up to $300 a year in ChatGPT Business credits, now usable on a single seat. Citigold is also swapping Spotify and Hulu for ChatGPT in its subscription benefit.",
+     "url": "https://www.doctorofcredit.com/chatgpt-business-now-allows-one-seat-25-month-covered-by-amex-credit/"
+    }
+   ]
+  },
+  {
+   "name": "Eugenes",
+   "slug": "eugenes",
+   "category": "travel",
+   "what": "Travel company founded by a former Four Seasons executive, offering access to top Greek villas with concierge service.",
+   "why_fit": "Concierge-led villa access suits HNW and UHNW travel benefits that cardholders cannot book elsewhere.",
+   "status": "emerging",
+   "added": "2026-11-30",
+   "updated": "2026-11-30",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "status": "emerging",
+     "note": "Profiled by Robb Report for insider access to Greek villas that cannot be booked anywhere else.",
+     "url": "https://robbreport.com/travel/luxury-travel/new-villa-company-greece-the-eugenes-exclusive-properties-1238861425/"
+    }
+   ]
   }
  ],
- "updated": "2026-11-23T22:54:36Z"
+ "updated": "2026-11-30T10:54:14Z"
 }
