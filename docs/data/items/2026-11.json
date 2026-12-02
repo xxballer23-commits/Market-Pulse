@@ -1,5 +1,47 @@
 [
  {
+  "id": "4c9099f9f2ba",
+  "url": "https://frequentmiler.com/can-both-a-primary-cardholder-and-au-earn-the-same-amex-offer-question-of-the-week-ep24-11-30-26/",
+  "title": "Can both a primary cardholder and AU earn the same Amex Offer? | Question of the Week Ep24 | 11-30-26",
+  "source": "Frequent Miler",
+  "via": null,
+  "source_type": "rss",
+  "published": "2026-11-30T23:45:30Z",
+  "fetched": "2026-12-02T08:06:21Z",
+  "summary": "Can both a primary cardholder and an authorised user earn the same Amex Offer? This question came from Lydia in our Facebook group… I used an Amex Offer on my Blue Business Plus card for Amazon to spend $150 and get 1200 Membership Rewards points up to 3 times. The same offer is available on 2 […] The post Can both a primary cardholder and AU earn the same Amex Offer? | Question of the Week Ep24 |",
+  "hint": "community",
+  "also": [],
+  "enriched": false
+ },
+ {
+  "id": "f8eefd2a0e1f",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wSDByU0lfSTJQOTl2bXFib2hRYTl1dnJxNFRsYUlkSl9tcmJlNlUxRzFwbnZIM0phcXNDc0ktODFLLW5mbi1vUDJWYUItZjFLUGlseFdvaXFjNVFoMGFOeU5nMWpSdEJoUVhwRA?oc=5",
+  "title": "Flexible Checkout Options: Primark Adds Affirm Installment Payments to Its U.S. Stores",
+  "source": "Trend Hunter",
+  "via": "Google News: \"buy now pay later\" card OR bank",
+  "source_type": "gnews",
+  "published": "2026-11-30T23:41:59Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": "lending",
+  "also": [],
+  "enriched": false
+ },
+ {
+  "id": "6129b85cf38d",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaTlOei0tVVhQVjBqRFg5WFdvdUxuVmJCUmJ0WW9OZmNhNlUtQnNvdlJWQnNCRUhCeXdSMnhDeGNidDlJQ1N0VVdCSlE3ekJsbi0wenFuYmcwM3YzSElvaU9TT1NEa3U5eXIyd0lTSW9ncTZRMERaTmRkWUJOM3JNWDlnQkVrSExpNkVsTUJEMkI4bDZUMnhseDEyLVVVVEdzWDlZNw?oc=5",
+  "title": "Filleman House Opens in Government Hill Bungalow",
+  "source": "Wisevoter",
+  "via": "Google News: New York restaurant opening chef",
+  "source_type": "gnews",
+  "published": "2026-11-30T23:24:48Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": "nyc_dining",
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "83710b238c34",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYnBFQ2NkUXNWdVBZbE9XblNWdVAzMVo3cGNzVTJuTndwOHk2U0NKdWFDckFZY3hqVHRiUGlvWGNyaENwM1VMeG5yOUpMamFfWmJKQmFqeUp0QmtmdmdlaUlJc0JDOVU5dl9Gck9DblJMQk0wWS01SFczMnBTUS1mNDM2WlRkOXAxUnlzd2tLcGRIYXk1d3FpbGtYYlg?oc=5",
   "title": "Atomix has arrived in London - we check out the New York Korean residency inside Annabel's",
@@ -52,7 +94,12 @@
   "fetched": "2026-11-30T23:28:48Z",
   "summary": "",
   "hint": "lending",
-  "also": [],
+  "also": [
+   {
+    "source": "The Globe and Mail",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRDVEUWVQVXR6M0hwU1hoc3RxanlObHM3bTRLLTFkNjNONzFKaUliTHBHck02eHo4UHVHTThuMTBwTjBCM2YtSkZjS3VnNzVMaEc1Zkk1Sk02QXZrUE1HbEpxTmpTdzh0cFdRZFYtWGJxTmtlZ0lCUWVRczEyMW9aYThOZ3laS0tnRFZKanlFUDlUNWVZMi1XelhnOWNUT1ByRkJ0d2x1ak5iWVpZeEFndFlhenRZODhhSW9IQzJkakhERXZrOWZjcEI4V2pac05MUWhBalFSM0NucTJOd0tnZEZZZ1BJR2lfaHdGcEZpOWRSVVZFWGNJ?oc=5"
+   }
+  ],
   "enriched": true,
   "sections": [
    "lending"
@@ -75,6 +122,20 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3
+ },
+ {
+  "id": "8b28bc5ece32",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JN0pkUXdTMDNpQTY5dEduazdXalNzbWFybk1US1diODFKTzA1Z3J0dlVZVm9BUUlVOFBJeHo1eWhGSnBFTVFuYVkzNUJBYVJkZkh3dkxaQzA3X3pJWU5XeHNQeGhtNEhsTjktRm5QTEJWYU0?oc=5",
+  "title": "Air New Zealand Starlink Wi-Fi: free on domestic, international jets",
+  "source": "Executive Traveller",
+  "via": "Google News: airport lounge credit card new opening",
+  "source_type": "gnews",
+  "published": "2026-11-30T23:13:19Z",
+  "fetched": "2026-12-02T08:06:21Z",
+  "summary": "",
+  "hint": "premium_cards",
+  "also": [],
+  "enriched": false
  },
  {
   "id": "fdf92cd574c1",
@@ -248,6 +309,20 @@
   "enrich_v": 3
  },
  {
+  "id": "04b54529bc7f",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTmcwSDRUa0ZwVTA5SHljSWl5Z1RRZ0I2Tk9XR0ktZmJxN2FaaDBkVGRfbEY2cjdPZ0t4UVBzZFZyZy1MRkZnQ0s2WE5OMGIwRXJuckdCVG0tRDVrZWlseHhfOUlJMW5IUmlLcF9wTXhLdUxnM3RlUkp2T2s2S1U4bGNIeXFwMk9KZ3pWa0Jjc29OUWZVU2ZzSE1IcWJBeHE4MjZwNHJtMWlrZG5oY1R2alFERQ?oc=5",
+  "title": "ServiceNow shares rise 9% on Salesforce earnings beat and AI momentum",
+  "source": "scanx.trade",
+  "via": "Google News: \"Wells Fargo\" partnership OR \"personal loan\"",
+  "source_type": "gnews",
+  "published": "2026-11-30T23:03:12Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": "wells",
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "ab3d51d24b1d",
   "url": "https://www.doctorofcredit.com/aadvantage-business-loyalty-account-get-10000-miles-for-joining-code-bns10k/",
   "title": "AAdvantage Business Loyalty Account: Get 15,000 Miles For Joining (Code CYBW26)",
@@ -398,6 +473,34 @@
   "enrich_v": 3
  },
  {
+  "id": "8d50e6e6e1db",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbkhkYXhtSUEzdW1WQ2lWSEdaWUdldXk4ZkFQdll0ZlRHellMaUxBdHlsbDcxZjA5anNHMDBuSjA2ZHNlRWdOSmNwY190NjNGMk1Gb0xNdGVDSDhuWVpoNGhiMWVSNXl2NnpRU0FNYndYQV9rYmxsRklvYkdScjZKdi1lQ2t6Zi16VTB3eDlPbEN1TEVl?oc=5",
+  "title": "Opinion | Med School Discrimination Recalls Bigotry of the Past",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-11-30T22:52:00Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": false
+ },
+ {
+  "id": "a329cbd316b5",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMEJacVp6aVU5S2RqR2ptUmdLaWt1Uk9LeVNVeHhHNExuSVJOYzhUcGdyYmNyV0ZJVXpPczR4NzRnUG1zbEI4WV9kaU15dHZsUlVMLUZxWThiNE5vM2s4WDFCbnl2c0VSc3I1UHhNeDNwQS1hdnpFdnQzbUNJVl9PbDBNNkQtYko1bFBpM1Zjd1Bzdw?oc=5",
+  "title": "Exclusive | Potential Palm Beach Teardown Fetches Full $75 Million Asking Price",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-11-30T22:47:00Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "82d943ae186b",
   "url": "https://frequentmiler.com/30-costco-shop-card-with-3-day-car-rental-book-11-30-12-3-travel-by-1-31-27/",
   "title": "$30 Costco Shop card with 3-day car rental. Book 11/30-12/3, travel by 1/31/27",
@@ -473,6 +576,20 @@
   "enrich_v": 3
  },
  {
+  "id": "91287012e466",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rb1NUNFZ6YnNuTEpDOHItYU9KamJkcWRWQ0R3SEtKVFVlRzF5Y0xxVGwxWEYtQV9MUmhOMmRWOFlpbS1FejYwelF1M1I2WG1XZU9UOFI3c2RlSFY1SHI4?oc=5",
+  "title": "Banking Loyalty Statistics 2026: How Americans Select a Bank and Why They Stay",
+  "source": "FinanceBuzz",
+  "via": "Google News: \"Wells Fargo\" partnership OR \"personal loan\"",
+  "source_type": "gnews",
+  "published": "2026-11-30T22:32:13Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": "wells",
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "1e4998c78e7d",
   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2QwZ1FEYWhpWEk5VmNPSGpxRTl5NWFmLTZhT2lVd3ptZ1BKZms3YTJBeUVqLWJNeXZfVktHOERZMkltaE9jTEpFbWhxZ2VaYVVFSmlFdTR1MTBCWjFjRmpzTWhKR2gtLXlZbkFheDNSNWVwU1o0TXE2OU1RVjFUenVEZFJWTFZzSGxOZk1YdUlFTjdpUV8zOHNpcUR1MWVUdzdMOXhiRmFSNWxaRFZEbnFkUGpGZm5Xd1JfLUYzeVd4QzJP?oc=5",
   "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
@@ -543,6 +660,34 @@
   "enrich_v": 3
  },
  {
+  "id": "4fc2ddcf7a16",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNjBzaFdmU0hOWU9feXpQdi1LZzk0aFhwVWhBV2tIX2FnNTJOYkE4YXZwdkh6OVNyNUh1N3lWMUlFLU11dnVzNnJHS3hUaW5maEM0dTJzY3AxUVdfWHRHWGp3am5icGhYNGxzTHhJYTlxdW9tTkdQRXNJWTU5WWJ4YnVqVEVTUW1pTHZWb0ZlWEFSQThTSnpPU2Nkb2tFbEh4bTJZUFR2Vm90OFA5TTNkRklTRXliM1lSNFBwUzdrNlRCTWNMTm9XTE9sdEw1R0E?oc=5",
+  "title": "- Vogue",
+  "source": "Vogue",
+  "via": "Google News: site:voguebusiness.com",
+  "source_type": "gnews",
+  "published": "2026-11-30T22:24:20Z",
+  "fetched": "2026-12-02T08:06:21Z",
+  "summary": "",
+  "hint": "luxury",
+  "also": [],
+  "enriched": false
+ },
+ {
+  "id": "f503026f680c",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzUm9jS1FuaDlSRURzbDd4Z0lDc3FDckwyZlhnYy1peXlqNnFlZGNEQWVPSVlsMU9WLVRjZ3M1WVFlbUpheWdaWFRsV014d0R6RmNLRjJBWXZuSlVaVmItemd3aXVIQUJHUG9BNFd6YlNtUQ?oc=5",
+  "title": "Opinion | JB Pritzker’s Illinois Folly",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-11-30T22:22:00Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "5b25308389d2",
   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-warns-ai-giants-must-curb-superintelligence-power-now/",
   "title": "OpenAI Warns AI Giants Must Curb Superintelligence Power Now",
@@ -576,6 +721,20 @@
   "enrich_v": 3
  },
  {
+  "id": "136c13e93b2b",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BdXl4MVZnVHh0Y3k1VHpKczB5MWlWMFdOU1BkTmVLNUxYMjNmMGpZdlBNNzk5dUI5YU1LSktSYUdLaWJnVGlaQ28wSmJmd2ZTdmUtM1FCeFY5Y1dseUlvR1VJcU1ZUUwtOERUYVVlajRrUQ?oc=5",
+  "title": "Opinion | Living with ‘One Foot Raised’",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-11-30T22:16:00Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "c58a6f529445",
   "url": "https://www.pymnts.com/back-office/cfo/2026/will-the-c-in-cfo-stand-for-cryptography-in-2027/",
   "title": "Will the ‘C’ in CFO Stand for ‘Cryptography’ in 2027?",
@@ -605,6 +764,34 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3
+ },
+ {
+  "id": "ec8e0ca2b2ad",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VandiLTg3ck54a2Njd25RYnU0aGV4R2FUX1R0aEVERWVxRFluWkF0Z01MTnhPMHhBS25Wd3ZZSU5iWjVRT3gzdkstTDVjSG9vZ3dfLWhQR1M0bENtODBYUE4weUF3bHdyTGJyLVFISHo2cWlqenM3bHJJQ2ZyS1U?oc=5",
+  "title": "Energy & Utilities Roundup: Market Talk",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-11-30T22:13:00Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": false
+ },
+ {
+  "id": "ac7ad7039f14",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDBtd2drcEhXYnQ0SHNYSHdqNFdPYmF3WG1WS1FYMzgtM0NJbU9ESjVfRzZUZWtEbmZ3SXZkYnFhSGUzRGUxSmVxYWQyRWF1d0VobWVMb3h6U0xTVjZaaGdqX0w1U1pqSjE3bGV0dWItS1N5RmhwdzJWT2Z1ZXVKS0FTQnZOVHRVb2xTNjFnNFVucEd2S2RkcUJmM05HOUpfT0dfeUwtbkdTN1NXdEE?oc=5",
+  "title": "Watch Anthropic Delays New Model, Urges Rules to Slow AI Development",
+  "source": "Bloomberg.com",
+  "via": "Google News: site:bloomberg.com luxury OR \"credit card\"",
+  "source_type": "gnews",
+  "published": "2026-11-30T22:02:28Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": false
  },
  {
   "id": "50ae85588bfd",
@@ -1042,6 +1229,34 @@
   "enrich_v": 3
  },
  {
+  "id": "c98fa45699d6",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUDUzWW1TNUZla0Z4SURLU2dnOGQ5UUVwTTUxdjQzcGgtOEhDYlh6VUF4TDExX1Z3bGRNa3FlNHhyZ25LRWgyNmZYaGVyUm05cmU0dDB0QzJYTGhVZnQwbzMtcDMyU3ZjTHBRRkNkSU1sNmRkRGRTdV9sYzlRdXNKZXBDYlJzWklqTzdVWmV4X0dPZFk?oc=5",
+  "title": "‘Murphy Brown’ Star Candice Bergen Sells $35 Million Apartment Overlooking Central Park",
+  "source": "Realtor.com",
+  "via": "Google News: Olshan luxury contracts Manhattan",
+  "source_type": "gnews",
+  "published": "2026-11-30T21:40:45Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": "spending_data",
+  "also": [],
+  "enriched": false
+ },
+ {
+  "id": "3b3b778e07a9",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMmpWUXFyWU9rbWQ1RXU5T0FuTHpta3c5RnlaWmp0alNDaEZKcTBxRGxxZGRpYUE4V2ZORUswUS1sM0NVSk15S29PdkU4WkxfRUdwS2VjaXJRMDVjTDFnYkttOUxpcnM5bzFfRkE2VlFhQm1YdWlRWXhSZkZZR1NRTC11NHNvamR6VkZfX0d5cWJTZjRXTHhPeTM1djJ4OHpNR3luaXgwT293eFhuakRzeUJKQ2Z1aDFKNzlXWFJLbFg2NVRzZ19nVUhUN2k?oc=5",
+  "title": "Watch Hitha Herzog says Buy Now, Pay Later is a key budgeting tool for holiday shoppers - The Claman Countdown",
+  "source": "FOX One",
+  "via": "Google News: \"buy now pay later\" card OR bank",
+  "source_type": "gnews",
+  "published": "2026-11-30T21:34:17Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": "lending",
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "334a0bbf6915",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWlkzSFFQaXZFd0NsVDR3aUpZcUo2ZjF4SF8zcGF2UTNJejhqckxDOGFoa3ZGdHRJaGhLVlhuRnQ3VlBhRXZsLTB1d3RWblJCVEhGQkFZRWk0bHUyb1NaRE14YUxNRGtoa0lkMm9CUkp4VGw1NzU1WThMTmRzcnN5M3ZOdjZJR0FtSmpyeC1mVG4?oc=5",
   "title": "Watch Anthropic Surges 16% as AI Stocks Rebound From November Selloff | Closing Bell",
@@ -1214,6 +1429,20 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3
+ },
+ {
+  "id": "e5346c4f7864",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTjNpd3J3RDhmLUtjLUVKWVU2YjlBU014cldWQVBkZW5UNzN2U3RLbWZaa2lURjFkU3ZybkczcVBwTk1GMW9Hb1VQVlBMXy1GakZzTnlxeFF5ckxkSXEzV3RNcVo1N2xFX1o4QkFheUtBM01ZV2k0UnJ5WnZ4LUtBN05fMGNvX1Z6VVBKWDl2OWc5b3k4OFE?oc=5",
+  "title": "Why Wells Fargo Is Betting on 32% Upside in FedEx Freight Stock",
+  "source": "Yahoo Finance",
+  "via": "Google News: \"Wells Fargo\" credit card",
+  "source_type": "gnews",
+  "published": "2026-11-30T21:15:49Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": "wells",
+  "also": [],
+  "enriched": false
  },
  {
   "id": "b96883a0bfce",
@@ -1535,6 +1764,20 @@
   "enrich_v": 3
  },
  {
+  "id": "505918dbf649",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3RXMVY5ZXZfYW9wbC1udXprN2pIOEhuM3FtRGtRWHN1U3IwOXlhRElJcVVQU0Y0TkFjdURjY3lDRlRIZWVlYVBPc0N6YkJIQ0N5U1RYRF9CSHBRcXg0Ymd6bGNyMjN5RkVldnBLcXE5cUd2QmRJOUxWX2RRZHBWLWUyTQ?oc=5",
+  "title": "The Benefits of Hilton Honors Elite Status [Silver, Gold & Diamond]",
+  "source": "Upgraded Points",
+  "via": "Google News: \"credit card\" (Amex OR \"American Express\") (Platinum OR Cent",
+  "source_type": "gnews",
+  "published": "2026-11-30T20:52:24Z",
+  "fetched": "2026-12-02T08:06:21Z",
+  "summary": "",
+  "hint": "premium_cards",
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "7667ba321ebd",
   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/black-fridays-biggest-spenders-let-ai-lead-the-way/",
   "title": "Black Friday’s Biggest Spenders Let AI Lead the Way",
@@ -1644,6 +1887,20 @@
   ],
   "low_confidence": "Targeted offer, eligibility unknown",
   "enrich_v": 3
+ },
+ {
+  "id": "bcc8914cff4f",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DWktXV3A2bktYQlQyRTNLeDZNYmNiOXA0VWJxRkJVM05ldW05MWRMTzNCaXBvUU1FVWdIdkFYNXJzRDNOTzdpdWFhR2YydUlHNHRxZXprMGstWnhGYlJ0ak12LXc?oc=5",
+  "title": "New Marriott Bonvoy Promotion: Earn 5,000 Bonus Points at citizenM Hotels Plus More Offers",
+  "source": "Upgraded Points",
+  "via": "Google News: \"credit card\" (Amex OR \"American Express\") (Platinum OR Cent",
+  "source_type": "gnews",
+  "published": "2026-11-30T20:43:45Z",
+  "fetched": "2026-12-02T08:06:21Z",
+  "summary": "",
+  "hint": "premium_cards",
+  "also": [],
+  "enriched": false
  },
  {
   "id": "f9747eb80a78",
@@ -1816,6 +2073,20 @@
   "enrich_v": 3
  },
  {
+  "id": "46fd0d077145",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZzlOQVo3N3A0SkR4QUt1VVpRQ2xQLUY5NHBOYVR3b2MtM1JicGpTU21BNGk2VkxXa19aOWNkRnVmckV5VmNpR2FYXzVKXy1QNXFKNTFSaGtuZ3ZneHhsdXVfQkgxY2JRNU5IUUpkeFIyUVpyektOSEUzSks1dU00QV92VzBST2J1Q3QxYUtnX3R3RGFnOFBWdzRrS0tMNjNQRk5STmFsN1lmbElhSnF3RHp3?oc=5",
+  "title": "Exclusive | Robinhood Plans January Launch of Weekend Trading in Stocks and ETFs",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-11-30T20:35:00Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "5fb92d778cbe",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPazBlQ19nUmpWX0xyam1xODJsY3RGa3RQQWVfR1RfQjcyNUlBZHl1bHpBVEdBM3JsNFcxRjVnYzkzTmJqd2g5T1FKUlZnNUVHVzdLN1d1dGF5V21aZy03NjNxTGxyTl9ONUJwSUtudTRrRHY2azhYc1VjSU9BT0swdG9NZUQ3M1ZMbjdyeF9TWEZxY0J6UlAwbG10aUs?oc=5",
   "title": "Upgrade Selects Euronet’s CoreCard to Power New OneCard Revolving Credit Program",
@@ -1903,6 +2174,10 @@
    {
     "source": "WTVB",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdEgwSVR3QTlJd3NoQUhfb0xReGptUno1YkhvZmNhLWNNVTQ1SktvOFFtLUhQMWZlMlhQczRaOG1kb2pvQm8yZ0JPU0lsU1U0azZzZVBXRFEwcThQaHhnMG5naldLT2pMQWk0MkJYTTg4TE4xOWl1Skg4Wi1VQnNvdDZCMGp4aTF2TWI0ZzlPQQ?oc=5"
+   },
+   {
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdWxTN01VZDltY3FQVGprX3VhRnNTWW5fYmtBMTBuYzcybU1yV2YySDV2b3MzR2tZbUY5XzRiR3hGbkZNb2VXYVE3Unk5LXdUYkxXb3lkMFNKRlFfcVBFdWJUMUx0TEJzMzEwQkVIWFBsSWpKNzIxUHZCc1pheDk2ZU96Q3VORmJfN1g0d1Bmd1lkcnRmTXNCcm1DU1NJcHFuMF9EUXhrX2EzNDNlZUpXRXdzZkUtXzVxX1o2Qmc4RDE0TVdVZy11U0twWl9KLVBFX1Nn?oc=5"
    }
   ],
   "enriched": true,
@@ -2139,6 +2414,20 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3
+ },
+ {
+  "id": "74b7fba6c83c",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV21JRjJxemhCWktxZE81WFZsVkVRUm9iV1RCdlNPaHhWd241UmR1Y0NoOENlZ0RHVWV4QWhtYXowcEdNZ0xFbm9PbklxckRUbXhkcnRQN3lSLUJrNXdIN1ExdEVMLXFaQjNFVW5KRjVGaUl1WkRCVjEwVzI3R19tclFrR2ZtSzVxSlI3Z3pIdUp4bnVG?oc=5",
+  "title": "26 Best Ways To Earn Lots of American Airlines AAdvantage Miles",
+  "source": "Upgraded Points",
+  "via": "Google News: \"credit card\" (Amex OR \"American Express\") (Platinum OR Cent",
+  "source_type": "gnews",
+  "published": "2026-11-30T20:14:39Z",
+  "fetched": "2026-12-02T08:06:21Z",
+  "summary": "",
+  "hint": "premium_cards",
+  "also": [],
+  "enriched": false
  },
  {
   "id": "9eaeec7223be",
@@ -2533,6 +2822,20 @@
   ],
   "low_confidence": "Forum-style YMMV stacking offer",
   "enrich_v": 3
+ },
+ {
+  "id": "49ea97d4875c",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQekNNc3E3NFNETVNMRDBMaktpejZBaXN6bHpvZzA0M1dIRU9rMnhzRVBCNEhidk1Ga1ljMlJmN0RGZWFfS1BjR1ZvWG52Rl8yXzVIMDFvNEZGNXFKdXhIcFRSRjFQT2JuVjdyX19vd1pZQkxMVi1NNkNzaXllWWZUZUgxTXI5bXAydjdUa09RSQ?oc=5",
+  "title": "Mortgage lenders expect slowdown despite Q2 rise in demand",
+  "source": "Mortgage Soup",
+  "via": "Google News: credit card delinquencies OR charge-offs consumer credit",
+  "source_type": "gnews",
+  "published": "2026-11-30T19:48:28Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": "spending_data",
+  "also": [],
+  "enriched": false
  },
  {
   "id": "9a3b22dbaef6",
@@ -2963,6 +3266,20 @@
   "enrich_v": 3
  },
  {
+  "id": "d1f59f0d63f5",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXZzlXdGtCNjMwTzN4cTV2SzdRazJlYTlvQWZ2dlZWQVFTUmMwLUlMUjZsRTdYT3BIemxLN1RxYmV6U2Jjb2RTNVFkckZlMEk0cFFGRjJMN290OWw2Y2FhTmtjNVpzdlVRNkhmNjYyWTVERWVfakRfMnJuUHY?oc=5",
+  "title": "Best Ways To Fly to Paris With Points and Miles [Step by Step]",
+  "source": "Upgraded Points",
+  "via": "Google News: \"credit card\" (Amex OR \"American Express\") (Platinum OR Cent",
+  "source_type": "gnews",
+  "published": "2026-11-30T19:16:19Z",
+  "fetched": "2026-12-02T08:06:21Z",
+  "summary": "",
+  "hint": "premium_cards",
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "79f3a78ac036",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOejREQVJoZGtpSllGWndxcTVJWUlpd01vMFUyNWp5d2c0NGVWR2dUUmptWUU2SGwzREw4MTBEUGhXNHJEaGtqSF9EUVJvaDNzMk9USnNZN3hQbXhCVUdVc1oyUm9LRTdTQ2Y0a1ZYY0pQOVo0MnFKcW9KRk5MakJZM21GOV9XRG9Ob0gzQWQ3cWRhaHg0YUlTU2V2S0M2aVdhdnBubUhFN2dDRFBFaFlz?oc=5",
   "title": "Watch Bloomingdale's CEO Says Top Customers Are Spending More",
@@ -3031,6 +3348,20 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3
+ },
+ {
+  "id": "1535f0025432",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmFVNFJjYWhXOVRBV20xaVZWQ3laLWJiYW9mS3FweFZuS1RVdkFwSFo0R2JMR3JSNmxuc1RHOTcxbnlzOS1TX0IyTGQ5Yl9mSE1oMTg3YVlQc3RENW91SjVEa1hTbnNHLTZrZHVZYjY2N3dKVTNycWxJM1VwMFlORkhn?oc=5",
+  "title": "The 8 Best Paris Hotels to Book With Points for Max Value [2026]",
+  "source": "Upgraded Points",
+  "via": "Google News: \"credit card\" (Amex OR \"American Express\") (Platinum OR Cent",
+  "source_type": "gnews",
+  "published": "2026-11-30T19:09:18Z",
+  "fetched": "2026-12-02T08:06:21Z",
+  "summary": "",
+  "hint": "premium_cards",
+  "also": [],
+  "enriched": false
  },
  {
   "id": "446eb3bd845a",
@@ -3213,6 +3544,20 @@
   "enrich_v": 3
  },
  {
+  "id": "d93d4bf90d48",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVBxMkUyZTB6aUtoNU96XzYxR2V4UFdoR3RLMkdBUHJGa3FTaFpjU1FSS3lTNE9aVms0SGdXczAxUGtOR3BpekMtVXROWWxyLTdvTnRaSmVTclZoVjVsTXA2N0hPcHFadjZlMFFDSmVvX2dnQWdnd3ZDQk15b2xPVzNBN0luSll0V2VoRXpob1NIN25XMTk0MHBhcWEtM0JWVzVEWU14ZzlOMFllT2VoQg?oc=5",
+  "title": "The Accidental Blockbuster That Upended Watchmaking’s Boldest Brand",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-11-30T19:04:00Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "a0334fb7db20",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbUZ5Q2NaZmJFU1JndjFjS2djSFZCREttbVBHSVNZOXVJVHpBNEtWb3hwUVJpa2gzX1pOa1RtUFNfX1NBY3JZV0xxQ1BEVlE5UWs3ZHZTUkR0Zl9HazFCX3RTN040SUUyNy1mSWJxaEZPcndHUUwxY1ZVN3p5VndlUmpnVHMxYUljYUc4Z0VFbnpheXM?oc=5",
   "title": "Ebury and Form3 Extend Partnership to Canada’s Real Time Rail",
@@ -3314,6 +3659,20 @@
   ],
   "low_confidence": null,
   "enrich_v": 3
+ },
+ {
+  "id": "f50529a59dd5",
+  "url": "https://www.bankingdive.com/news/natwest-hires-cfo-bbva-alum-luisa-gomez-bravo-succeed-retiring-katie-murray/875945/",
+  "title": "NatWest hires BBVA alum to succeed retiring CFO",
+  "source": "Banking Dive",
+  "via": null,
+  "source_type": "rss",
+  "published": "2026-11-30T19:00:00Z",
+  "fetched": "2026-12-02T08:06:20Z",
+  "summary": "Luisa Gomez-Bravo, a nearly three-decade veteran of BBVA, will join NatWest in January. Her predecessor, Katie Murray, will leave after the U.K. bank discloses its full-year results.",
+  "hint": null,
+  "also": [],
+  "enriched": false
  },
  {
   "id": "99f7a7bb03ac",
@@ -3425,6 +3784,20 @@
   ],
   "low_confidence": null,
   "enrich_v": 3
+ },
+ {
+  "id": "8a6db3739fd4",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOODRmSEhuWWp6Q2ZxanFXb1NTTl85aGJKeFVyZ205TlNhbVBDSS1PV3BIZ09Xd1dPdmQ0SkhPVmRKbEFPNmdsdmUxZUNabXRUMzdpcmtUR05uNnU3LVpob1NhSGRYM2dRdERmRFpYZGc3NUN4UmczOEU4WnBNV1I1MmlmNjVINzFkWXBfZEIyUkNTRmNWR1E?oc=5",
+  "title": "Porsche Project Gold 911: The Final Air-Cooled 911 Is Up for Auction Again",
+  "source": "stupidDOPE",
+  "via": "Google News: Sotheby's OR Christie's auction results",
+  "source_type": "gnews",
+  "published": "2026-11-30T18:48:42Z",
+  "fetched": "2026-12-02T08:06:21Z",
+  "summary": "",
+  "hint": "spending_data",
+  "also": [],
+  "enriched": false
  },
  {
   "id": "a3b7805dc1eb",
@@ -3649,7 +4022,12 @@
   "fetched": "2026-11-30T23:28:47Z",
   "summary": "",
   "hint": "regulatory",
-  "also": [],
+  "also": [
+   {
+    "source": "Action News Jax",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdG45TGFBbGlqTmlrWU90WGtvU3RvNG5LMy1OQ2hYUWJfV0VYenBXQXFtdXlCczM5dDNHdjNkd3htZy02TGhmSjFyOG56NklORmRmUF9RMDNUVE40N001N3QxS0x4RjY2R0F3UVhPZkt3dUtCSFJWQ2sxaFhZa0xHb21lN3pJVjdReldtUVlDQ25taUhWRmNWamlB0gGaAUFVX3lxTE50bjlMYUFsaWpOaWtZT3RYa29TdG80bkszLU5DaFhRYl9XRVh6cFdBcW11eUJzMzl0M0d2M2R3eG1nLTZMaGZKMXI4bno2SU5GZGZQX1EwM1RUTjQ3TTU3dDFLTHhGNjZHQXdRWE9mS3d1S0JIUlZDazFoWFlrTEdvbWU3eklWN1F6V21RWUNDbm1pSFZGY1ZqaUE?oc=5"
+   }
+  ],
   "enriched": true,
   "sections": [
    "regulatory"
@@ -3672,6 +4050,20 @@
   ],
   "low_confidence": null,
   "enrich_v": 3
+ },
+ {
+  "id": "baa55e025926",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb21UMEFtaHFzZTFHU0FQWWFCS3pVR0pnYll4cjg4N1BtTjZyVVZmZ3RRbWtWNFQ4SDd5YWRHSzNVeU41dDVCYm15SUlWY2ZLbHZPMnlFLTZGb1JYbUxHM2FKbnU4Vm1wYnNaZ0RxOFdzMlZOeDZuS1JaazlINk83UlluVUNXS2ZqYVRsMHZCaGt4RTJmZG82QkVwWlMwS21haFE?oc=5",
+  "title": "Esquire Names Junior Among Best New Restaurants",
+  "source": "Wisevoter",
+  "via": "Google News: New York restaurant opening chef",
+  "source_type": "gnews",
+  "published": "2026-11-30T18:21:38Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": "nyc_dining",
+  "also": [],
+  "enriched": false
  },
  {
   "id": "cf07d0406593",
@@ -3894,6 +4286,10 @@
   "also": [
    {
     "source": "www.tokenpost.com",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoZVhjaC14UnJ2TEN4NXdvUlZWbEZObnNjTkF6bFJLSnBKYVJBUi1pcm9qczMzMXVEMXhXTUZQd2hnRVlIMUVZNHVaLVREQ2hKSjFDX044ejc?oc=5"
+   },
+   {
+    "source": "TOKENPOST",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoZVhjaC14UnJ2TEN4NXdvUlZWbEZObnNjTkF6bFJLSnBKYVJBUi1pcm9qczMzMXVEMXhXTUZQd2hnRVlIMUVZNHVaLVREQ2hKSjFDX044ejc?oc=5"
    }
   ],
@@ -4180,7 +4576,12 @@
   "fetched": "2026-11-30T23:28:47Z",
   "summary": "",
   "hint": "premium_cards",
-  "also": [],
+  "also": [
+   {
+    "source": "Quad City Herald",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbnVHSXdLZl85ZzQ4SnRGalV3ZUR6TG1McG9FX0RUTmlqMTJzOVczNng1VnJFSWx0bUNTcEZuUDBBWEp5Ym12djhmS1ByWnlOMlNlRC1ib1RmdEZXR0lwZjBvSjhYT1hBYnJIUlVQUUR2cVpqNG5oZnFIRXFmenpGeld5NTRTd3U2QlYxalVqaHdVTEtRdjhCazFaZEpJSmdGZTBiNmRuQjliMndVa3ZrWFdfbnFKUy03SnZ5eVF3bGRMU1k?oc=5"
+   }
+  ],
   "enriched": true,
   "sections": [],
   "subcategory": null,
@@ -5023,6 +5424,20 @@
   ],
   "low_confidence": null,
   "enrich_v": 3
+ },
+ {
+  "id": "9d1fc4f7d1a7",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY2RJd09zLWFtcHBoMXNjRmF3Rk9wTklMVDlSRkx5b3R5VTVhUUFWMHN0WS0yTjBBS04xYzVFX003OWZ6LUNxYURSU1YxNDdWT015UFkzdkZoaVV4UFFpcVVaZG1kTDNvakNiRFJrdTlJS3F1SGR4MDgwU2pxWGxpMUxUa1NUTV9ZbFE?oc=5",
+  "title": "Full List of International American Express Centurion Lounges",
+  "source": "Upgraded Points",
+  "via": "Google News: \"credit card\" (Amex OR \"American Express\") (Platinum OR Cent",
+  "source_type": "gnews",
+  "published": "2026-11-30T17:04:25Z",
+  "fetched": "2026-12-02T08:06:21Z",
+  "summary": "",
+  "hint": "premium_cards",
+  "also": [],
+  "enriched": false
  },
  {
   "id": "f05d282a2ce1",
@@ -5893,6 +6308,20 @@
   "enrich_v": 3
  },
  {
+  "id": "6dedef63704d",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVHhJMXJzTjRwTUhxNlo4YTNRcVE1ZVB0SE1ad1YxZjVSbVN4MFpoSUVJc1VZUmJhNFFwcmt5UjliMWFHekkwcVNUTjF5S25ZM1ZmcU95bFdhX21tcVozUGVyVVYtUHNsOEFPc1JaUWs2R0kta1Brckhaa21DQ2xtR3pUNVpSeHVkdnROdlFMZVk?oc=5",
+  "title": "Amodei Calls for ‘Speed Limits’ on Self-Improving AI",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-11-30T16:06:00Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "47422a5697e2",
   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOamtaQlFFVUwwM1NKZ1hPaV9sY2NjRlpMbnZHVndDYzJZcXVGTHBSMjhId25wT3BnU2tPN1JRaHlKbmJDQzNDSm52Vno5WnJqTWlwSlVJSUJzX3FRc0U0WV9XVV9iSk9JUHRvdFBZSjFrN2N6aWFPcFh4Tk5vSjNFSWNFeGdrRXc?oc=5",
   "title": "No Delta elite status? The right credit card got me upgraded",
@@ -6572,6 +7001,20 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3
+ },
+ {
+  "id": "990394cb06a5",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSWstUFQ3ZElRN1ozREtRNkZmclNyYi05MkFjeXRwaDlEeEZNQm00cVlmYXFSdlZDbUdlQ25raDF4MFZiRmlSQjVGWjNVWXU4NjZIZGhRLUJuNHh4TVg4RzJJZ2JWLW9jc2RReWRWeU82VlhhcjFFVUxVXzk2TXZwYkE1bWhSNzFmVmNiTE5tQWJZd3VJOXk0aV9qb3NKRFR3SkVCelp3?oc=5",
+  "title": "Moncler Sales Support Advisor (Holt Renfrew Bloor) - Toronto, Canada job with Moncler | 329154",
+  "source": "The Business of Fashion",
+  "via": "Google News: site:businessoffashion.com luxury",
+  "source_type": "gnews",
+  "published": "2026-11-30T15:18:17Z",
+  "fetched": "2026-12-02T08:06:21Z",
+  "summary": "",
+  "hint": "luxury",
+  "also": [],
+  "enriched": false
  },
  {
   "id": "67b5d4458e04",
@@ -7582,6 +8025,20 @@
   "enrich_v": 3
  },
  {
+  "id": "548e725514d7",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZTVFNE1zdVFGNUtkbkdEM1ZwRExTc2phaFpoSTNkTlVjamtIMmpRY2ZmNU5oNkg2al9CVnRnLXQ5T05RWklEMVBLajJuTlA1bzNEd2VDNzR4Xzg1SWhZcnpfSi1NYzlGQ1RjNE0tT1A0Q002MzJ2SW1laWltLUJkT2JB?oc=5",
+  "title": "Sotheby's Important Watches New York, Dec. 7, 2026",
+  "source": "Haute Time",
+  "via": "Google News: Sotheby's OR Christie's auction results",
+  "source_type": "gnews",
+  "published": "2026-11-30T14:00:37Z",
+  "fetched": "2026-12-02T08:06:21Z",
+  "summary": "",
+  "hint": "spending_data",
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "28df01e906b9",
   "url": "https://robbreport.com/shelter/homes-for-sale/waterfront-mansion-palm-beach-estate-section-for-sale-1238858516/",
   "title": "This $100 Million Palm Beach Mansion Brings Regency Style to the Waterfront",
@@ -7700,6 +8157,10 @@
    {
     "source": "The Manila Times",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVnJfemZQZ1ZoeUtqYnVlTFFPaHJ5czdQYktfdlNZZWZtQ3V1d3hQaDhfOGUxeGYtd2VOdG9jZ2hCNXQ0S1h2MVlrT1ZQWDI4N1ZHcWJuaWN0aVJZZ00yQjIwdkNWQm5lcjRRTFBTSHRHR3ROZ2lHbHZVNDZodnBZVV82bGdrNDd6MkM0M3FNdFVUZXh1R204WTU4Ny1CWHU5YmE5dFhsaGNabVNmTVFIbHVDVVhweXM2RW1SREFULW9TMVowTUtFYkRZYjFOamViX1Q40gHYAUFVX3lxTE5wWHlTLU44eEpycW1EVEFaMFlXa2dxTkdUMGltZXRpb0Q3UkhSaDdFU3MyOFJvY0FVbkJzY1dQMFB1QWt6S09mN2Zfdk9VbGxOdmxkMU1acmlNZW1pN1BINEJxWXZRWmlPY296MHNjRUl4NVF1SVdMd3dwNjQtM2xFQ2dwc21zdDNMWEJxWUVFVzlUcDdWUGNra2ViMldLQkhVci1VU1k2ZnpoQmNMVjJTekgwckprWHpQQmw0RXExMGtVNndsVmRqVml4YVc3alRMSEFIM3U1RQ?oc=5"
+   },
+   {
+    "source": "StreetInsider",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQmVkWU45TWZadFdzUWl6YkZ1ZndQMmJmLU9JXzRvTEI2WlY5OXNjYm12MkZUc01IbzJvdnJlYVMwLUpWbWxuQ1d0NC1keDlGTG8xTFVCbFhjVGtPeWI2QmRYY2Vtd1JrRDFTcXdRNWlrLVBraXViN1Nac3lXbGt1Q1h4RU92WW9xY21yNkNDQ3RodlAzT2JELWZTaEowSTdYMnZpYi04S0hFUjB4cFIyY1I5dFpvMDQxbU9CaTNuUQ?oc=5"
    }
   ],
   "enriched": true,
@@ -7872,6 +8333,20 @@
   "enrich_v": 3
  },
  {
+  "id": "106b3f4605bb",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Pc1gzQTBWRG1ITXJOcWVBMERwUmhDSHo3MWJsaTdKWHNCMzlzNnVEU0xhR1Uwc2JzZVVmcGY0cUh4WEFzVk9uM2owZnRMNDA5Nm9DNDVyMUlWZDE3LUdlUWc2aFJ5T1dNeVN6TG1R?oc=5",
+  "title": "[Expired] [Award Alert] Park Hyatt Tokyo Award Nights Available From 35K per Night",
+  "source": "Upgraded Points",
+  "via": "Google News: \"credit card\" (Amex OR \"American Express\") (Platinum OR Cent",
+  "source_type": "gnews",
+  "published": "2026-11-30T13:48:23Z",
+  "fetched": "2026-12-02T08:06:21Z",
+  "summary": "",
+  "hint": "premium_cards",
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "a4ab20d1fac9",
   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUEJoRHJfNHJsellsNWk3U3Nmd0VPLTFMaThNTENhMVBsdXVGLS1Qc2RfYWZ6ZFhXdnF4RTB3aDdjN1VJLWlhdXNod3ZnLXZmbm9PTmdoOEM5OVNXdFlJa1ZhbVRYVFIyZE01R2VZc04zcUk5dU44ZmZHTTBkbzJWclBpRUpHNlMyT0ZhZllFWTVLSFV0N0JJYmxIWE5vNGh4SEd0dTBHWktmSDU0cWEwSHl4N3NBWEI2T0RkMkVaeXhoYlc5TndvWnJLX2dFM00?oc=5",
   "title": "Chef Spotlight: Executive Chef William Gallagher of BECCO on Restaurant Row",
@@ -8012,6 +8487,20 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3
+ },
+ {
+  "id": "03ec2e8b809b",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXpNYUViLWJFdmV1UGpXU3JvdzhRNF9hX3FqWGl2ZDVfSThVaGFPZ0hqandwSDAtQndicUx2NWpNM3FiS19GblE0NkRVVTB1UXJZU2s3N19oSFd1TV85U0RMSFFtc0F6WFExYUlHcnE5THdlMkZnaGZUY2Z0VW03SVRBdFV1WUVMeG5SdGp0X3U2dGxHdURMNTFB?oc=5",
+  "title": "German Inflation Falls Again, But Price Pressures Loom",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-11-30T13:35:00Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": false
  },
  {
   "id": "7e3cddae8ca2",
@@ -8304,7 +8793,12 @@
   "fetched": "2026-11-30T23:28:47Z",
   "summary": "",
   "hint": "spending_data",
-  "also": [],
+  "also": [
+   {
+    "source": "Fort Worth Star-Telegram",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd2c3bHRFZ3prZ1cxNVdYMXdQdnBiVFFHT2s0QUY5X3dHTVk0X0lfcUJ0QnM2YTA0aHFvZjlOemVvdGdHV19YUzJ6di1Vb2RFOURpUlczNXhHZlZfY2ZubV9TQWxTTkwxS0N0MGx5RGhHWVprdzhFUkxZWVV5bTg1YndrRkM?oc=5"
+   }
+  ],
   "enriched": true,
   "sections": [
    "spending_data"
@@ -9094,6 +9588,20 @@
   "enrich_v": 3
  },
  {
+  "id": "bc650a700389",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmVUYjJ4OElia25DNmFLTlFPWDdKdGtuek1lZWZvaktBRm1malJlMmwtRkxLdVQzVGFBdmI4TGlsbUpJdDMxVDhCaEI5b2VxWVJiRUxNdlc1WW1MRm16LTBVN0NTa2tESnJxWUYybmlDZEhhQ3k0eU5EbHotb3c0bnBVZ25faG1GODJwNXZfWHhMU09LZm5URzF4SGk?oc=5",
+  "title": "Dollar Rises as Tech Stocks Recover, Markets Bet on December Fed Rate Rise",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-11-30T12:11:00Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "a1613a1162e8",
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZU80YUZ4QkxqT2otR2ZXcV95cWdjWF9DaC10TVZLNzZmRklBeFluNE5uOHRXbU13SzhWT2RibUtUdlpQU0l4MlpBSGdwQzZNdnN0VWhxSm5Za3FfMmJVTl92RnVWTzl5RTlhUzdiOVVCUUdOOUhya1VIRU9CakRyMVRNVVNMTzlnaDhMZTJpS3VPZGI2V2tMNlRQckFMeXhLXzdpXzFha05oTlJBTFRxdjF3ZzVOQ3dnaW80YlNWbUN5U3BxQnpvaGpTbXJwR05UMk0zMEhBR1NWd9IB7AFBVV95cUxQN1QxTV8xaFNhRWZ2bDJhMHo4bU1xS1NWTUVCak52SmNNOEV3YVJiSnpfNmh6Z2M5TVhZV1A5clZUdW51VGk5dlBSRWpTVk4zV3V3ODJpdjR1ZzBkOWpNekpqZGJ5NHpqd1gtVDBmYTQ4cjBTUDZqMHFpRUtMdG1PT0Rtb1d6SVBGN2w5WTVteUN6bWpMakthZTU5VU5hZUs0TVFHSk5tbEZpLTFFeFhKelV6Si1LMWRYdWMxRDg3Mm1UbVg3UE1nRVg2bEVxMlBqOWVkVDl5bGlQS0s4TU1qdkt5MFo5WG5ETkJ6dg?oc=5",
   "title": "Wynn Al Marjan Island unveils 20 luxury waterfront villas with 24-hour butlers, private pools",
@@ -9164,6 +9672,34 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3
+ },
+ {
+  "id": "eebf565ac7cc",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZlpGQ2FyOWduaDlEUmVITEdKWHBZUmNJVmhKdDRPcjJSdGs0Vmo3VGxPLXUzMDFEQjdNc180bXdVdWJ1QVd2bGREUnJQRk1uZHlPcUdUZmFYZXc4ZUpCZ3ZCYWQ5b0RIS3UwRE9odXRfVzltVDR1TnlPbzJoU3VKRXR6YzF1dGd0cUtIQVQtQ2trd0FJcjNwYUtzSS10dTlVLVRaeXlLbGYwUzNwYUkzWFljLUdIcms3U1RyX05HUG1KNGVYWWtMQ282RGlCMnp2VllkNDlzWVZoSFVYZFdn?oc=5",
+  "title": "Wells Fargo cuts Salesforce price target to $215 amid growing concerns over acquisition-led growth",
+  "source": "Business Upturn",
+  "via": "Google News: \"Wells Fargo\" partnership OR \"personal loan\"",
+  "source_type": "gnews",
+  "published": "2026-11-30T12:05:00Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": "wells",
+  "also": [],
+  "enriched": false
+ },
+ {
+  "id": "6ea61a38b5a1",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM3FuRzM1UmotYldrVkUxNTN4cWxKcmdRZnFCMXVCZVhmRjdSWGZoM19udkV4NUFIS3RkVlBCQTVLcU9zYmNGRGlvckJxR1dicHNRZFN4bDVoX3ItUlZPbmlrT2NGeTNLMS1US2t3eTFsTkpTZEdIUzdILXFUM1RmME02MWZDaUwyUzJ3Nl9IemNPaFdIQ3c?oc=5",
+  "title": "The Best New Restaurants in America, 2026",
+  "source": "Esquire",
+  "via": "Google News: New York restaurant opening chef",
+  "source_type": "gnews",
+  "published": "2026-11-30T12:03:08Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": "nyc_dining",
+  "also": [],
+  "enriched": false
  },
  {
   "id": "1a19f411b9b9",
@@ -9822,6 +10358,20 @@
   "enrich_v": 3
  },
  {
+  "id": "506444f9efa7",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HakJHWkdXX0RCMVBoNDlQUnJDSTg4OUVuSUhPdV9YVE1iQmdSZ1NuRHJhWV9aY3dTMi1mSWdCLXVycW9TRl9sZm1XWi1NeEwxS3lTS0RzdEE1Mmt3bGNVdldDUVg3Vnh5ck1taEVvZw?oc=5",
+  "title": "Prediction Markets Threaten Retail",
+  "source": "The Robin Report",
+  "via": "Google News: credit card delinquencies OR charge-offs consumer credit",
+  "source_type": "gnews",
+  "published": "2026-11-30T11:19:48Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": "spending_data",
+  "also": [],
+  "enriched": false
+ },
+ {
   "id": "2de490e9af48",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjNaWEpKckZxOC1DUklCUVVCQV9ITzNhQXVoaDZzc29wT2ZjeWRkc1BYOG16eGFzOXRGbWlnSEoyZEQ3TGxvZ1JfOUh0allYS1NzOTg3VjJUT3lBUnA4TFc0cng3WE8tNUM1OUZ2UGM1M3ljMlVhMkpRZE50YkhEblNFZUxpREljLXNMY2trVUZmbGVER2lnUWp4M0ZEZThVVWIzWXVNY1ROZw?oc=5",
   "title": "Klarna adds flexible payments for Lakeland shoppers in UK",
@@ -10378,6 +10928,20 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3
+ },
+ {
+  "id": "004843b38e12",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQzFxZS11ZkNkeGtkM0Y4RkFpdFlaN1lDa0k4UWw5VDFFcEQ2TnJ1RWZJVWdTUld6TklhNlhDMFJBQVl6UU1uWUdJYzI2ZkZaazkwcmpUcjlqYUs0Zi1JV2o0VVc2LURacHkwV2tFb181YmFwQllsSFV1MjVrQVJsbnlVODU0aTNvZTlQLWxaRXJTU2tfLXVjZnhtXzBHdw?oc=5",
+  "title": "A record Black Friday shopping weekend is masking deeper cracks",
+  "source": "Fortune",
+  "via": "Google News: credit card delinquencies OR charge-offs consumer credit",
+  "source_type": "gnews",
+  "published": "2026-11-30T10:34:00Z",
+  "fetched": "2026-12-02T08:06:22Z",
+  "summary": "",
+  "hint": "spending_data",
+  "also": [],
+  "enriched": false
  },
  {
   "id": "b396a527adbd",
@@ -11228,7 +11792,12 @@
   "fetched": "2026-11-30T10:52:30Z",
   "summary": "",
   "hint": "lending",
-  "also": [],
+  "also": [
+   {
+    "source": "CCN.com",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHcyOHZVQ2JxU0kyWEthT0MxYjQ1Wnc2Mk5nR3pwSlNLYTZRdVNPcHJRT1Baa1d2Q196eWdPYV9iU0x2Qld6VDBDVXJOdHVFR3p1NFJLX1J1Sk9obEFTSk5HWWpIZzJjTC1mOWVSdWJuS3VST2tBa01EdEl4NWtNY3RXelE0XzBvbm02R3hfRl9CWk5fNkZF?oc=5"
+   }
+  ],
   "enriched": true,
   "sections": [],
   "subcategory": null,
@@ -11594,6 +12163,20 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3
+ },
+ {
+  "id": "b9e8968fd615",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCbzFiRUZSckVDZkN5QVdBNEFLSld6LXV2OUZaeHUtYnhlQlAyUnp0X1FiN1gxbjJiTkxaZVRqMzhWVUVFaUpRMHN2bkJhb1E?oc=5",
+  "title": "Best Credit Card Betting Sites & Sportsbooks (December 2026)",
+  "source": "SportsHandle",
+  "via": "Google News: \"credit card\" (Amex OR \"American Express\") (Platinum OR Cent",
+  "source_type": "gnews",
+  "published": "2026-11-30T08:40:00Z",
+  "fetched": "2026-12-02T08:06:21Z",
+  "summary": "",
+  "hint": "premium_cards",
+  "also": [],
+  "enriched": false
  },
  {
   "id": "7bae3b34bda5",
@@ -13237,7 +13820,12 @@
   "fetched": "2026-11-30T10:52:30Z",
   "summary": "",
   "hint": null,
-  "also": [],
+  "also": [
+   {
+    "source": "Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd2V2YTlIcUNHOG1vQ2Z3eHA5d0lja0x1Z0tjTE5XaWw3dVhrUXRIc08yajhRaWxnd2ZWUS1MYUZ0SHk2RlZYZHJyQXRIMnBGYm91Wi00aUhiMzlDUEtyUm9YWmh5UnFpRkNsLXBjY2xnT3lwNFRQY1Raa2hoWnV5REs0a2J3VHRaYlVRRUtOLXhhU0o4c05aQ3RUMDJJQXdUSVlBSVdVTWduaDBtYkJxdWF3YU1ERzZQX1J2NDU0dFhfUHVNOHp3?oc=5"
+   }
+  ],
   "enriched": true,
   "sections": [],
   "subcategory": null,
@@ -34734,16 +35322,21 @@
  },
  {
   "id": "dc88b765fc5c",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JQkN5SVJFUGdSb1BqUWdCUHFBR29tN05KNGJIdzRldUJnX1dDMm1FZ3lwQ1U1S1I1MTNuVXhhX3g4QVRpem5YNUJjVkk3Z2hsYnViamtDUlZyR3B6M1RvRF91d3hoajg?oc=5",
+  "url": "https://thepointsguy.com/credit-cards/limited-time-card-offers/",
   "title": "The 20 Best Credit Card Sign Up Bonuses in December 2026",
-  "source": "Upgraded Points",
-  "via": "Google News: \"credit card\" (Amex OR \"American Express\") (Platinum OR Cent",
-  "source_type": "gnews",
+  "source": "The Points Guy",
+  "via": null,
+  "source_type": "rss",
   "published": "2026-11-27T15:33:08Z",
   "fetched": "2026-11-29T02:43:06Z",
   "summary": "",
   "hint": "premium_cards",
-  "also": [],
+  "also": [
+   {
+    "source": "Upgraded Points",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JQkN5SVJFUGdSb1BqUWdCUHFBR29tN05KNGJIdzRldUJnX1dDMm1FZ3lwQ1U1S1I1MTNuVXhhX3g4QVRpem5YNUJjVkk3Z2hsYnViamtDUlZyR3B6M1RvRF91d3hoajg?oc=5"
+   }
+  ],
   "enriched": true,
   "sections": [
    "premium_cards"
@@ -72469,37 +73062,6 @@
   "enrich_v": 3
  },
  {
-  "id": "4fc2ddcf7a16",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNjBzaFdmU0hOWU9feXpQdi1LZzk0aFhwVWhBV2tIX2FnNTJOYkE4YXZwdkh6OVNyNUh1N3lWMUlFLU11dnVzNnJHS3hUaW5maEM0dTJzY3AxUVdfWHRHWGp3am5icGhYNGxzTHhJYTlxdW9tTkdQRXNJWTU5WWJ4YnVqVEVTUW1pTHZWb0ZlWEFSQThTSnpPU2Nkb2tFbEh4bTJZUFR2Vm90OFA5TTNkRklTRXliM1lSNFBwUzdrNlRCTWNMTm9XTE9sdEw1R0E?oc=5",
-  "title": "- Vogue",
-  "source": "Vogue",
-  "via": "Google News: site:voguebusiness.com",
-  "source_type": "gnews",
-  "published": "2026-11-25T07:56:37Z",
-  "fetched": "2026-11-26T19:54:54Z",
-  "summary": "",
-  "hint": "luxury",
-  "also": [],
-  "enriched": true,
-  "sections": [],
-  "subcategory": null,
-  "companies": [],
-  "relevance": 1,
-  "breaking": false,
-  "summary_ai": "A Vogue item was indexed with only a site name as its title, so no specific story can be identified.",
-  "take_kind": null,
-  "take": null,
-  "why": "A Vogue item was indexed with only a site name as its title, so no specific story can be identified.",
-  "partner": null,
-  "benefit_move": false,
-  "benefit_type": null,
-  "issuer": null,
-  "nyc": null,
-  "data_points": [],
-  "low_confidence": "No readable headline",
-  "enrich_v": 3
- },
- {
   "id": "4222548fc1b0",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05RTlvRldEajZua0tZSkg5bzByaFlnc2hSSDRORW51djEweW9SNFlmbHVyMm12RmNrNTNSNk9SZUxmZXhndEtBVER1X0JtQTZMQnk1OXBEa2toYXZIWEZQUThVVmVzcjJoenZ5czVmUk80RmNwVmc?oc=5",
   "title": "Diamond Jewelry Market Size, Forecasts Report 2026-2035",
@@ -90967,37 +91529,6 @@
   "take_kind": "read",
   "take": "Cashflow-based underwriting data could sharpen card and personal loan decisions; it is UK-only for now, so watch for US equivalents.",
   "why": "Cashflow-based underwriting data could sharpen card and personal loan decisions; it is UK-only for now, so watch for US equivalents.",
-  "partner": null,
-  "benefit_move": false,
-  "benefit_type": null,
-  "issuer": null,
-  "nyc": null,
-  "data_points": [],
-  "low_confidence": null,
-  "enrich_v": 3
- },
- {
-  "id": "506444f9efa7",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HakJHWkdXX0RCMVBoNDlQUnJDSTg4OUVuSUhPdV9YVE1iQmdSZ1NuRHJhWV9aY3dTMi1mSWdCLXVycW9TRl9sZm1XWi1NeEwxS3lTS0RzdEE1Mmt3bGNVdldDUVg3Vnh5ck1taEVvZw?oc=5",
-  "title": "Prediction Markets Threaten Retail",
-  "source": "The Robin Report",
-  "via": "Google News: credit card delinquencies OR charge-offs consumer credit",
-  "source_type": "gnews",
-  "published": "2026-11-24T06:51:11Z",
-  "fetched": "2026-11-25T20:16:29Z",
-  "summary": "",
-  "hint": "spending_data",
-  "also": [],
-  "enriched": true,
-  "sections": [],
-  "subcategory": null,
-  "companies": [],
-  "relevance": 1,
-  "breaking": false,
-  "summary_ai": "The headline argues prediction markets pose a threat to retail, with no further detail available.",
-  "take_kind": null,
-  "take": null,
-  "why": "The headline argues prediction markets pose a threat to retail, with no further detail available.",
   "partner": null,
   "benefit_move": false,
   "benefit_type": null,

@@ -1,54 +1,26 @@
 {
- "name": "FICO",
+ "name": "Fico",
  "slug": "fico",
  "watch": null,
  "vets": [],
  "items": [
   {
-   "id": "1a19f411b9b9",
-   "title": "Classic FICO Faces 2028 Retirement, With Big Changes Ahead in 2027",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWt3WWo1VWV0LVljLXhUX19NQlpQb1RjZWlPTHlKcmlnaWZtLVBIaXktYjAtOG9jVkc1YmlSbUpFTEg2RFlJdEJ5ZVNoZzR6VF9MZDlobXQ2TDNTbktLLWJ4ZXIyLVEtWEc0cGhFNnY1NDUtVElMV25Fc1dFRU42QTV1cGV2RzJKQU9RbFJCa1dTTElfQnMtb0JDVnhIbzVJTVoyUENR?oc=5",
-   "source": "National Mortgage Professional",
-   "source_type": "gnews",
-   "published": "2026-11-30T12:02:59Z",
-   "relevance": 3,
-   "why": "Lending partners will need to re-underwrite around new score models, so check how BNPL and card partners plan to adapt.",
-   "summary_ai": "Classic FICO scores are set to retire in 2028, with major changes arriving in 2027 for lenders and mortgage underwriting.",
-   "take": "Lending partners will need to re-underwrite around new score models, so check how BNPL and card partners plan to adapt.",
-   "take_kind": "take",
+   "id": "93445002d92c",
+   "title": "Fico brings real-time customer context to enterprise fraud defence",
+   "url": "https://www.finextra.com/pressarticle/111817/fico-brings-real-time-customer-context-to-enterprise-fraud-defence?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "source_type": "rss",
+   "published": "2026-12-01T13:32:00Z",
+   "relevance": 1,
+   "why": "Fico is combining its fraud tools into one platform to give banks linked protection across the customer lifecycle.",
+   "summary_ai": "Fico is combining its fraud tools into one platform to give banks linked protection across the customer lifecycle.",
+   "take": null,
+   "take_kind": null,
    "partner": null,
    "benefit_move": false,
    "benefit_type": null,
    "low_confidence": null,
-   "sections": [
-    "lending"
-   ],
-   "breaking": false,
-   "data_points": [
-    "Classic FICO retires 2028",
-    "Changes arrive 2027"
-   ],
-   "also": []
-  },
-  {
-   "id": "b9b8823a41b6",
-   "title": "FICO Climbs on Xactus Partnership, Brings New Pricing Flexibility to Mortgage Lenders",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWEY4ZDhidVlENEFfaUJ5ZmFMbDdVb2dRRnU5MGpGTGVleHVLRF9wa0k5M3BLOTdkQklyRnA1MkhuMlRsbkpHTi0zUG1iclpVRGk2LVZOczFmNWVFblozT2NvWm1WRTNQZnhRbUhaT0NFS1VGWm1MeHZvUVBveVBocm9JRnprdTNnYzZYR1ZZdk1TaXFEMlhJdkJIM2hRNWZRdlVrbS13UjdIeUdaS0tJdFRITWV1RmNCTHBSSVFtenhvWXAtQnZ4MHk0UTRObnd5dmtZ?oc=5",
-   "source": "Benzinga",
-   "source_type": "gnews",
-   "published": "2026-11-20T16:51:39Z",
-   "relevance": 2,
-   "why": "Score pricing flexibility in mortgage signals lenders pushing for cheaper underwriting, a trend that could reach consumer credit tools.",
-   "summary_ai": "FICO announced a partnership with Xactus that gives mortgage lenders more flexible credit score pricing options.",
-   "take": "Score pricing flexibility in mortgage signals lenders pushing for cheaper underwriting, a trend that could reach consumer credit tools.",
-   "take_kind": "read",
-   "partner": "Xactus",
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": null,
-   "sections": [
-    "lending"
-   ],
+   "sections": [],
    "breaking": false,
    "data_points": [],
    "also": []

@@ -1,0 +1,34 @@
+{
+ "name": "Kernel",
+ "slug": "kernel",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "c92334b47a6c",
+   "title": "Kernel Raises $60 Million to Help AI Agents Make Payments",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/kernel-raises-60-million-to-help-ai-agents-make-payments/",
+   "source": "PYMNTS",
+   "source_type": "rss",
+   "published": "2026-12-02T01:12:46Z",
+   "relevance": 2,
+   "why": "AI agent payment infrastructure is one to watch for future agentic commerce partners, though it is not a current benefit fit.",
+   "summary_ai": "Kernel raised a $60 million Series B to expand its browser infrastructure for AI agents, bringing total funding to $82 million.",
+   "take": "AI agent payment infrastructure is one to watch for future agentic commerce partners, though it is not a current benefit fit.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$60M Series B",
+    "$82M total funding"
+   ],
+   "also": []
+  }
+ ]
+}
