@@ -1,0 +1,57 @@
+{
+ "name": "FDIC",
+ "slug": "fdic",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "c6828e2d4981",
+   "title": "FDIC terminates Cross River consent order",
+   "url": "https://www.bankingdive.com/news/cross-river-fdic-terminates-2023-order-fintech-partners/876181/",
+   "source": "Banking Dive",
+   "source_type": "rss",
+   "published": "2026-12-02T18:48:44Z",
+   "relevance": 4,
+   "why": "Cross River can again sign fintech partners and launch credit products, so reopen it as an embedded lending option.",
+   "summary_ai": "The FDIC ended its 2023 consent order against Cross River, which had barred new fintech partnerships and credit products.",
+   "take": "Cross River can again sign fintech partners and launch credit products, so reopen it as an embedded lending option.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "regulatory",
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [
+    "2023 consent order"
+   ],
+   "also": []
+  },
+  {
+   "id": "508305e5e327",
+   "title": "FDIC relaxes bank consumer compliance procedure",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUGVjeURxVm9aeVFSTHNHWktPeWZ6UHItY1ZIbFlURFdhczI2M0hpTHlMb2NaSTNLNWgxZWs2VmszZ2pydHgyTXZOYjNFQXNoRDRwbWFZb0RvU0pmNy1HTk5OYWVGMDg2M3BCVTdxWHVfRVdwanlSVm1ObjJPdDJZQ2dVZkNrbmdXSnFZ?oc=5",
+   "source": "American Banker",
+   "source_type": "gnews",
+   "published": "2026-12-02T17:58:03Z",
+   "relevance": 3,
+   "why": "Lighter consumer compliance exams may reduce friction for bank card and lending launches; watch how examiners apply it.",
+   "summary_ai": "The FDIC has loosened its procedure for examining banks on consumer compliance.",
+   "take": "Lighter consumer compliance exams may reduce friction for bank card and lending launches; watch how examiners apply it.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "regulatory"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  }
+ ]
+}

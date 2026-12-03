@@ -1,0 +1,34 @@
+{
+ "name": "Instacart",
+ "slug": "instacart",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "89c40726282e",
+   "title": "Instacart Courts Multi-Store Shoppers With Delivery Fee-Free Second Orders",
+   "url": "https://www.pymnts.com/news/delivery/2026/instacart-courts-multi-store-shoppers-with-delivery-fee-free-second-orders/",
+   "source": "PYMNTS",
+   "source_type": "rss",
+   "published": "2026-12-03T01:33:51Z",
+   "relevance": 2,
+   "why": "Grocery delivery perks like this are a possible fit for card-linked delivery offers, though the feature is consumer-facing only.",
+   "summary_ai": "Instacart lets shoppers order from a second store with no delivery fee or minimum if placed within 30 minutes.",
+   "take": "Grocery delivery perks like this are a possible fit for card-linked delivery offers, though the feature is consumer-facing only.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [
+    "30 minutes",
+    "No delivery fee on second order"
+   ],
+   "also": []
+  }
+ ]
+}

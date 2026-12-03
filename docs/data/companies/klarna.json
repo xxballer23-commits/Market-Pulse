@@ -22,6 +22,103 @@
  "vets": [],
  "items": [
   {
+   "id": "c9bc97034697",
+   "title": "Klarna initiated with a Neutral at B. Riley",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRWszdnVaSmFlaXZCaE5oS0hHSWdvVkkxNnlPUnlxNHh0SnFQaFpkay1hdk1KRHRoX016QllZYUQybHpDaEI5aDZuc251UmpIZHBaVkZmc2pZb0FFME44VVZzVjVaUXJkbk1IR2ZYSHRZSFpTQWstYW1nNEFRWnJKV3hXV0pMVTViMFhKX281ajQ4WmEwdEdn?oc=5",
+   "source": "TipRanks",
+   "source_type": "gnews",
+   "published": "2026-12-03T09:50:09Z",
+   "relevance": 1,
+   "why": "B. Riley initiated coverage of Klarna with a neutral rating.",
+   "summary_ai": "B. Riley initiated coverage of Klarna with a neutral rating.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "10fb4c0c844e",
+   "title": "Vrbo launches in Klarna app with flexible payment options",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBRkxEZUZDSmNOTE5tT0ZNeWdsclU0TXZBSFMxUk9HNm5EMkdsTENBbFJ1Vk5BZGk5OGFWVXN1eUxIdkxQaVVjQ0VUd1pibV83ZEh2QXFseHJKV0sxSnNWVXRCSnM1dW9QNHVXZWpZcGxVYmJhd1ZacUEzbw?oc=5",
+   "source": "Short Term Rentalz",
+   "source_type": "gnews",
+   "published": "2026-12-02T16:49:20Z",
+   "relevance": 3,
+   "why": "Klarna is pushing BNPL into travel checkout; worth tracking as a benchmark for card-linked pay-over-time on trip spend.",
+   "summary_ai": "Vrbo vacation rentals are now bookable inside the Klarna app with flexible pay-over-time options.",
+   "take": "Klarna is pushing BNPL into travel checkout; worth tracking as a benchmark for card-linked pay-over-time on trip spend.",
+   "take_kind": "take",
+   "partner": "Klarna",
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending",
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "c1c2d516f14e",
+   "title": "Klarna Adds Vrbo Vacation Rental Bookings to Its US App",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlZ4U0hnLVRWWV9hVXYwclRxbzF2c29sd25WQm9qM21XQklzYnlub051YlRPQk5ac3dHdkFhMGhxaHc2QXZTWHNhRW9qT3k1SEIwVmZJYWxNZE5OQ1FsSFMwbkZ3cmtILWdKSnlKaHpLWDlsUi15MldaUV9KUFRfZDF1T0VDS2plNFE?oc=5",
+   "source": "Securities.io",
+   "source_type": "gnews",
+   "published": "2026-12-02T15:30:11Z",
+   "relevance": 3,
+   "why": "BNPL providers are pushing into travel checkout, which competes with card-funded vacation rental spend.",
+   "summary_ai": "Klarna users in the US can now book Vrbo vacation rentals through its app.",
+   "take": "BNPL providers are pushing into travel checkout, which competes with card-funded vacation rental spend.",
+   "take_kind": "read",
+   "partner": "Vrbo",
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending",
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "c78d01d2f0be",
+   "title": "Klarna stock gets Neutral rating, $16 target held by UBS on 2027 strategy",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQmJPVHlhbU5qcFh6cmdobHpoX29yTVVLMElrejB1WUFVMzZmVXpvQWppQW9hUWFBZ29rSmxEaDZ2TEtwc3l3RVZ4YUliZEItZThwZjJvdkNkc2FnMS0yMnZ6bVJ5ZG5QM1NUangydk50Qk1RbFBNMTRpMFp2MEs0SVRRSDJiT2o3ZjdfU2Y0S2x5STlvbnl6UW1RU05Jc3hLVzd4cUZyOHBBS2RaR2RXSjI4QkJVTlI2VmpjUkpIVUVtcFV1d3lpTlRQcUY?oc=5",
+   "source": "Investing.com India",
+   "source_type": "gnews",
+   "published": "2026-12-02T11:15:23Z",
+   "relevance": 3,
+   "why": "Public valuation sentiment on Klarna is a useful benchmark when weighing BNPL partner terms.",
+   "summary_ai": "UBS kept a Neutral rating and $16 price target on Klarna, framing it around the company's 2027 strategy.",
+   "take": "Public valuation sentiment on Klarna is a useful benchmark when weighing BNPL partner terms.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$16 price target",
+    "2027 strategy"
+   ],
+   "also": []
+  },
+  {
    "id": "b8aa4bcb51a9",
    "title": "Klarna at UBS tech and ai conference: growth shifts to higher-margin products",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRHJDT1NvM1dqVVRmakN4Y0MycWpVU1ExNUFJaWlaMGRSM1BqeXRfcmI1cGF5RWptR0ZSbm9aTzAyTjg2TFRiOEJUcWJJelhOampncUY5OGp0VWIzQW5mVmtrWGVQTmRIYkJ6aEYzdjhPT1pHa0xmT09oS0JhYjFZQ1JLTXZqNzFhN3dqcWZFU0pqYXpLenc5TFdqVm9jQzZIUkQ5MHA2bVhZSjFTUk5mbWVLTkJfd1JWYTU0ajBBaTBpc0lpZ3dOWEpZaGdCc0dVSXc?oc=5",
