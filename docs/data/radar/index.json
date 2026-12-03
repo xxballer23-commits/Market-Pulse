@@ -1,6 +1,41 @@
 {
  "entries": [
   {
+   "digest_id": "2026-12-03-radar_update",
+   "kind": "update",
+   "date": "2026-12-03",
+   "generated": "2026-12-03T12:55:05Z",
+   "intro": "Priority Pass is ending unlimited-visit memberships and may tighten card access, and Flex is buying its way into travel with Selfbook.",
+   "items": [
+    {
+     "company": "Priority Pass (Collinson)",
+     "what": "Priority Pass will stop selling unlimited-visit memberships and raise direct plan prices from January 2027. It has also raised the UK guest fee to £28 and sent members a vague email about pricing changes effective January 6, 2027. One Mile at a Time flags possible future limits on US card access, but that part is speculation, not confirmed.",
+     "signal": "Priority Pass is repricing its core product, and InsideFlyer reports a visit cap on the top paid tier. Amex has separately said it will charge Platinum cardholders more for extra Priority Pass guests. Details of the January changes are still unconfirmed.",
+     "why_fit": "Lounge access is a baseline premium benefit, and any shift in how Priority Pass prices unlimited access could change the cost and value of card-linked lounge programs. Take: this is the moment to audit which of our cards depend on unlimited or top-tier access, before renewal terms are set.",
+     "angle": "Take: confirm the contract exposure now, and use the repricing window to explore alternatives (Plaza Premium, issuer-owned or venue-hosted lounges) and guest-inclusive perks that rivals are about to weaken.",
+     "partner_type": "Lounge access network",
+     "item_id": "7c116d200567",
+     "url": "https://onemileatatime.com/news/priority-pass-stops-selling-memberships-unlimited-visits-credit-cards-next/",
+     "source": "One Mile at a Time",
+     "published": "2026-12-02T13:11:54Z",
+     "relevance": 5
+    },
+    {
+     "company": "Flex / Selfbook",
+     "what": "Flex, a Miami-based fintech serving high-net-worth business owners, is adding travel through a Selfbook deal. Skift reports Flex acquired Selfbook, a hotel booking tech startup. Banking Dive says Flex is targeting Amex Centurion holders.",
+     "signal": "A fintech aimed at HNW business owners is buying booking infrastructure and positioning against the Centurion card. Travel perks are moving to the front of the HNW business-card fight.",
+     "why_fit": "Flex's audience overlaps with our affluent and HNW business cardholders. Owning the booking layer gives it control over hotel inventory and perks that could compete with premium business card benefits.",
+     "angle": "Take: assess Flex as either a competitor for HNW business spend or a possible travel-benefit partner, and look at the hotel reach Selfbook brings. Details on hotel coverage and perk terms are not yet public.",
+     "partner_type": "Fintech / travel booking technology",
+     "item_id": "c0b3be14ec56",
+     "url": "https://www.bankingdive.com/news/flex-steps-into-travel-with-selfbook-deal/876184/",
+     "source": "Banking Dive",
+     "published": "2026-12-02T19:06:51Z",
+     "relevance": 4
+    }
+   ]
+  },
+  {
    "digest_id": "2026-11-30-radar",
    "kind": "weekly",
    "date": "2026-11-30",
