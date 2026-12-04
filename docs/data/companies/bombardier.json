@@ -5,15 +5,15 @@
  "vets": [],
  "items": [
   {
-   "id": "efc54c23f5b1",
-   "title": "Soaring to New Heights",
-   "url": "https://robbreport.com/partners/bombardier-soaring-new-heights-1238772719/",
+   "id": "6327e557000c",
+   "title": "Bombardier’s Global 8000 Is Officially the Fastest Civilian Aircraft Since the Concorde",
+   "url": "https://robbreport.com/motors/aviation/bombardiers-global-8000-fastest-civilian-aircraft-1238890927/",
    "source": "Robb Report",
    "source_type": "rss",
-   "published": "2026-11-20T15:17:09Z",
+   "published": "2026-12-04T12:00:00Z",
    "relevance": 2,
-   "why": "Bombardier says its new flagship Global 8000 business jet draws its wing design from natural forms.",
-   "summary_ai": "Bombardier says its new flagship Global 8000 business jet draws its wing design from natural forms.",
+   "why": "Bombardier's Global 8000 business jet set two world records, reaching Mach 1.031.",
+   "summary_ai": "Bombardier's Global 8000 business jet set two world records, reaching Mach 1.031.",
    "take": null,
    "take_kind": null,
    "partner": null,
@@ -24,7 +24,10 @@
     "luxury"
    ],
    "breaking": false,
-   "data_points": [],
+   "data_points": [
+    "Mach 1.031 top speed",
+    "Two world records"
+   ],
    "also": []
   }
  ]

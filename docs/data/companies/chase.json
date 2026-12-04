@@ -5,6 +5,61 @@
  "vets": [],
  "items": [
   {
+   "id": "066d1781ad5d",
+   "title": "T-Mobile Chase Offer: Get up to $50 back on wireless payments",
+   "url": "https://frequentmiler.com/t-mobile-chase-offer-get-up-to-50-back-on-wireless-payments/",
+   "source": "Frequent Miler",
+   "source_type": "rss",
+   "published": "2026-12-04T16:46:33Z",
+   "relevance": 3,
+   "why": "Telecom card-linked offers are a low-cost spend driver; benchmark this 15% cap against our own merchant offer depth.",
+   "summary_ai": "Chase is offering T-Mobile customers 15% back on wireless plan payments, capped at $50 in total cash back.",
+   "take": "Telecom card-linked offers are a low-cost spend driver; benchmark this 15% cap against our own merchant offer depth.",
+   "take_kind": "take",
+   "partner": "T-Mobile",
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Targeted offer, eligibility unknown",
+   "sections": [
+    "partnerships",
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "15% back",
+    "$50 cash back maximum",
+    "Expires 12/31/26"
+   ],
+   "also": []
+  },
+  {
+   "id": "49c74ce1405b",
+   "title": "Chase Sapphire Reserve Card Bonus: 100K Points Welcome Offer",
+   "url": "https://onemileatatime.com/reviews/credit-cards/chase/chase-sapphire-reserve-bonus/",
+   "source": "One Mile at a Time",
+   "source_type": "rss",
+   "published": "2026-12-04T15:12:49Z",
+   "relevance": 4,
+   "why": "Benchmark: 100K points for $6,000 spend sets the reference point for our flagship welcome offer.",
+   "summary_ai": "The Chase Sapphire Reserve is offering 100,000 Ultimate Rewards points after $6,000 in spending within three months.",
+   "take": "Benchmark: 100K points for $6,000 spend sets the reference point for our flagship welcome offer.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": true,
+   "benefit_type": "offer",
+   "low_confidence": null,
+   "sections": [
+    "premium_cards",
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "100K points welcome offer",
+    "$6,000 spend in 3 months"
+   ],
+   "also": []
+  },
+  {
    "id": "c9ce29cd6e3c",
    "title": "Viator/TripAdvisor Experiences Chase Offer: Get 8% back on up to $125 spend",
    "url": "https://frequentmiler.com/viator-tripadvisor-experiences-chase-offer-get-8-back-on-up-to-125-spend/",
@@ -164,6 +219,32 @@
    "also": []
   },
   {
+   "id": "6d951eec29d8",
+   "title": "[Expired] Save up to $100 on Emirates Flights With a New Chase Offer [Targeted]",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NSnZYMHNQTG5ianhKV0xLcER6aUt2Mm9OanlEZ2xLOUtWRjN3S0s3aHUydXFmMW5xNVUzZjktWGdzQ3VoaklOaGpPdVNpQS0yUnRPV0VlSkZMRDNsVzRMVm5LYw?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-03T15:05:29Z",
+   "relevance": 3,
+   "why": "Carrier-specific targeted credits show Chase testing airline partner incentives; track similar offers for co-brand benchmarking.",
+   "summary_ai": "Chase ran a targeted offer giving up to $100 off Emirates flights, and the offer has now expired.",
+   "take": "Carrier-specific targeted credits show Chase testing airline partner incentives; track similar offers for co-brand benchmarking.",
+   "take_kind": "take",
+   "partner": "Emirates",
+   "benefit_move": true,
+   "benefit_type": "airline",
+   "low_confidence": "Expired, targeted offer",
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Up to $100 off",
+    "Expired"
+   ],
+   "also": []
+  },
+  {
    "id": "5b849f39130d",
    "title": "(Offer ending soon) Southwest Plus card: Increased 80K welcome offer",
    "url": "https://frequentmiler.com/southwest-plus-card-increased-80k-welcome-offer/",
@@ -186,6 +267,32 @@
    "data_points": [
     "80,000 welcome points",
     "$1,000 minimum spend"
+   ],
+   "also": []
+  },
+  {
+   "id": "3958dd73ad80",
+   "title": "28 Benefits of the Chase Sapphire Preferred Card [Nearly $5,000 in Value]",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ1lFZmwtdGxvdzB1eHhDSldTQVZVWncxSDRVcGVsZi1XMXhUak0ta2dvTXFJbUxlWlpvS3h5M1RGYU1seU1MUFBsSWRZUVNfM09VaGNpWEN6QUhobEo3blF3ZmtuYm9wb3QyRXpnLUUtY2htTEtyZzMwN2tDV2J2eUJTdEZOTWdVVXpSLXc2Vm0?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-03T09:41:30Z",
+   "relevance": 3,
+   "why": "This value stack is the mid-tier benchmark that partners and new perks will be measured against.",
+   "summary_ai": "Upgraded Points breaks down 28 benefits of the Chase Sapphire Preferred and values them at nearly $5,000.",
+   "take": "This value stack is the mid-tier benchmark that partners and new perks will be measured against.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [
+    "28 benefits",
+    "Nearly $5,000 in value"
    ],
    "also": []
   },

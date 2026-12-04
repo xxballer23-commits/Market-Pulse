@@ -5,6 +5,54 @@
  "vets": [],
  "items": [
   {
+   "id": "ea5aa55a8027",
+   "title": "DoorDash Says AI-Powered Hackers Accessed User Contact Information",
+   "url": "https://www.pymnts.com/cybersecurity/2026/doordash-says-ai-powered-hackers-accessed-user-contact-information/",
+   "source": "PYMNTS",
+   "source_type": "rss",
+   "published": "2026-12-04T17:05:31Z",
+   "relevance": 2,
+   "why": "Vet DoorDash's data security posture before any joint card offer that shares customer contact data.",
+   "summary_ai": "DoorDash disclosed that AI-equipped hackers accessed user contact information after a security incident it found in November.",
+   "take": "Vet DoorDash's data security posture before any joint card offer that shares customer contact data.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Discovered in November"
+   ],
+   "also": []
+  },
+  {
+   "id": "795f8f68fd8d",
+   "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVnI5SlloVG9fcUJ5ckN4TFpUVXZzZERta3kzazlNYWdseGZWODNlQVhiQnVtdGxRQ2x6X1hLY2JTVFdGSV9XdWFiTXFfRG00WGJqTHNRTHlkSGUtakJpcEpJRUZCbTR2MU9weExJcEVsR2xScTJDMXUwYURGekk2a2g4bU0zNkNUb2QwNDJDT0FKeFBMWF9LNFdqLWt2aTJDRDFUWDdPTzRHVklnOEE?oc=5",
+   "source": "WSJ",
+   "source_type": "gnews",
+   "published": "2026-12-04T12:49:00Z",
+   "relevance": 3,
+   "why": "Ask DoorDash about its security terms before expanding DashPass-linked dining perks on premium cards.",
+   "summary_ai": "DoorDash says an AI-enabled cyberattack exposed customer data.",
+   "take": "Ask DoorDash about its security terms before expanding DashPass-linked dining perks on premium cards.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
    "id": "402e4e4e8a5e",
    "title": "Senators Urge Justice Department to Review DoorDash Acquisition of Instacart",
    "url": "https://www.pymnts.com/news/delivery/2026/senators-urge-justice-department-to-review-doordash-acquisition-of-instacart/",
