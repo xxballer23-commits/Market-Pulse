@@ -447,10 +447,10 @@
    }
   },
   "2026-12-04": {
-   "input_tokens": 257388,
-   "output_tokens": 379409,
+   "input_tokens": 280235,
+   "output_tokens": 381732,
    "web_searches": 0,
-   "calls": 80,
+   "calls": 82,
    "by_task": {
     "enrich": {
      "calls": 80,
@@ -458,6 +458,20 @@
      "output_tokens": 379409,
      "web_searches": 0,
      "model": "claude-haiku-5-5"
+    },
+    "digest_update": {
+     "calls": 1,
+     "input_tokens": 11908,
+     "output_tokens": 1806,
+     "web_searches": 0,
+     "model": "claude-sonnet-5-5"
+    },
+    "radar_radar_update": {
+     "calls": 1,
+     "input_tokens": 10939,
+     "output_tokens": 517,
+     "web_searches": 0,
+     "model": "claude-sonnet-5-5"
     }
    }
   }
