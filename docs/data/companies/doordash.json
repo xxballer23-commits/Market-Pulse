@@ -5,6 +5,58 @@
  "vets": [],
  "items": [
   {
+   "id": "ede4ac073d4e",
+   "title": "DoorDash, Perplexity and Okta Sound the Alarm on AI Hackers",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/doordash-perplexity-okta-sound-alarm-ai-hackers/",
+   "source": "PYMNTS",
+   "source_type": "rss",
+   "published": "2026-12-04T21:31:10Z",
+   "relevance": 2,
+   "why": "Add security diligence on DoorDash-linked benefits before any new card offer tied to delivery perks.",
+   "summary_ai": "DoorDash disclosed that unauthorized users used automated AI tools to access customer names, emails, phone numbers and delivery addresses. The affected count was not given.",
+   "take": "Add security diligence on DoorDash-linked benefits before any new card offer tied to delivery perks.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Reported Dec. 4"
+   ],
+   "also": []
+  },
+  {
+   "id": "7348fc12f6ed",
+   "title": "[Today Only, 12/4] 15% Off DoorDash Giftcards",
+   "url": "https://www.doctorofcredit.com/today-only-12-4-15-off-doordash-giftcards/",
+   "source": "Doctor of Credit",
+   "source_type": "rss",
+   "published": "2026-12-04T19:33:25Z",
+   "relevance": 2,
+   "why": "DashPass members can buy DoorDash gift cards at 15% off on December 4 only, one per person, with savings capped at $30.",
+   "summary_ai": "DashPass members can buy DoorDash gift cards at 15% off on December 4 only, one per person, with savings capped at $30.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "15% off",
+    "$30 max savings",
+    "Limit 1 per person"
+   ],
+   "also": []
+  },
+  {
    "id": "ea5aa55a8027",
    "title": "DoorDash Says AI-Powered Hackers Accessed User Contact Information",
    "url": "https://www.pymnts.com/cybersecurity/2026/doordash-says-ai-powered-hackers-accessed-user-contact-information/",

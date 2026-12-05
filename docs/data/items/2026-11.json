@@ -8,10 +8,35 @@
   "source_type": "rss",
   "published": "2026-11-30T23:45:30Z",
   "fetched": "2026-12-02T08:06:21Z",
-  "summary": "Can both a primary cardholder and an authorised user earn the same Amex Offer? This question came from Lydia in our Facebook group… I used an Amex Offer on my Blue Business Plus card for Amazon to spend $150 and get 1200 Membership Rewards points up to 3 times. The same offer is available on 2 […] The post Can both a primary cardholder and AU earn the same Amex Offer? | Question of the Week Ep24 |",
+  "summary": "",
   "hint": "community",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "community"
+  ],
+  "subcategory": null,
+  "companies": [
+   "American Express"
+  ],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "A Frequent Miler Q&A asks whether a primary cardholder and an authorized user can both use the same Amex Offer.",
+  "take_kind": "read",
+  "take": "Shared offer eligibility rules shape how authorized user benefits are marketed and used across the card base.",
+  "why": "Shared offer eligibility rules shape how authorized user benefits are marketed and used across the card base.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "$150 spend",
+   "1200 Membership Rewards points",
+   "Up to 3 times"
+  ],
+  "low_confidence": "Community Q&A, not official policy",
+  "enrich_v": 3
  },
  {
   "id": "f8eefd2a0e1f",
@@ -25,7 +50,29 @@
   "summary": "",
   "hint": "lending",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "lending"
+  ],
+  "subcategory": null,
+  "companies": [
+   "Primark",
+   "Affirm"
+  ],
+  "relevance": 3,
+  "breaking": false,
+  "summary_ai": "Primark is adding Affirm installment payments at its U.S. stores.",
+  "take_kind": "take",
+  "take": "Affirm keeps extending into physical retail; a card-linked pay-over-time option at point of sale is worth benchmarking.",
+  "why": "Affirm keeps extending into physical retail; a card-linked pay-over-time option at point of sale is worth benchmarking.",
+  "partner": "Affirm",
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "6129b85cf38d",
@@ -39,7 +86,24 @@
   "summary": "",
   "hint": "nyc_dining",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "A new restaurant called Filleman House has opened in a Government Hill bungalow.",
+  "take_kind": null,
+  "take": null,
+  "why": "A new restaurant called Filleman House has opened in a Government Hill bungalow.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "83710b238c34",
@@ -135,7 +199,29 @@
   "summary": "",
   "hint": "premium_cards",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "luxury"
+  ],
+  "subcategory": "travel",
+  "companies": [
+   "Air New Zealand",
+   "Starlink"
+  ],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "Air New Zealand is offering free Starlink Wi-Fi on its domestic and international jets.",
+  "take_kind": "read",
+  "take": "Free premium inflight connectivity is becoming a cabin expectation, a possible hook for travel-card messaging.",
+  "why": "Free premium inflight connectivity is becoming a cabin expectation, a possible hook for travel-card messaging.",
+  "partner": "Starlink",
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "fdf92cd574c1",
@@ -320,7 +406,29 @@
   "summary": "",
   "hint": "wells",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [
+   "ServiceNow",
+   "Salesforce"
+  ],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "ServiceNow shares rose after Salesforce beat earnings expectations and AI enthusiasm lifted software names.",
+  "take_kind": null,
+  "take": null,
+  "why": "ServiceNow shares rose after Salesforce beat earnings expectations and AI enthusiasm lifted software names.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "9% share gain"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "ab3d51d24b1d",
@@ -484,7 +592,24 @@
   "summary": "",
   "hint": null,
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "An opinion piece argues that medical school discrimination echoes the bigotry of the past.",
+  "take_kind": null,
+  "take": null,
+  "why": "An opinion piece argues that medical school discrimination echoes the bigotry of the past.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "a329cbd316b5",
@@ -498,7 +623,28 @@
   "summary": "",
   "hint": null,
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "luxury"
+  ],
+  "subcategory": "lifestyle",
+  "companies": [],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "A potential Palm Beach teardown property is listed at a full $75 million asking price.",
+  "take_kind": "read",
+  "take": "Ultra-high-end asking prices signal top-tier demand, but they are not closed sales and should not be read as spending data.",
+  "why": "Ultra-high-end asking prices signal top-tier demand, but they are not closed sales and should not be read as spending data.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "$75 million asking price"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "82d943ae186b",
@@ -587,7 +733,24 @@
   "summary": "",
   "hint": "wells",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "A survey report on what leads Americans to choose a bank and why they stay with it.",
+  "take_kind": null,
+  "take": null,
+  "why": "A survey report on what leads Americans to choose a bank and why they stay with it.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "1e4998c78e7d",
@@ -671,7 +834,24 @@
   "summary": "",
   "hint": "luxury",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "A Vogue item whose title shows only the site name, so the actual story cannot be identified.",
+  "take_kind": null,
+  "take": null,
+  "why": "A Vogue item whose title shows only the site name, so the actual story cannot be identified.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "f503026f680c",
@@ -685,7 +865,24 @@
   "summary": "",
   "hint": null,
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "An opinion column critiquing JB Pritzker's approach in Illinois.",
+  "take_kind": null,
+  "take": null,
+  "why": "An opinion column critiquing JB Pritzker's approach in Illinois.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "5b25308389d2",
@@ -732,7 +929,24 @@
   "summary": "",
   "hint": null,
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "An opinion column titled 'Living with One Foot Raised' with no clear link to consumer finance or luxury.",
+  "take_kind": null,
+  "take": null,
+  "why": "An opinion column titled 'Living with One Foot Raised' with no clear link to consumer finance or luxury.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "c58a6f529445",
@@ -777,7 +991,24 @@
   "summary": "",
   "hint": null,
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "A market roundup covering energy and utilities stocks.",
+  "take_kind": null,
+  "take": null,
+  "why": "A market roundup covering energy and utilities stocks.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "ac7ad7039f14",
@@ -791,7 +1022,26 @@
   "summary": "",
   "hint": null,
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [
+   "Anthropic"
+  ],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "Anthropic has delayed a new AI model and is urging rules to slow AI development.",
+  "take_kind": null,
+  "take": null,
+  "why": "Anthropic has delayed a new AI model and is urging rules to slow AI development.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "50ae85588bfd",
@@ -1240,7 +1490,29 @@
   "summary": "",
   "hint": "spending_data",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "spending_data",
+   "luxury"
+  ],
+  "subcategory": "lifestyle",
+  "companies": [],
+  "relevance": 3,
+  "breaking": false,
+  "summary_ai": "Candice Bergen has sold her Central Park-facing apartment for $35 million.",
+  "take_kind": null,
+  "take": null,
+  "why": "Candice Bergen has sold her Central Park-facing apartment for $35 million.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "$35 million sale price"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "3b3b778e07a9",
@@ -1254,7 +1526,26 @@
   "summary": "",
   "hint": "lending",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "lending"
+  ],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "A TV commentator says buy now, pay later can help holiday shoppers stay on budget.",
+  "take_kind": "read",
+  "take": "Mainstream BNPL budgeting messaging for the holidays is useful backdrop for positioning installment features.",
+  "why": "Mainstream BNPL budgeting messaging for the holidays is useful backdrop for positioning installment features.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "334a0bbf6915",
@@ -1442,7 +1733,29 @@
   "summary": "",
   "hint": "wells",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [
+   "Wells Fargo",
+   "FedEx"
+  ],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "Wells Fargo's equity research sees 32% upside in FedEx Freight stock.",
+  "take_kind": null,
+  "take": null,
+  "why": "Wells Fargo's equity research sees 32% upside in FedEx Freight stock.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "32% upside"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "b96883a0bfce",
@@ -1780,7 +2093,28 @@
   "summary": "",
   "hint": "premium_cards",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "premium_cards"
+  ],
+  "subcategory": null,
+  "companies": [
+   "Hilton"
+  ],
+  "relevance": 3,
+  "breaking": false,
+  "summary_ai": "An explainer on the perks available at Hilton Honors Silver, Gold and Diamond status levels.",
+  "take_kind": "read",
+  "take": "Useful baseline for comparing hotel co-brand status-match perks against Hilton's own tier benefits.",
+  "why": "Useful baseline for comparing hotel co-brand status-match perks against Hilton's own tier benefits.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "7667ba321ebd",
@@ -1905,7 +2239,30 @@
   "summary": "",
   "hint": "premium_cards",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "premium_cards"
+  ],
+  "subcategory": null,
+  "companies": [
+   "Marriott"
+  ],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "Upgraded Points reports a Marriott Bonvoy promotion offering 5,000 bonus points on citizenM stays, plus other offers.",
+  "take_kind": null,
+  "take": null,
+  "why": "Upgraded Points reports a Marriott Bonvoy promotion offering 5,000 bonus points on citizenM stays, plus other offers.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "5,000 bonus points"
+  ],
+  "low_confidence": "Promo terms and end date unknown",
+  "enrich_v": 3
  },
  {
   "id": "f9747eb80a78",
@@ -2089,7 +2446,28 @@
   "summary": "",
   "hint": null,
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [
+   "Robinhood"
+  ],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "WSJ reports Robinhood plans to launch weekend trading in stocks and ETFs in January.",
+  "take_kind": null,
+  "take": null,
+  "why": "WSJ reports Robinhood plans to launch weekend trading in stocks and ETFs in January.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "January launch"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "5fb92d778cbe",
@@ -2436,7 +2814,30 @@
   "summary": "",
   "hint": "premium_cards",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "premium_cards"
+  ],
+  "subcategory": null,
+  "companies": [
+   "American Airlines"
+  ],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "Upgraded Points publishes a guide to 26 ways to earn American AAdvantage miles.",
+  "take_kind": null,
+  "take": null,
+  "why": "Upgraded Points publishes a guide to 26 ways to earn American AAdvantage miles.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "26 ways"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "9eaeec7223be",
@@ -2844,7 +3245,26 @@
   "summary": "",
   "hint": "spending_data",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "spending_data"
+  ],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "Mortgage lenders expect demand to slow after a rise in second-quarter mortgage activity.",
+  "take_kind": null,
+  "take": null,
+  "why": "Mortgage lenders expect demand to slow after a rise in second-quarter mortgage activity.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "9a3b22dbaef6",
@@ -3286,7 +3706,26 @@
   "summary": "",
   "hint": "premium_cards",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "premium_cards"
+  ],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "Upgraded Points offers a step-by-step guide to booking flights to Paris with points and miles.",
+  "take_kind": null,
+  "take": null,
+  "why": "Upgraded Points offers a step-by-step guide to booking flights to Paris with points and miles.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "79f3a78ac036",
@@ -3370,7 +3809,27 @@
   "summary": "",
   "hint": "premium_cards",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "premium_cards",
+   "luxury"
+  ],
+  "subcategory": "travel",
+  "companies": [],
+  "relevance": 3,
+  "breaking": false,
+  "summary_ai": "Upgraded Points ranks eight Paris hotels that offer strong value when booked with points.",
+  "take_kind": "read",
+  "take": "Points-funded luxury hotel stays shape affluent travelers' expectations of premium card hotel benefits.",
+  "why": "Points-funded luxury hotel stays shape affluent travelers' expectations of premium card hotel benefits.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "446eb3bd845a",
@@ -3564,7 +4023,26 @@
   "summary": "",
   "hint": null,
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "luxury"
+  ],
+  "subcategory": "goods_retail",
+  "companies": [],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "WSJ profiles an unexpected hit product that reshaped a bold watchmaking brand.",
+  "take_kind": null,
+  "take": null,
+  "why": "WSJ profiles an unexpected hit product that reshaped a bold watchmaking brand.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "a0334fb7db20",
@@ -3678,10 +4156,32 @@
   "source_type": "rss",
   "published": "2026-11-30T19:00:00Z",
   "fetched": "2026-12-02T08:06:20Z",
-  "summary": "Luisa Gomez-Bravo, a nearly three-decade veteran of BBVA, will join NatWest in January. Her predecessor, Katie Murray, will leave after the U.K. bank discloses its full-year results.",
+  "summary": "",
   "hint": null,
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [
+   "NatWest",
+   "BBVA"
+  ],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "NatWest appoints BBVA veteran Luisa Gomez-Bravo as CFO in January, succeeding retiring Katie Murray.",
+  "take_kind": null,
+  "take": null,
+  "why": "NatWest appoints BBVA veteran Luisa Gomez-Bravo as CFO in January, succeeding retiring Katie Murray.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "January start"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "99f7a7bb03ac",
@@ -3806,7 +4306,29 @@
   "summary": "",
   "hint": "spending_data",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "luxury",
+   "spending_data"
+  ],
+  "subcategory": "goods_retail",
+  "companies": [
+   "Porsche"
+  ],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "Project Gold, the final air-cooled Porsche 911, is back up for auction.",
+  "take_kind": null,
+  "take": null,
+  "why": "Project Gold, the final air-cooled Porsche 911, is back up for auction.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "a3b7805dc1eb",
@@ -4072,7 +4594,31 @@
   "summary": "",
   "hint": "nyc_dining",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "nyc_dining"
+  ],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "Esquire named the restaurant Junior among its best new restaurants.",
+  "take_kind": null,
+  "take": null,
+  "why": "Esquire named the restaurant Junior among its best new restaurants.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": {
+   "venue": "Junior",
+   "neighborhood": null,
+   "kind": "other",
+   "booking": null
+  },
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "cf07d0406593",
@@ -5446,7 +5992,28 @@
   "summary": "",
   "hint": "premium_cards",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "premium_cards"
+  ],
+  "subcategory": null,
+  "companies": [
+   "American Express"
+  ],
+  "relevance": 3,
+  "breaking": false,
+  "summary_ai": "Upgraded Points has published an updated list of international American Express Centurion Lounge locations.",
+  "take_kind": "read",
+  "take": "Centurion's international footprint sets the lounge benchmark that competing premium cards will be measured against.",
+  "why": "Centurion's international footprint sets the lounge benchmark that competing premium cards will be measured against.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "f05d282a2ce1",
@@ -6328,7 +6895,24 @@
   "summary": "",
   "hint": null,
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "WSJ reports that Dario Amodei is calling for speed limits on self-improving AI development.",
+  "take_kind": null,
+  "take": null,
+  "why": "WSJ reports that Dario Amodei is calling for speed limits on self-improving AI development.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "47422a5697e2",
@@ -7023,7 +7607,26 @@
   "summary": "",
   "hint": "luxury",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [
+   "Moncler"
+  ],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "Moncler has posted a sales support advisor job at Holt Renfrew Bloor in Toronto.",
+  "take_kind": null,
+  "take": null,
+  "why": "Moncler has posted a sales support advisor job at Holt Renfrew Bloor in Toronto.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "67b5d4458e04",
@@ -8045,7 +8648,30 @@
   "summary": "",
   "hint": "spending_data",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "luxury"
+  ],
+  "subcategory": "goods_retail",
+  "companies": [
+   "Sotheby's"
+  ],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "Sotheby's has scheduled an Important Watches auction in New York for early December 2026.",
+  "take_kind": null,
+  "take": null,
+  "why": "Sotheby's has scheduled an Important Watches auction in New York for early December 2026.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "Dec. 7, 2026"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "28df01e906b9",
@@ -8353,7 +8979,30 @@
   "summary": "",
   "hint": "premium_cards",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "luxury"
+  ],
+  "subcategory": "travel",
+  "companies": [
+   "Hyatt"
+  ],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "An award alert flagged Park Hyatt Tokyo nights from 35K points, though the deal has since expired.",
+  "take_kind": null,
+  "take": null,
+  "why": "An award alert flagged Park Hyatt Tokyo nights from 35K points, though the deal has since expired.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "From 35K per night"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "a4ab20d1fac9",
@@ -8509,7 +9158,24 @@
   "summary": "",
   "hint": null,
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "WSJ reports German inflation fell again, though price pressures remain a concern.",
+  "take_kind": null,
+  "take": null,
+  "why": "WSJ reports German inflation fell again, though price pressures remain a concern.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "7e3cddae8ca2",
@@ -9608,7 +10274,24 @@
   "summary": "",
   "hint": null,
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "The dollar rose as tech stocks recovered and traders increased bets on a December Fed rate hike.",
+  "take_kind": null,
+  "take": null,
+  "why": "The dollar rose as tech stocks recovered and traders increased bets on a December Fed rate hike.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "a1613a1162e8",
@@ -9694,7 +10377,29 @@
   "summary": "",
   "hint": "wells",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [
+   "Wells Fargo",
+   "Salesforce"
+  ],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "Wells Fargo analysts lowered their Salesforce price target to $215, citing concerns about acquisition-led growth.",
+  "take_kind": null,
+  "take": null,
+  "why": "Wells Fargo analysts lowered their Salesforce price target to $215, citing concerns about acquisition-led growth.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "$215 price target"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "6ea61a38b5a1",
@@ -9708,7 +10413,26 @@
   "summary": "",
   "hint": "nyc_dining",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "luxury"
+  ],
+  "subcategory": "dining",
+  "companies": [],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "Esquire has published its 2026 list of the best new restaurants in America.",
+  "take_kind": "take",
+  "take": "Scan the New York entries for dining partner or card-perk restaurant targets before the next partner review.",
+  "why": "Scan the New York entries for dining partner or card-perk restaurant targets before the next partner review.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "1a19f411b9b9",
@@ -10378,7 +11102,26 @@
   "summary": "",
   "hint": "spending_data",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "spending_data"
+  ],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "The Robin Report argues that prediction markets could pull consumer spending away from traditional retail.",
+  "take_kind": "read",
+  "take": "Prediction-market betting may compete with discretionary card spend, so it is worth tracking in spending data.",
+  "why": "Prediction-market betting may compete with discretionary card spend, so it is worth tracking in spending data.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "2de490e9af48",
@@ -10950,7 +11693,26 @@
   "summary": "",
   "hint": "spending_data",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [
+   "spending_data"
+  ],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 3,
+  "breaking": false,
+  "summary_ai": "Record Black Friday shopping is raising questions about underlying consumer financial strain beneath the headline sales figures.",
+  "take_kind": "read",
+  "take": "Record headline spend can mask credit stress, so check whether affluent cardholders are the ones driving the strength.",
+  "why": "Record headline spend can mask credit stress, so check whether affluent cardholders are the ones driving the strength.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "b396a527adbd",
@@ -12185,7 +12947,24 @@
   "summary": "",
   "hint": "premium_cards",
   "also": [],
-  "enriched": false
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "A sportsbook roundup ranks betting sites and credit cards used for wagering, with no premium card or partnership development.",
+  "take_kind": null,
+  "take": null,
+  "why": "A sportsbook roundup ranks betting sites and credit cards used for wagering, with no premium card or partnership development.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "7bae3b34bda5",

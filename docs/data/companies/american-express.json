@@ -5,6 +5,78 @@
  "vets": [],
  "items": [
   {
+   "id": "116cade93e87",
+   "title": "Current Amex Offers",
+   "url": "https://frequentmiler.com/current-amex-offers/",
+   "source": "Frequent Miler",
+   "source_type": "rss",
+   "published": "2026-12-05T00:45:22Z",
+   "relevance": 3,
+   "why": "Amex offers are a standing retail and travel value layer worth tracking when benchmarking partner perks.",
+   "summary_ai": "A standing roundup of American Express merchant offers that cardholders, including authorized users, can add to their accounts.",
+   "take": "Amex offers are a standing retail and travel value layer worth tracking when benchmarking partner perks.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Targeted offers, eligibility varies",
+   "sections": [
+    "premium_cards",
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "15d978d526f9",
+   "title": "Airport authority faces lawsuit over American Express lounge records",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTHdVVUg2VF9uTVdnUWhCQ1BYaGg3Q2htTWpEQWxOSlpzVFZtVEhKemgtVWUyQ3RtanJ4U3JhamQ5LUhEdkdRWjNMQmVvbkUyeHNtMXJnRUxnY014eGEzQXU0Z1NXZ3BQMGFTMExyV3BHX2l0UlNMTmpSQU53YUk4Q0ZnQkJBV0d1TjNPSy1QbzlkUS1tUk1UcU0wQUw4Wm90S203bE9GUUQ3UXEzREVvMzJSOXVMTlB1a1luSWFEUVVLWnlQMzBCYk5TSWxSN3dNSEpBYUQyNHYwcWJuVFhGNUxoMWdvMTdwNDI2UWRR?oc=5",
+   "source": "Nashville Post",
+   "source_type": "gnews",
+   "published": "2026-12-04T21:00:00Z",
+   "relevance": 3,
+   "why": "Scrutiny of lounge access records could push issuers to tighten how lounge usage data is shared with partners.",
+   "summary_ai": "A lawsuit targets an airport authority over records tied to American Express lounge access.",
+   "take": "Scrutiny of lounge access records could push issuers to tighten how lounge usage data is shared with partners.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "40f4ea3260bf",
+   "title": "AmEx Platinum Adds Airbnb Lodging Perks and a New $250 Experiences Credit",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMGpESnN3SlZyS2N4S3p0V212Tmc4NVhwUm1GMFNERWphVWVaNldmQjFwVWVHenZiQTZza2NyeDRVcWNQRUVxMDB2cDAwMFZ6QXFtM2laZ0gtS1d3YU5sdDlWRFgyT1NKZjE0T1lvd2U3QzdubkhlNzhNbmh4YXFmd3dCZUNWZzJDM3ZwZ2h4a1Y1UFZxVGRCVVhnMEVRb3Blb3VPQUU3RlpMYTBEeW42MTc1R01TNFR2SEY0?oc=5",
+   "source": "US News Money",
+   "source_type": "gnews",
+   "published": "2026-12-04T20:19:00Z",
+   "relevance": 5,
+   "why": "A major lodging brand now sits inside the flagship card; benchmark our travel credits and lodging partner terms against this.",
+   "summary_ai": "The Amex Platinum now includes Airbnb lodging perks and a new $250 experiences credit.",
+   "take": "A major lodging brand now sits inside the flagship card; benchmark our travel credits and lodging partner terms against this.",
+   "take_kind": "take",
+   "partner": "Airbnb",
+   "benefit_move": true,
+   "benefit_type": "hotel",
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": true,
+   "data_points": [
+    "$250 experiences credit"
+   ],
+   "also": []
+  },
+  {
    "id": "5e50ad42ec0e",
    "title": "Amex Fine Hotels + Resorts (FHR): Benefits, Booking Tips, And Whether It’s Worth It",
    "url": "https://onemileatatime.com/guides/amex-fine-hotels-resorts/",
@@ -1539,6 +1611,54 @@
    "also": []
   },
   {
+   "id": "5c3092d189c3",
+   "title": "American Express Membership Rewards: Ultimate Guide",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVBFcHBIeTBkVFJhYzY2TEh3Zk9rZVZlYUJlOEUwZmNfRFZ2R0d1Nkx1TkdoSHFQSEtjUzZBR1BmVFg2NEpkd3ZIeWN3cXVVc0VHdjN6c09sNlBXRTJuXzJ2UF9FaUNtVXNIeDI5NUNSVTZyNUJlODl3REViUWx3NkpXYkFzWkd3MGJN?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-01T16:10:06Z",
+   "relevance": 2,
+   "why": "An evergreen guide explains how American Express Membership Rewards points are earned, transferred and redeemed.",
+   "summary_ai": "An evergreen guide explains how American Express Membership Rewards points are earned, transferred and redeemed.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "8e3f6fd1bad5",
+   "title": "The Best Ways To Redeem 60,000 Amex Rewards Points [2018]",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYzJJTFh2ZUpQbms4N3JGb1N2d1ZrRDl0bjZBWTluZlk4TjNzbThYZ1d0SHJnS1NCQ3UwaVMyTWFyOWYyVExLbndEOGVpdDRoWS1HYldzNTE4V19kaVF3ZDY2TzByM3dmMUQ1d0ltTWpHS3pBNEZ2VzBBeWI4dGxxOFk0SzU?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-01T16:09:54Z",
+   "relevance": 1,
+   "why": "A 2018 article outlines redemption options for 60,000 American Express points, and the content is now outdated.",
+   "summary_ai": "A 2018 article outlines redemption options for 60,000 American Express points, and the content is now outdated.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [
+    "60,000 points"
+   ],
+   "also": []
+  },
+  {
    "id": "608e8711b86a",
    "title": "Already have Chase and Amex rewards cards? Here's what to get next",
    "url": "https://thepointsguy.com/credit-cards/best-rewards-cards-after-chase-amex/",
@@ -1589,6 +1709,31 @@
    "also": []
   },
   {
+   "id": "232aaf9d60c0",
+   "title": "[Expired] New Amex Offer: Save $250 on Korean Air Flights Through Amex Travel [Targeted]",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85dUxBQ3lFSkFQeG1ST3BsY09GVHdsck9ITnZRUnVSanR0bXdPZFZELU8zSXdwMVgyZ3VfZi1icWNKR1AwUTFYYXNqR1FrdERNZGJtQTZoOE05QXVkX21rTzU0T1g?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-01T14:33:46Z",
+   "relevance": 2,
+   "why": "Amex offered a targeted $250 credit on Korean Air flights booked through Amex Travel, and the offer has expired.",
+   "summary_ai": "Amex offered a targeted $250 credit on Korean Air flights booked through Amex Travel, and the offer has expired.",
+   "take": null,
+   "take_kind": null,
+   "partner": "Korean Air",
+   "benefit_move": true,
+   "benefit_type": "airline",
+   "low_confidence": "Expired, targeted offer",
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$250 offer value"
+   ],
+   "also": []
+  },
+  {
    "id": "e2a48566a72e",
    "title": "How the Amex Business Gold Card Can Reduce Your Startup’s Costs",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JZ3BlZHF5VlRETFYzQU14aDlubFN3b1k0UjJzRDdieXVuakl4MXZ0VHh3X2d5bll5amFNc1FmeVR1THl6UW93N1JuX3ZDMFlrUW5nWkY5M2F5SUNWNnJ3Q3NhakxSeGNtc3JrOUlLNFJobl9DcTBoX2VWYi0?oc=5",
@@ -1609,6 +1754,32 @@
    ],
    "breaking": false,
    "data_points": [],
+   "also": []
+  },
+  {
+   "id": "e210b278d791",
+   "title": "30% Bonus From Amex to Virgin Atlantic [Ends November 30]",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBaFlPeDdIdmhhZHdiTm9aM0ZGcU9zbzJnZVBZaHJGc1R2MDJqZVZMVTVncnhZdHFvVjZ2Y21kSi1ZNnUzQWxBSGxvY1J1WG5KaF90d19XUXNVdGQ3d0xmcFVGRFNxb1hfc3B0eDNBRUV1ekl0U2RR?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-01T14:26:25Z",
+   "relevance": 3,
+   "why": "Transfer bonuses on this route signal Amex is pushing Virgin Atlantic redemptions; track demand.",
+   "summary_ai": "Amex is running a 30% transfer bonus to Virgin Atlantic, available until November 30.",
+   "take": "Transfer bonuses on this route signal Amex is pushing Virgin Atlantic redemptions; track demand.",
+   "take_kind": "read",
+   "partner": "Virgin Atlantic",
+   "benefit_move": true,
+   "benefit_type": "offer",
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [
+    "30% transfer bonus",
+    "Ends November 30"
+   ],
    "also": []
   },
   {
@@ -1634,6 +1805,31 @@
    "data_points": [
     "$99 Oura Ring 5",
     "Through November 30"
+   ],
+   "also": []
+  },
+  {
+   "id": "766004cb504a",
+   "title": "[Expired] New Amex Offer: Get $225 Cash-Back With ITA Airways [Targeted]",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nUnlyV3VIOWpDcnhYRDFwaGVsVFJORHVKdjhCUDJWLWNqcFgyS2V5bFg3Qkc5WENCbkFEM1RxbVFIcWVCZ1YzS01YbVF1MDFXdF8tdUJPUFBuTDRyN3ZKZFRXRjdVZw?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-01T13:28:41Z",
+   "relevance": 2,
+   "why": "Airline-linked targeted spend offers show issuer co-marketing patterns; expired, so use as a benchmark, not a current benefit.",
+   "summary_ai": "American Express ran a targeted offer giving $225 cash back on ITA Airways spending, now expired.",
+   "take": "Airline-linked targeted spend offers show issuer co-marketing patterns; expired, so use as a benchmark, not a current benefit.",
+   "take_kind": "read",
+   "partner": "ITA Airways",
+   "benefit_move": true,
+   "benefit_type": "offer",
+   "low_confidence": "Targeted and expired offer",
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$225 cash back"
    ],
    "also": []
   },
@@ -1753,6 +1949,56 @@
    ],
    "breaking": false,
    "data_points": [],
+   "also": []
+  },
+  {
+   "id": "9320f4e4f636",
+   "title": "Best credit cards to use at Costco, Sam’s Club and BJ’s Wholesale",
+   "url": "https://frequentmiler.com/best-credit-cards-to-use-at-warehouse-stores/",
+   "source": "Frequent Miler",
+   "source_type": "rss",
+   "published": "2026-12-01T03:45:37Z",
+   "relevance": 2,
+   "why": "A guide ranks which credit cards earn the most at Costco, Sam's Club and BJ's Wholesale.",
+   "summary_ai": "A guide ranks which credit cards earn the most at Costco, Sam's Club and BJ's Wholesale.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "4c9099f9f2ba",
+   "title": "Can both a primary cardholder and AU earn the same Amex Offer? | Question of the Week Ep24 | 11-30-26",
+   "url": "https://frequentmiler.com/can-both-a-primary-cardholder-and-au-earn-the-same-amex-offer-question-of-the-week-ep24-11-30-26/",
+   "source": "Frequent Miler",
+   "source_type": "rss",
+   "published": "2026-11-30T23:45:30Z",
+   "relevance": 2,
+   "why": "Shared offer eligibility rules shape how authorized user benefits are marketed and used across the card base.",
+   "summary_ai": "A Frequent Miler Q&A asks whether a primary cardholder and an authorized user can both use the same Amex Offer.",
+   "take": "Shared offer eligibility rules shape how authorized user benefits are marketed and used across the card base.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Community Q&A, not official policy",
+   "sections": [
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$150 spend",
+    "1200 Membership Rewards points",
+    "Up to 3 times"
+   ],
    "also": []
   },
   {
@@ -1881,6 +2127,29 @@
    "data_points": [
     "100x points"
    ],
+   "also": []
+  },
+  {
+   "id": "9d1fc4f7d1a7",
+   "title": "Full List of International American Express Centurion Lounges",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY2RJd09zLWFtcHBoMXNjRmF3Rk9wTklMVDlSRkx5b3R5VTVhUUFWMHN0WS0yTjBBS04xYzVFX003OWZ6LUNxYURSU1YxNDdWT015UFkzdkZoaVV4UFFpcVVaZG1kTDNvakNiRFJrdTlJS3F1SGR4MDgwU2pxWGxpMUxUa1NUTV9ZbFE?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-11-30T17:04:25Z",
+   "relevance": 3,
+   "why": "Centurion's international footprint sets the lounge benchmark that competing premium cards will be measured against.",
+   "summary_ai": "Upgraded Points has published an updated list of international American Express Centurion Lounge locations.",
+   "take": "Centurion's international footprint sets the lounge benchmark that competing premium cards will be measured against.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [],
    "also": []
   },
   {
