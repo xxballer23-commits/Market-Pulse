@@ -1,0 +1,29 @@
+{
+ "name": "Wall Street Journal",
+ "slug": "wall-street-journal",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "849b64b8a083",
+   "title": "Print Edition | Wall Street Journal",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80YlBrRnNVSHVwNkZTcXBQRjVSeFFGVHFBSmhzQWhoUEY0VTRZYnNPZWstbmhkOTl4R19yZWVyUUN0RkgxSUhJMV9WeGFFT0lOakZDSG5qXzMxNnVKMzR1LXZR?oc=5",
+   "source": "WSJ",
+   "source_type": "gnews",
+   "published": "2026-12-05T08:00:00Z",
+   "relevance": 1,
+   "why": "Generic WSJ print edition index page with no identifiable story.",
+   "summary_ai": "Generic WSJ print edition index page with no identifiable story.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  }
+ ]
+}
