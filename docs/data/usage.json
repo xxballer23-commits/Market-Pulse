@@ -498,15 +498,15 @@
    }
   },
   "2026-12-06": {
-   "input_tokens": 68778,
-   "output_tokens": 97095,
+   "input_tokens": 109919,
+   "output_tokens": 145657,
    "web_searches": 0,
-   "calls": 22,
+   "calls": 35,
    "by_task": {
     "enrich": {
-     "calls": 22,
-     "input_tokens": 68778,
-     "output_tokens": 97095,
+     "calls": 35,
+     "input_tokens": 109919,
+     "output_tokens": 145657,
      "web_searches": 0,
      "model": "claude-haiku-5-5"
     }

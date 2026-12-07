@@ -1,0 +1,29 @@
+{
+ "name": "New York Times",
+ "slug": "new-york-times",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "424035aaf08f",
+   "title": "New York Times Shuts Down APIs After Content Scraping Suits",
+   "url": "https://www.pymnts.com/api/2026/new-york-times-shuts-down-apis-after-content-scraping-suits/",
+   "source": "PYMNTS",
+   "source_type": "rss",
+   "published": "2026-12-07T01:40:45Z",
+   "relevance": 1,
+   "why": "The New York Times reportedly shuts down its APIs to protect content amid scraping lawsuits.",
+   "summary_ai": "The New York Times reportedly shuts down its APIs to protect content amid scraping lawsuits.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  }
+ ]
+}
