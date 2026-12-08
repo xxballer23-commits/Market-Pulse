@@ -1,0 +1,31 @@
+{
+ "name": "S&P",
+ "slug": "sandp",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "8abee53f024a",
+   "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+   "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+   "source": "CNBC Finance",
+   "source_type": "rss",
+   "published": "2026-12-08T16:48:19Z",
+   "relevance": 1,
+   "why": "Kalshi and S&P are building indexes tied to the 30 NBA teams while CME expands its sports futures offerings.",
+   "summary_ai": "Kalshi and S&P are building indexes tied to the 30 NBA teams while CME expands its sports futures offerings.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [
+    "30 NBA teams"
+   ],
+   "also": []
+  }
+ ]
+}
