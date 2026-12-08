@@ -1,7 +1,24 @@
 {
  "name": "Viator",
  "slug": "viator",
- "watch": null,
+ "watch": {
+  "name": "Viator",
+  "slug": "viator",
+  "category": "entertainment",
+  "what": "Tours and experiences booking marketplace owned by TripAdvisor",
+  "why_fit": "Experience bookings suit a premium experiences credit, a category Amex just boosted with a new $250 credit",
+  "status": "emerging",
+  "added": "2026-12-07",
+  "updated": "2026-12-07",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "status": "emerging",
+    "note": "Running a targeted Chase Offer for 8% back on up to $125 spend, plus a separate Amex offer, showing issuers already use it for card-linked perks.",
+    "url": "https://frequentmiler.com/viator-tripadvisor-experiences-chase-offer-get-8-back-on-up-to-125-spend/"
+   }
+  ]
+ },
  "vets": [],
  "items": [
   {

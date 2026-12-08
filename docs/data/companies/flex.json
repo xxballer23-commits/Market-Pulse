@@ -1,7 +1,24 @@
 {
  "name": "Flex",
  "slug": "flex",
- "watch": null,
+ "watch": {
+  "name": "Flex",
+  "slug": "flex",
+  "category": "fintech",
+  "what": "Miami-based fintech serving high-net-worth business owners",
+  "why_fit": "Targets the Centurion-style affluent segment and is building travel perks that could compete with premium business card benefits",
+  "status": "emerging",
+  "added": "2026-12-07",
+  "updated": "2026-12-07",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "status": "emerging",
+    "note": "Acquired hotel tech startup Selfbook to push into travel and is targeting Amex Centurion holders.",
+    "url": "https://www.bankingdive.com/news/flex-steps-into-travel-with-selfbook-deal/876184/"
+   }
+  ]
+ },
  "vets": [],
  "items": [
   {

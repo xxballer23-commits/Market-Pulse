@@ -1,7 +1,24 @@
 {
  "name": "ResortPass",
  "slug": "resortpass",
- "watch": null,
+ "watch": {
+  "name": "ResortPass",
+  "slug": "resortpass",
+  "category": "travel",
+  "what": "Day-pass marketplace for resort pools, spas and cabanas",
+  "why_fit": "Stay-free luxury access is an easy fit for a wellness or experiences credit for affluent cardholders",
+  "status": "emerging",
+  "added": "2026-12-07",
+  "updated": "2026-12-07",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "status": "emerging",
+    "note": "Airbnb expanded its ResortPass deal to 100+ markets, selling pool and spa access without a stay.",
+    "url": "https://skift.com/2026/12/02/airbnb-expands-resortpass-deal-to-100-markets-no-stay-needed-exclusive/"
+   }
+  ]
+ },
  "vets": [],
  "items": [
   {

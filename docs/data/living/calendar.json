@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:55:31Z",
+ "updated": "2026-12-08T00:05:47Z",
  "entries": [
   {
    "date": "2026-11-30",
@@ -23,14 +23,6 @@
    "type": "event",
    "company": null,
    "url": "https://www.artbasel.com/miami-beach",
-   "confirmed": true
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Federal Reserve G.19 Consumer Credit release (3:00pm ET), tracks revolving credit and card balances",
-   "type": "regulatory",
-   "company": "Federal Reserve",
-   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
    "confirmed": true
   },
   {
@@ -67,7 +59,7 @@
   },
   {
    "date": "2027-01-14",
-   "title": "JPMorgan Chase Q4 2026 earnings (call 8:30am ET). Just outside the 6-week window, listed as the first big-bank report",
+   "title": "JPMorgan Chase Q4 2026 earnings (call 8:30am ET). First big-bank report",
    "type": "earnings",
    "company": "JPMorgan Chase",
    "url": "https://www.jpmorganchase.com/ir/news/2025/jpmc-announces-conference-calls-to-review-first-quarter-second-quarter-third-quarter-and-fourth-quarter-2026-earnings",
@@ -75,7 +67,7 @@
   },
   {
    "date": "2027-01-14",
-   "title": "Wells Fargo Q4 2026 earnings (release about 7:00am ET, call 10:00am ET). Just outside the 6-week window",
+   "title": "Wells Fargo Q4 2026 earnings (release about 7:00am ET, call 10:00am ET)",
    "type": "earnings",
    "company": "Wells Fargo",
    "url": "https://newsroom.wf.com/news-releases/news-details/2026/Wells-Fargo-Updates-2026-Earnings-Release-Date-Information/default.aspx",
@@ -83,7 +75,7 @@
   },
   {
    "date": "2027-01-14",
-   "title": "Citi Q4 2026 earnings (release about 8am ET, call 11:00am ET). Just outside the 6-week window",
+   "title": "Citi Q4 2026 earnings (release about 8am ET, call 11:00am ET)",
    "type": "earnings",
    "company": "Citi",
    "url": "https://www.citigroup.com/global/news/press-release/2025/citi-third-fourth-quarter-2025-and-2026-earnings-calls",
@@ -91,15 +83,31 @@
   },
   {
    "date": "2027-01-15",
-   "title": "Bank of America Q4 2026 earnings (release about 6:45am ET, call 8:30am ET). Just outside the 6-week window",
+   "title": "Bank of America Q4 2026 earnings (release about 6:45am ET, call 8:30am ET)",
    "type": "earnings",
    "company": "Bank of America",
    "url": "https://www.stocktitan.net/news/BAC/bank-of-america-announces-fourth-quarter-2026-and-quarterly-2027-8i4xd8fgz18h.html",
    "confirmed": true
   },
   {
+   "date": "2027-01-15",
+   "title": "Richemont trading update for the quarter ended Dec 31, 2026 (Richemont's annual report lists only 'January 2027'; the 15 Jan date is an estimate based on last year's 15 Jan 2026 update)",
+   "type": "earnings",
+   "company": "Richemont",
+   "url": "https://www.richemont.com/investors/corporate-calendar/",
+   "confirmed": false
+  },
+  {
+   "date": "2027-01-20",
+   "title": "Synchrony Q4 2026 earnings (estimated; last year's Q4 call was Jan 27, 2026 at 8:00am ET, 2026 Q4 date not yet found)",
+   "type": "earnings",
+   "company": "Synchrony",
+   "url": "https://fortune.com/company-assets/769/quartr/earnings-release-8-k-2072f-2026-01-27-11-35-53.pdf",
+   "confirmed": false
+  },
+  {
    "date": "2027-01-21",
-   "title": "Capital One Q4 2026 earnings (estimated; sources split between Jan 19, Jan 21 and Jan 26, no company confirmation found). Outside the 6-week window",
+   "title": "Capital One Q4 2026 earnings (estimated; sources split between Jan 19, Jan 21 and Jan 26, no company confirmation found)",
    "type": "earnings",
    "company": "Capital One",
    "url": "https://quartr.com/companies/capital-one-financial-corporation_4980",
@@ -107,15 +115,39 @@
   },
   {
    "date": "2027-01-22",
-   "title": "American Express Q4 2026 earnings (estimated; company has announced 2026 call dates only through Q3, and aggregators split between Jan 22 and Jan 29). Outside the 6-week window",
+   "title": "American Express Q4 2026 earnings (estimated; company has announced 2026 call dates only through Q3, and aggregators split between Jan 22 and Jan 29)",
    "type": "earnings",
    "company": "American Express",
    "url": "https://www.tipranks.com/stocks/axp/earnings",
    "confirmed": false
   },
   {
+   "date": "2027-01-28",
+   "title": "Mastercard Q4 2026 earnings (before the open; TipRanks lists as confirmed, MarketBeat lists as estimated)",
+   "type": "earnings",
+   "company": "Mastercard",
+   "url": "https://tipranks.com/stocks/ma/earnings?amp=",
+   "confirmed": false
+  },
+  {
+   "date": "2027-01-28",
+   "title": "Visa fiscal Q1 2027 earnings (tentative, not company-confirmed)",
+   "type": "earnings",
+   "company": "Visa",
+   "url": "https://www.investing.com/news/stock-market-news/visa-earnings-analysis-questions-answered-and-next-catalysts-93CH-4980277",
+   "confirmed": false
+  },
+  {
+   "date": "2027-01-29",
+   "title": "SoFi Q4 2026 earnings (estimated; aggregators split between Jan 29 and Feb 1, company has not announced a date)",
+   "type": "earnings",
+   "company": "SoFi",
+   "url": "https://www.marketbeat.com/stocks/NASDAQ/SOFI/earnings/",
+   "confirmed": false
+  },
+  {
    "date": "2027-02-01",
-   "title": "Capri Holdings fiscal Q3 2027 earnings (estimated by aggregator, not company-confirmed). Outside the 6-week window",
+   "title": "Capri Holdings fiscal Q3 2027 earnings (estimated by aggregator, not company-confirmed)",
    "type": "earnings",
    "company": "Capri Holdings",
    "url": "https://www.fxempire.com/stocks/cpri/earnings",
@@ -123,7 +155,7 @@
   },
   {
    "date": "2027-02-04",
-   "title": "Tapestry fiscal Q2 2027 earnings (company-stated date). Outside the 6-week window",
+   "title": "Tapestry fiscal Q2 2027 earnings (company-stated date)",
    "type": "earnings",
    "company": "Tapestry",
    "url": "https://finance.yahoo.com/markets/stocks/articles/tapestry-inc-reports-fiscal-2027-114500872.html",
@@ -131,7 +163,7 @@
   },
   {
    "date": "2027-02-04",
-   "title": "Affirm fiscal Q2 2027 earnings (estimated; aggregators also show Feb 11, so treat as unconfirmed). Outside the 6-week window",
+   "title": "Affirm fiscal Q2 2027 earnings (estimated; aggregators also show Feb 11, so treat as unconfirmed)",
    "type": "earnings",
    "company": "Affirm",
    "url": "https://finance.yahoo.com/quote/AFRM/",
@@ -139,7 +171,7 @@
   },
   {
    "date": "2027-02-12",
-   "title": "Hermes 2026 annual results (8:00am CET, per company calendar). Outside the 6-week window",
+   "title": "Hermes 2026 annual results (8:00am CET, per company calendar)",
    "type": "earnings",
    "company": "Hermes",
    "url": "https://finance.hermes.com/en/calendar/",

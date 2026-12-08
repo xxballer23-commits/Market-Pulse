@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:55:10Z",
+ "updated": "2026-12-08T00:05:27Z",
  "indicators": [
   {
    "id": "citi_luxury_spend",
@@ -76,6 +76,15 @@
      "note": "Week of Nov 16 to Nov 22. Down from 34 the prior week. Priciest deal was the 176 Perry Street condo asking $28.8M.",
      "url": "https://therealdeal.com/new-york/2026/11/23/hugh-jackman-inks-deal-to-sell-wv-triplex-asking-29m/",
      "added": "2026-11-30"
+    },
+    {
+     "period": "2026-W49",
+     "date": "2026-12-06",
+     "value": 38.0,
+     "display": "38 contracts",
+     "note": "Week of Nov 30 to Dec 6. Up 10 from the prior week. 19 were trophy deals asking $10M+, the most since March 2013. Priciest was a 125 Perry Street penthouse asking $85M.",
+     "url": "https://wisevoter.com/world/us/ny/new-york-city/2026/12/07/manhattan-trophy-property-contracts-week",
+     "added": "2026-12-07"
     }
    ],
    "group": "real_estate"
@@ -138,6 +147,15 @@
      "note": "51 of 56 lots sold. Total was $145.9M with fees. Two lots were withdrawn at the last moment and the result came in below pre-sale expectations.",
      "url": "https://www.artnews.com/art-news/market/christies-21st-century-art-sale-november-2026-1234806916/",
      "added": "2026-11-20"
+    },
+    {
+     "period": "Phillips New York Watch Auction, Dec 5-6 2026",
+     "date": "2026-12-06",
+     "value": 100.0,
+     "display": "100% sell-through",
+     "note": "All 196 lots sold for $110.1M with fees, the highest total ever for a watch auction. Hammer total was $87.9M against a high pre-sale estimate of $50.5M.",
+     "url": "https://www.thebrief.news/en/standard/article/51205/phillips-watch-auction-brings-in-1101-million-the-most-ever-for-a-timepiece-sale",
+     "added": "2026-12-07"
     }
    ],
    "group": "auction"
@@ -210,6 +228,15 @@
      "note": "Top lot of a $145.9M sale that closed New York's fall auction week.",
      "url": "https://www.artnews.com/art-news/market/christies-21st-century-art-sale-november-2026-1234806916/",
      "added": "2026-11-20"
+    },
+    {
+     "period": "Phillips New York Watch Auction, Dec 5-6 2026",
+     "date": "2026-12-06",
+     "value": null,
+     "display": "F.P. Journe Tourbillon Souscription No. 13, $8.83M, Phillips",
+     "note": "Top lot of a record $110.1M two-day watch sale. Sold to an anonymous phone bidder after about ten minutes of bidding.",
+     "url": "https://www.phillips.com/auction/NY080226",
+     "added": "2026-12-07"
     }
    ]
   },

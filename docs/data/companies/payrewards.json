@@ -1,7 +1,24 @@
 {
  "name": "PayRewards",
  "slug": "payrewards",
- "watch": null,
+ "watch": {
+  "name": "PayRewards",
+  "slug": "payrewards",
+  "category": "fintech",
+  "what": "Bill-pay platform that turns card-paid bills into transferable points",
+  "why_fit": "Bill-pay rail that can feed points into airline programs, a template for new transfer paths",
+  "status": "signed",
+  "added": "2026-12-07",
+  "updated": "2026-12-07",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "status": "signed",
+    "note": "Added Atmos Rewards as a 1:1 transfer partner and is running bill-payment bonuses.",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2RNLVBPRDBIajZzMmVDU0lvZVhVUTVCVzZrWXRSZjVLOFNyQWFTd1VURmI0aW83VTZPYkVLdzJIT1EydWIwODBESkM1NGVVZ1hpdTI1ejI3NW0ycUx2VkluZ3QwMXlaZ2JiSXhnUUx1U3ZyaE1ZUV9IWXJFYk53V2cwQlZCZUtBSzVVa3UwT3dQbGozTGZiNjF2cXp5M2FZdTZhRWRR?oc=5"
+   }
+  ]
+ },
  "vets": [],
  "items": [
   {

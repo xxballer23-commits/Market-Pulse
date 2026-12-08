@@ -1,6 +1,106 @@
 {
  "entries": [
   {
+   "digest_id": "2026-12-07-radar",
+   "kind": "weekly",
+   "date": "2026-12-07",
+   "generated": "2026-12-08T00:07:13Z",
+   "intro": "A solid sourcing week: several fintech and travel-tech players are pushing into premium perks, transfer points and experiences, and the Priority Pass changes open a lounge-access conversation. Items are ranked by fit, with some still thin on detail.",
+   "items": [
+    {
+     "company": "Flex (with Selfbook)",
+     "what": "Miami fintech serving high-net-worth business owners, now adding hotel and travel booking.",
+     "signal": "Acquired hotel tech startup Selfbook and is targeting Amex Centurion holders with travel perks.",
+     "why_fit": "Already built around an HNW and UHNW buyer, and now owns booking tech that could sit behind a card benefit.",
+     "angle": "White-label hotel booking and travel perks for premium or business cardholders, or a competitive read on what Centurion-style buyers will get.",
+     "partner_type": "fintech",
+     "item_id": "c0b3be14ec56",
+     "url": "https://www.bankingdive.com/news/flex-steps-into-travel-with-selfbook-deal/876184/",
+     "source": "Banking Dive",
+     "published": "2026-12-02T19:06:51Z",
+     "relevance": 4
+    },
+    {
+     "company": "Airbnb x ResortPass",
+     "what": "ResortPass sells day access to hotel pools, spas and resort amenities.",
+     "signal": "Airbnb is expanding the ResortPass deal to 100+ markets, with no stay needed.",
+     "why_fit": "Day passes to luxury resorts are an easy, high-perceived-value perk that appeals to affluent households without requiring a trip.",
+     "angle": "Annual resort or spa day-pass credit as a lifestyle benefit, countering Amex Platinum's new Airbnb lodging perks and $250 experiences credit.",
+     "partner_type": "hotel",
+     "item_id": "fb92783b2880",
+     "url": "https://skift.com/2026/12/02/airbnb-expands-resortpass-deal-to-100-markets-no-stay-needed-exclusive/",
+     "source": "Skift",
+     "published": "2026-12-02T14:00:00Z",
+     "relevance": 4
+    },
+    {
+     "company": "Priority Pass (Collinson)",
+     "what": "Largest lounge access network, bundled into most premium cards.",
+     "signal": "Ending sales of unlimited-visit memberships and raising direct prices from January 2027, with possible future limits on US card access. Guest fees are also rising on several cards.",
+     "why_fit": "Not a new partner, but a shift in a core benefit supplier that premium cards depend on.",
+     "angle": "Take: use the window to renegotiate lounge terms, or add alternative lounge networks and guest-inclusive access as a differentiator.",
+     "partner_type": "lounge",
+     "item_id": "7c116d200567",
+     "url": "https://onemileatatime.com/news/priority-pass-stops-selling-memberships-unlimited-visits-credit-cards-next/",
+     "source": "One Mile at a Time",
+     "published": "2026-12-02T13:11:54Z",
+     "relevance": 5
+    },
+    {
+     "company": "PayRewards",
+     "what": "Bill-pay platform that earns points on rent and other bills paid by card, for a fee.",
+     "signal": "Added Atmos Rewards as a 1:1 transfer partner, with bonuses on bill payments.",
+     "why_fit": "Shows how fintechs are becoming currency feeders into airline programs, a model that could complement card earn on rent and bills.",
+     "angle": "Explore a bill-pay or rent earn path into a loyalty currency, or at least benchmark it against a card-native version.",
+     "partner_type": "fintech",
+     "item_id": "5ad52328a85d",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2JMMEFFS1B2Uk9EX1hIci1aTVBrdmRlamJNaVlLTnljRVhSZ0g5UGxfRDA0bnpXOU1xYm5pbGw3di10d1ZoRHBxNFkxbTZ3YzV6bWJXSldHd3Z5czBDclBPRVgyUllReDNRM2RMemZqS2g3ZHpwOHFYUnJVTHZleVlnSVFPUUxNcU1OLXZjeEJvcHc?oc=5",
+     "source": "www.insideflyer.com",
+     "published": "2026-12-04T22:53:18Z",
+     "relevance": 4
+    },
+    {
+     "company": "Under Canvas",
+     "what": "Luxury glamping camps near national parks.",
+     "signal": "Fully joining World of Hyatt in 2027, adding award options and elite perks like late checkout and upgrades.",
+     "why_fit": "Experiential outdoor luxury is a growing affluent category, and Hyatt integration shows appetite for loyalty partnerships.",
+     "angle": "Experiential stay credit or a cardholder perk around national park trips, possibly via the Hyatt relationship.",
+     "partner_type": "hotel",
+     "item_id": "2fa0ff51309e",
+     "url": "https://thepointsguy.com/news/world-of-hyatt-under-canvas-2027-updates/",
+     "source": "The Points Guy",
+     "published": "2026-12-04T18:10:29Z",
+     "relevance": 4
+    },
+    {
+     "company": "Fetch",
+     "what": "Consumer rewards app with roughly 13 million users.",
+     "signal": "Reportedly being tapped by American Express to reach its users with a card offering.",
+     "why_fit": "Large engaged shopper base and an issuer already moving; worth understanding the structure.",
+     "angle": "Take: co-marketing or card-linked offer distribution, though the audience skews broad rather than affluent, so confirm fit first.",
+     "partner_type": "loyalty",
+     "item_id": "929c47b7ebb6",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRU5mVWNqMDRfbi1ESEJUd0phR3R6LWZhUXR2S0ZsU0FfX0hUeXAxQWxmaF8yWUdXQ0V1MnJ2SUlicmFSUTA0endVd2FpQ0JsM1lPenFXc2RPVmJXYVRVSGEtalRXVkduZ3M1ZWJCcWZQQmprR1pDck0wYlpHa1pwZUZlNGNrOUV4WTlPUnp3NnhoVGZDdm9WbWJyaDRybFk3bFJEQ0NJU3drZ3ZzQ3VWUkpwMGNrWTVoQ2c?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-03T12:26:00Z",
+     "relevance": 4
+    },
+    {
+     "company": "Viator / Tripadvisor Experiences",
+     "what": "Tours, activities and local experiences booking marketplace.",
+     "signal": "Running a targeted Chase Offer for 8% back on up to $125 spend, plus a separate Amex offer on bookings.",
+     "why_fit": "Two major issuers are already running card-linked offers here, which signals proven demand for experiences benefits.",
+     "angle": "Card-linked experiences offer or an annual experiences credit; a replicable counter to Amex's new $250 experiences credit.",
+     "partner_type": "entertainment",
+     "item_id": "c9ce29cd6e3c",
+     "url": "https://frequentmiler.com/viator-tripadvisor-experiences-chase-offer-get-8-back-on-up-to-125-spend/",
+     "source": "Frequent Miler",
+     "published": "2026-12-03T23:45:20Z",
+     "relevance": 4
+    }
+   ]
+  },
+  {
    "digest_id": "2026-12-04-radar_update",
    "kind": "update",
    "date": "2026-12-04",

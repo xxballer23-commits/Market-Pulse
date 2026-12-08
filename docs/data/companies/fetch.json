@@ -1,7 +1,24 @@
 {
  "name": "Fetch",
  "slug": "fetch",
- "watch": null,
+ "watch": {
+  "name": "Fetch",
+  "slug": "fetch",
+  "category": "loyalty",
+  "what": "Consumer rewards app with roughly 13 million users",
+  "why_fit": "Large engaged user base that could work as an acquisition or co-marketing channel for premium card offers",
+  "status": "signed",
+  "added": "2026-12-07",
+  "updated": "2026-12-07",
+  "history": [
+   {
+    "date": "2026-12-07",
+    "status": "signed",
+    "note": "American Express is reportedly tapping Fetch's user base for its card offering.",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRU5mVWNqMDRfbi1ESEJUd0phR3R6LWZhUXR2S0ZsU0FfX0hUeXAxQWxmaF8yWUdXQ0V1MnJ2SUlicmFSUTA0endVd2FpQ0JsM1lPenFXc2RPVmJXYVRVSGEtalRXVkduZ3M1ZWJCcWZQQmprR1pDck0wYlpHa1pwZUZlNGNrOUV4WTlPUnp3NnhoVGZDdm9WbWJyaDRybFk3bFJEQ0NJU3drZ3ZzQ3VWUkpwMGNrWTVoQ2c?oc=5"
+   }
+  ]
+ },
  "vets": [],
  "items": [
   {

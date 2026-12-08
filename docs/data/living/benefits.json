@@ -279,12 +279,12 @@
    "benefit": "Welcome offer: 75K miles + $300 credit after $4,000 spend in 3 months",
    "partner": null,
    "category": "credit",
-   "status": "live",
+   "status": "ended",
    "announced": "2026-11-23",
-   "note": "Eligibility and end date not stated. Take: pairing a travel credit with the bonus is the acquisition benchmark to compare against.",
-   "url": "https://onemileatatime.com/reviews/credit-cards/capital-one/capital-one-venture-card-bonus/",
+   "note": "Offer ended Dec. 7 per The Points Guy and Frequent Miler.",
+   "url": "https://thepointsguy.com/news/last-chance-capital-one-venture-rewards/",
    "added": "2026-11-30",
-   "updated": "2026-11-30"
+   "updated": "2026-12-07"
   },
   {
    "issuer": "Citi",
@@ -324,7 +324,111 @@
    "url": "https://www.doctorofcredit.com/chase-sapphire-reserve-spend-250-on-simplisafe-get-250-back/",
    "added": "2026-11-30",
    "updated": "2026-11-30"
+  },
+  {
+   "issuer": "American Express",
+   "card": "Platinum Card",
+   "benefit": "Airbnb lodging perks plus new $250 experiences credit",
+   "partner": "Airbnb",
+   "category": "hotel",
+   "status": "announced",
+   "announced": "2026-12-04",
+   "note": "Take: a major lodging brand now sits inside the flagship card, so benchmark our travel credits and lodging partner terms against this.",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMGpESnN3SlZyS2N4S3p0V212Tmc4NVhwUm1GMFNERWphVWVaNldmQjFwVWVHenZiQTZza2NyeDRVcWNQRUVxMDB2cDAwMFZ6QXFtM2laZ0gtS1d3YU5sdDlWRFgyT1NKZjE0T1lvd2U3QzdubkhlNzhNbmh4YXFmd3dCZUNWZzJDM3ZwZ2h4a1Y1UFZxVGRCVVhnMEVRb3Blb3VPQUU3RlpMYTBEeW42MTc1R01TNFR2SEY0?oc=5",
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "issuer": "American Express",
+   "card": "Platinum Card",
+   "benefit": "SoulCycle benefit ending in 2027",
+   "partner": "SoulCycle",
+   "category": "other",
+   "status": "announced",
+   "announced": "2026-12-03",
+   "note": "Take: Platinum is re-tuning its benefit mix, so a replacement fitness or wellness credit pitch could land now.",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5OGlUUnlrMWVweDE4cUE4cG11d3dXWXpsWDBBeXJ3dVdkckZuUHZ5Z095SEQ5SThlU1pCNFFqZmJITDliY09JVGVrY3NtdHoyQUsySE05LVV5V21pWURPTnExX1BqamVxZ1RkUFR4VmFRZ0EzaEg4TDRR?oc=5",
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "issuer": "American Express",
+   "card": "Platinum Card",
+   "benefit": "Higher Priority Pass guest fees",
+   "partner": "Priority Pass",
+   "category": "lounge",
+   "status": "announced",
+   "announced": "2026-12-01",
+   "note": "Take: guest costs are eroding Platinum lounge value, so a guest-inclusive lounge perk could differentiate our premium cards. Doctor of Credit reports a $35 to $38 guest fee increase across several cards.",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMWdXV05yU1JwNUJWV1NPWkZFNzhRdWo1SDdENzhTZzBtTlBCRXhKQnZVMzVSdVVCUG5vQ0owQV9iSEFfTS1rRGpvNlVZMHlJa2I3NnpseUQyNXQ3aHRIbDhCTkJLb29xUEdGc3IwaHA1aWp5ZzVOY0VIR0d5d29iLWwtSnVQZw?oc=5",
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "issuer": "American Express",
+   "card": "Platinum Card",
+   "benefit": "Nashville Centurion Lounge (airport approval)",
+   "partner": null,
+   "category": "lounge",
+   "status": "announced",
+   "announced": "2026-12-04",
+   "note": "Take: Amex keeps adding owned lounge footprint, a core premium differentiator to track. Amex is also suing to keep the bid details confidential.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHplU1BKdjVuN1VIQ2JxOHRDUzZRZDZtYXlibzlTRjBTZ3pON1NzQ3NMZ2pyU1BISS1jbTE5eVVxTVY5VXdMYXZwUXZCX0xqTzJoZUx2Wm52UWttd2h3VWdVZU9NSHF4bk9senJjN0pUWnBOeGtremxCR3FQZGlPSmhheURSNnNhVUVtaERR?oc=5",
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "issuer": "Capital One",
+   "card": "Venture X",
+   "benefit": "Higher Priority Pass guest fees from 2027",
+   "partner": "Priority Pass",
+   "category": "lounge",
+   "status": "announced",
+   "announced": "2026-12-03",
+   "note": "Take: lounge guest costs are rising on a flagship card, so check our guest policies against it.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObWNjdXRGejFzTzZ3bmxZUHNZRFZUX1R2SDJ3WmpRdHd6ZnhfLWp6VktYTzB6QmxJcHpMX3M1NVZLM0lVanBZWkFHc2FEcWhkTWxfbnRSeDFBczd6OGExbDEyblRrVlRMeEhwM2dVOFlDTUljLVFoSzdrTDByc0JzTVhLWDRmdHg4aWR4dGFlRFBKdw?oc=5",
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "issuer": "Capital One",
+   "card": "Venture / Venture X (transferable points)",
+   "benefit": "Copa Airlines Connect Miles transfer partner (2:1.5, 30% launch bonus through 12/31/26)",
+   "partner": "Copa Airlines",
+   "category": "travel",
+   "status": "live",
+   "announced": "2026-12-01",
+   "note": "Take: a regional carrier added at a 2:1.5 ratio is a low-cost partner model worth testing in our own pipeline.",
+   "url": "https://frequentmiler.com/copa-added-as-new-capital-one-transfer-partner-21-5-30-launch-transfer-bonus/",
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "issuer": "Citi",
+   "card": "Strata Elite",
+   "benefit": "Portal stacking: $300 Rakuten cash back on top of welcome bonus, plus $200 Splurge and $300 hotel credits",
+   "partner": "Rakuten",
+   "category": "retail",
+   "status": "live",
+   "announced": "2026-12-01",
+   "note": "Take: portal stacking on a premium welcome offer is the acquisition benchmark to beat.",
+   "url": "https://www.doctorofcredit.com/citi-strata-elite-signup-bonus-75000-points-300-rakuten-cashback-triple-dip-opportunity/",
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "issuer": "American Express",
+   "card": "Platinum Card (Interlude members' space, Singapore)",
+   "benefit": "Exclusive Platinum members' space at Raffles City",
+   "partner": "Raffles City Singapore",
+   "category": "lounge",
+   "status": "live",
+   "announced": "2026-12-01",
+   "note": "Take: landlord-hosted member spaces are a low-cost differentiator worth pitching to US hospitality landlords.",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWluU3BEV19iQWJxU3V0UURfSDFXWjlWQ2RpZFJZMWN1R0xVTUJJWXM3OUpEd1RaRGhWNWxIMnhHc3hPNzNxeW1nYTNrVWN4VDVFLTlsMG1HT3B1WVpDVUZVWkZlWFcwTVZWMWRmc0hBWHQ5MjNYQW5qdkdEMmNOOWloTWhhby1SLS1xVnczbjh1Wm9GZm5ubXpyQlRIWjZZMjBfY2lnRE1GaFBMUlRXS00xQQ?oc=5",
+   "added": "2026-12-07",
+   "updated": "2026-12-07"
   }
  ],
- "updated": "2026-11-30T10:54:27Z"
+ "updated": "2026-12-08T00:04:29Z"
 }

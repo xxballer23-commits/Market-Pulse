@@ -1,49 +1,27 @@
 {
- "updated": "2026-11-30T10:55:01Z",
+ "updated": "2026-12-08T00:05:09Z",
  "entries": [
   {
-   "name": "Sofitel Rio de Janeiro Ipanema",
-   "type": "hotel",
-   "location": "Ipanema, Rio de Janeiro, Brazil",
-   "window": "Opens December 1, 2026. Reservations are available through Sofitel's official website. 170 rooms and suites, a rooftop infinity pool and five dining venues including Lasai (two Michelin stars). It is Sofitel's first flagship in Latin America.",
-   "next_open": null,
-   "event_date": "2026-12-01",
-   "cadence": null,
-   "url": "https://press.accor.com/sofitel-unveils-a-new-front-beach-property-sofitel-rio-de-janeiro-ipanema-where-french-zest-meets-rios-carioca/?lang=eng",
-   "note": "No fixed starting rate was published in the sources found. The 21st floor Club Millésime lounge is reserved for club room guests and top Accor loyalty tiers. It is a renovated building, not a new build."
-  },
-  {
-   "name": "Art Basel Miami Beach",
+   "name": "Qantas Sydney International Lounge (reopening)",
    "type": "event",
-   "location": "Miami Beach, FL",
-   "window": "Public days run December 4 to 6, 11am to 6pm, at the Miami Beach Convention Center. Tickets are sold online through Art Basel's shop and availability is limited. December 2 and 3 are invitation only VIP preview days.",
+   "location": "Sydney Airport, Terminal 1, Australia",
+   "window": "Reopens Wednesday December 9, 2026 after a year-long rebuild, months ahead of the original April 2027 target. Access is unchanged: oneworld business class passengers and oneworld Sapphire members. Roughly 30% more seating, an outdoor terrace, a Neil Perry menu and a Gelato Messina bar.",
    "next_open": null,
-   "event_date": "2026-12-04",
+   "event_date": "2026-12-09",
    "cadence": null,
-   "url": "https://www.artbasel.com/miami-beach/buy-tickets",
-   "note": "Listed prices: day ticket $92 (entry from noon by time slot), First Access $105 (11am entry), weekend $170, Art Basel plus Design Miami combo $132. A roundup lists Premium Passes from $1,250 that include the December 3 Vernissage. Buy only through Art Basel's own shop."
-  },
-  {
-   "name": "Park Hyatt Riviera Maya",
-   "type": "hotel",
-   "location": "Between Cancun and Puerto Morelos, Mexico",
-   "window": "Opens December 3, 2026 and is bookable now. Park Hyatt's first all-inclusive, with 148 rooms and suites, seven restaurants and bars, and all dining served à la carte.",
-   "next_open": null,
-   "event_date": "2026-12-03",
-   "cadence": null,
-   "url": "https://theopeninglist.com/hotel/park-hyatt-riviera-maya",
-   "note": "The date conflict is resolved: multiple sources now confirm December 3 (the earlier January 8 date is outdated). One source cites an opening offer from about $1,105 per night for two, checked October 5, and another source says early guests may see opening kinks, so late winter or spring 2027 may suit those wanting a polished stay."
+   "url": "https://onemileatatime.com/news/qantas-international-lounge-sydney/",
+   "note": "Lounge access is a card perk lever for oneworld flyers heading to Australia. The lounge was renamed to drop the word business."
   },
   {
    "name": "Carbone",
    "type": "restaurant",
    "location": "New York, NY",
-   "window": "Tables release on Resy 30 days ahead at 10am. Carbone also takes requests by email. Prime weekend slots go within minutes of the drop.",
+   "window": "Tables release on Resy 30 days ahead at 10am ET, every day. Lunch and dinner can also be requested by email. Prime slots go within minutes of the drop.",
    "next_open": null,
    "event_date": null,
    "cadence": "30 days out at 10am ET (Resy)",
-   "url": "https://happy-hour.nyc/deals/hardest-reservations-nyc",
-   "note": "Cadence confirmed by several sources (Infatuation, Besteatsnyc, Reservationfinder)."
+   "url": "https://besteatsnyc.com/nyc-restaurant-reservation-release-times/",
+   "note": "Cadence re-confirmed this run by several trackers. Cancellations appear between drops, so check Resy through the day. One tracker claims a midnight drop; the majority and the venue's published window say 10am."
   },
   {
    "name": "Torrisi Bar & Restaurant",
@@ -54,7 +32,7 @@
    "event_date": null,
    "cadence": "30 days out at 10am ET (Resy)",
    "url": "https://besteatsnyc.com/nyc-restaurant-reservation-release-times/",
-   "note": "Try lunch or the bar if dinner is gone."
+   "note": "The November 2026 cheat sheet groups it with Carbone at 30 days, 10am. Try lunch or the bar if dinner is gone."
   },
   {
    "name": "4 Charles Prime Rib",
@@ -64,8 +42,8 @@
    "next_open": null,
    "event_date": null,
    "cadence": "21 days out at 9am ET (Resy)",
-   "url": "https://snagres.com/guides/hardest-reservations-nyc",
-   "note": "One tracker lists it as ranked hardest (0% availability). One verification site shows 20 days, but most sources say 21. Verification comes from dining there and asking to be added. This is a relationship lever."
+   "url": "https://besteatsnyc.com/nyc-restaurant-reservation-release-times/",
+   "note": "21 days at 9am re-confirmed in the November 2026 cheat sheet. Verification comes from dining there and asking to be added. This is a relationship lever."
   },
   {
    "name": "Tatiana",
@@ -76,7 +54,7 @@
    "event_date": null,
    "cadence": "28 days out at 12pm ET (Resy)",
    "url": "https://besteatsnyc.com/nyc-restaurant-reservation-release-times/",
-   "note": "Confirmed again in a November 2026 cheat sheet and other roundups."
+   "note": "Re-confirmed in the November 2026 cheat sheet."
   },
   {
    "name": "The Four Horsemen",
@@ -87,7 +65,7 @@
    "event_date": null,
    "cadence": "30 days out at 7am ET",
    "url": "https://restomojo.com/restaurants/new-york",
-   "note": "The early release time catches people out."
+   "note": "The early release time catches people out. Not re-verified this run."
   },
   {
    "name": "The Polo Bar",
@@ -170,23 +148,23 @@
    "name": "Cambridge House, Auberge Collection",
    "type": "hotel",
    "location": "Mayfair, London, UK",
-   "window": "Opens February 1, 2027 and is already bookable. It is Auberge's first UK hotel, with 102 rooms.",
+   "window": "Opens February 1, 2027 and is already taking bookings. It is Auberge's first UK hotel, with 102 rooms. Rates start at 1,250 GBP a night, room only. One source says the published reservation details list bookable stays from April 1, 2027, so check which dates are live.",
    "next_open": null,
    "event_date": "2027-02-01",
    "cadence": null,
-   "url": "https://ca.news.yahoo.com/hotels-europe-2027-most-anticipated-060039241.html",
-   "note": "Not re-verified this run. Check Auberge's own site for current availability."
+   "url": "https://latteluxurynews.com/2026/09/24/cambridge-house-auberge-collection-in-london-is-now-accepting-reservations/",
+   "note": "Major's Grill from Major Food Group (the Carbone group) is in the ballroom. A members' club is due later in 2027. Confirm stay dates on Auberge's own site."
   },
   {
    "name": "Super Bowl LXI",
    "type": "event",
    "location": "SoFi Stadium, Inglewood, CA",
-   "window": "On Location, the NFL's official hospitality provider, is the only official source for ticket and hospitality packages, which went on general sale September 9 after a presale. All On Location packages include hospitality. Resale runs through secondary channels.",
+   "window": "On Location, the NFL's official hospitality provider, is the only official source for ticket and hospitality packages. All its packages include hospitality. Packages went on general sale September 9 after a presale, and On The Fifty sold out in presales.",
    "next_open": null,
    "event_date": "2027-02-14",
    "cadence": null,
-   "url": "https://www.nfl.com/news/on-location-super-bowl-lxi-hospitality-packages",
-   "note": "Package tiers seen include Touchdown Club, Champions Club Premier, Club 67 and On the Fifty, plus Studio 61 weekend access passes. One On Location listing shows Touchdown Club from $6,615 and On the Fifty from $45,000. Earlier notes said On The Fifty sold out in presales, so check live availability. Verify all prices."
+   "url": "https://onlocationexp.com/nfl/super-bowl-tickets",
+   "note": "Studio 61 concerts run February 12 and 13 at the Hollywood Palladium. The Beach House package (Shutters on the Beach and Casa del Mar) includes a Touchdown Club game ticket. The On Location Platinum program adds concierge-style planning. Earlier price points (Touchdown Club from $6,615) were not re-checked, so verify live."
   },
   {
    "name": "Omni Pontoque Resort at Punta de Mita",
@@ -244,6 +222,17 @@
    "note": "Race weekend is June 4 to 6. Not re-verified this run, so confirm current availability."
   },
   {
+   "name": "Art Basel (Basel) 2027",
+   "type": "event",
+   "location": "Messe Basel, Basel, Switzerland",
+   "window": "Public days run June 17 to 20, 2027. Art Basel's own page says ticket information will be shown soon and offers a sign up for on-sale alerts. Preview Days on June 15 and 16 are by named VIP card, issued by the fair and by galleries, and cannot be bought.",
+   "next_open": null,
+   "event_date": "2027-06-17",
+   "cadence": null,
+   "url": "https://www.artbasel.com/basel/buy-tickets?lang=en",
+   "note": "Sign up for alerts now. VIP card access runs through gallery relationships, a possible partnership angle. Buy only through Art Basel's own shop."
+  },
+  {
    "name": "Royal Ascot 2027",
    "type": "event",
    "location": "Ascot, UK",
@@ -264,6 +253,17 @@
    "cadence": null,
    "url": "https://ticketing.formula1.com/great-britain/",
    "note": "Race weekend is July 2 to 4. General sale opened September 24. Not re-verified this run."
+  },
+  {
+   "name": "Art Basel Paris 2027",
+   "type": "event",
+   "location": "Grand Palais, Paris, France",
+   "window": "Runs October 22 to 24, 2027. Art Basel's page invites visitors to sign up to be first in line for tickets, and no on-sale date was found. One third-party tracker guesses early January 2027, but that is an estimate, not an official date.",
+   "next_open": null,
+   "event_date": "2027-10-22",
+   "cadence": null,
+   "url": "https://www.artbasel.com/paris/tickets",
+   "note": "For reference, the 2026 edition listed an opening reception ticket at 120 EUR and a day ticket at 47 EUR (per a Paris tourism listing). Treat 2027 pricing as unknown."
   },
   {
    "name": "F1 United States Grand Prix 2027",
