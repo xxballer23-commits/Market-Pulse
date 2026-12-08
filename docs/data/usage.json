@@ -511,6 +511,21 @@
      "model": "claude-haiku-5-5"
     }
    }
+  },
+  "2026-12-07": {
+   "input_tokens": 128664,
+   "output_tokens": 188276,
+   "web_searches": 0,
+   "calls": 40,
+   "by_task": {
+    "enrich": {
+     "calls": 40,
+     "input_tokens": 128664,
+     "output_tokens": 188276,
+     "web_searches": 0,
+     "model": "claude-haiku-5-5"
+    }
+   }
   }
  }
 }
