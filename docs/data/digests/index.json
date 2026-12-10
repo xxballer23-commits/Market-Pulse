@@ -7,10 +7,16 @@
    "date": "2026-12-10",
    "title": "Briefing Update, Thu Dec 10",
    "file": "digests/2026-12-10-update.md",
-   "generated": "2026-12-10T10:52:43Z",
-   "item_count": 4,
-   "high_signal": 4,
+   "generated": "2026-12-10T16:05:02Z",
+   "item_count": 10,
+   "high_signal": 9,
    "item_ids": [
+    "0724ed9380d3",
+    "8fa0d1b4626d",
+    "523c2b673047",
+    "99d32da8c371",
+    "38817de00426",
+    "f5a4079e6b76",
     "c282e992d57f",
     "fdef95e701ce",
     "732b5bd3d34a",
@@ -19,8 +25,10 @@
    "curator": "Jackson Cummiskey",
    "status": "draft",
    "cut": "internal",
-   "sources": 4,
-   "unverified_links_removed": 0
+   "sources": 9,
+   "unverified_links_removed": 1,
+   "revised": true,
+   "revised_at": "2026-12-10T16:05:02Z"
   },
   {
    "id": "2026-12-09-radar_update",

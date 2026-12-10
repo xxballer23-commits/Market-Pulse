@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-10T16:04:31Z",
+ "updated": "2026-12-10T16:05:04Z",
  "companies": [
   {
    "name": "American Express",
    "slug": "american-express",
-   "count": 291,
-   "count_30d": 291,
+   "count": 292,
+   "count_30d": 292,
    "first_seen": "2026-11-18T15:41:55Z",
    "last_seen": "2026-12-10T15:00:00Z",
    "sections": {
-    "premium_cards": 237,
+    "premium_cards": 238,
     "community": 93,
     "partnerships": 27,
     "luxury": 9
@@ -260,6 +260,24 @@
    "has_vet": false
   },
   {
+   "name": "Mastercard",
+   "slug": "mastercard",
+   "count": 67,
+   "count_30d": 67,
+   "first_seen": "2026-11-19T14:59:48Z",
+   "last_seen": "2026-12-10T16:04:40Z",
+   "sections": {
+    "premium_cards": 26,
+    "partnerships": 16,
+    "community": 15,
+    "spending_data": 4
+   },
+   "top_relevance": 4,
+   "latest_summary": "eBay and Bread Financial launched a new eBay World Elite Mastercard that offers rewards on eBay purchases and everyday spending.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "Hilton",
    "slug": "hilton",
    "count": 65,
@@ -274,24 +292,6 @@
    },
    "top_relevance": 4,
    "latest_summary": "Tokyo's art-filled Gajoen has reopened as an LXR hotel, Hilton's luxury brand.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Mastercard",
-   "slug": "mastercard",
-   "count": 65,
-   "count_30d": 65,
-   "first_seen": "2026-11-19T14:59:48Z",
-   "last_seen": "2026-12-10T13:30:00Z",
-   "sections": {
-    "premium_cards": 24,
-    "community": 15,
-    "partnerships": 14,
-    "spending_data": 4
-   },
-   "top_relevance": 4,
-   "latest_summary": "eBay has launched a branded Mastercard credit card that links to cash back rewards on purchases.",
    "watch_status": null,
    "has_vet": false
   },
@@ -782,6 +782,24 @@
    "has_vet": false
   },
   {
+   "name": "Bread Financial",
+   "slug": "bread-financial",
+   "count": 22,
+   "count_30d": 22,
+   "first_seen": "2026-11-19T20:59:21Z",
+   "last_seen": "2026-12-10T16:04:40Z",
+   "sections": {
+    "spending_data": 9,
+    "partnerships": 7,
+    "premium_cards": 6,
+    "lending": 2
+   },
+   "top_relevance": 4,
+   "latest_summary": "eBay and Bread Financial launched a new eBay World Elite Mastercard that offers rewards on eBay purchases and everyday spending.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "Google",
    "slug": "google",
    "count": 21,
@@ -908,24 +926,6 @@
    },
    "top_relevance": 3,
    "latest_summary": "Dubai tuner Venuum is modifying a Ferrari SF90 to reach about 1,100 hp, styled after the F40.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Bread Financial",
-   "slug": "bread-financial",
-   "count": 20,
-   "count_30d": 20,
-   "first_seen": "2026-11-19T20:59:21Z",
-   "last_seen": "2026-12-10T13:37:00Z",
-   "sections": {
-    "spending_data": 9,
-    "partnerships": 5,
-    "premium_cards": 4,
-    "lending": 2
-   },
-   "top_relevance": 4,
-   "latest_summary": "Bread Financial has released its November 2026 credit update covering its monthly credit performance metrics.",
    "watch_status": null,
    "has_vet": false
   },
@@ -1683,6 +1683,24 @@
    "has_vet": false
   },
   {
+   "name": "eBay",
+   "slug": "ebay",
+   "count": 11,
+   "count_30d": 11,
+   "first_seen": "2026-12-04T04:28:24Z",
+   "last_seen": "2026-12-10T16:04:40Z",
+   "sections": {
+    "premium_cards": 8,
+    "partnerships": 8,
+    "luxury": 2,
+    "spending_data": 1
+   },
+   "top_relevance": 4,
+   "latest_summary": "eBay and Bread Financial launched a new eBay World Elite Mastercard that offers rewards on eBay purchases and everyday spending.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "Atome",
    "slug": "atome",
    "count": 11,
@@ -2068,24 +2086,6 @@
    "sections": {},
    "top_relevance": 1,
    "latest_summary": "Warren Buffett, the longtime Berkshire Hathaway leader, has died at age 96.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "eBay",
-   "slug": "ebay",
-   "count": 9,
-   "count_30d": 9,
-   "first_seen": "2026-12-04T04:28:24Z",
-   "last_seen": "2026-12-10T13:30:00Z",
-   "sections": {
-    "partnerships": 6,
-    "premium_cards": 6,
-    "luxury": 2,
-    "spending_data": 1
-   },
-   "top_relevance": 4,
-   "latest_summary": "eBay has launched a branded Mastercard credit card that links to cash back rewards on purchases.",
    "watch_status": null,
    "has_vet": false
   },
