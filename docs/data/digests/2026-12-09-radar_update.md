@@ -1,18 +1,18 @@
-Two items clear the bar this week: a $50M raise for a cross-border affluent onboarding company, and Chase's issuer-funded Southwest mega-lounge.
+Two things clear the bar today: a Southwest lounge build tied to a new Chase premium card, and a $50m raise for Karta, which targets affluent non-US cardholders.
 
-- **Karta**: Raised a $50M Series B to help wealthy non-US residents get and use American credit cards. ([TechCrunch](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUE1oMzRQVkFHSW5NMU5SZXNMU1JWNlNPTEJ4enM2MmdzTlhyWkh5emM4YW95cEVoYTVIaDJ3ZUliczM4R1lLQThGcWk5ZHpEMUhZTHVaTWdFM0JFRU52ek1IaGxqYXA3SUJnTl9mNWE1SUhKbTJsWmRpdWNRTFNVWjJxZk1sd3QxYlJ4X05EVzNiR1ZHaXhpU0tpakRQdUFINTFRT3g0ZE8xQk43V3FR?oc=5))
-  - Signal: Funding round: $50M Series B (reported by TechCrunch, 2026-12-09).
-  - Why it fits: Karta works with a cross-border affluent segment that is hard to reach through normal US card acquisition. That segment skews toward the HNW and UHNW cardholders Wells Fargo wants. Take: it could work as a referral channel or an onboarding partner for premium cards. Fit and issuer relationships are not confirmed in the source.
-  - Angle: Take: open an exploratory call to learn which issuers Karta works with today and whether an acquisition or onboarding arrangement is possible before a rival locks it in.
+- **Southwest / Chase**: Southwest plans to build what is billed as the largest airline lounge in the Americas at Denver International Airport. Access is to be offered through a new Chase premium card. Card terms and a launch date were not in the material provided. ([FTN news](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdkNCY2VaZng5MU95d1A0ZF9JUWJ2eHBBbHF1MzBqMFA3V081amZ0YllJUmgyYXhVZ3BYLWJwNTVYRV9CSzl0ZjR4aDJ3ZHRwRkt1NXMwM2F2WmxGd05rRk5QeWtJYnJZS1ZOOWxoeHlyaXZVVFBBYUo5SklaVkZvYmh6bVlxWF9QcVdmMDloOVdZbGhiVTBTODhsUm1VMGNiZFVFOXFvSlc3LW1TamV6dFNJR2xUeGJ6MGV6RURpSU5SMjBhbnhmaExMT21XTUNxc0l1em5uaVZDWUxV?oc=5))
+  - Signal: A large airline-owned lounge is being used as the headline benefit of a new issuer premium card, rather than sitting as a side perk on an existing co-brand.
+  - Why it fits: Lounge access is a core draw for affluent and HNW cardholders, and this sets a visible benchmark for what an airline-plus-issuer premium product offers at a hub.
+  - Angle: Take: watch Chase's card terms (fee, access rules, guest policy) once published, and check whether comparable lounge-access structures are available with other carriers or lounge operators before competitors lock them up.
 
-- **Southwest Airlines and Chase**: Southwest's Denver Icon Lounge opens in 2029 at nearly 70,000 sq ft, billed as the largest airline lounge in the Americas, and was built with Chase. ([One Mile at a Time](https://onemileatatime.com/news/southwest-denver-lounge-largest-americas/))
-  - Signal: Notable launch: issuer-backed flagship airline hub lounge, announced 2026-12-09.
-  - Why it fits: It shows an issuer funding a large airline lounge as a premium-card differentiator. It also raises the lounge bar for affluent travelers. Access terms for non-Chase cardholders are not stated in the source.
-  - Angle: Take: scope what a comparable airline hub lounge or co-brand benefit would look like for Wells Fargo cards, and check where Chase's exclusivity could leave gaps.
+- **Karta**: Karta raised $50m to offer US credit cards to affluent people who live outside the US. ([Finextra Research](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSXpKdjBubnpXYmtJeEdXOTBMN2NWeG1pZDF6MlNza2RWb2puOXhCOEY2SnNJc1Zwa0d6bTI5NzJXUXhiMVFDU3dqc1B1bGxvWFlTREtBRVl6TE9hQXA1SmlPcUphUHJUWjlmcTA2aDg0NmZiaXpSRmRNenhxejNkOGhRd0FKVjhhOGVRaXRkQmRmblRYSUVpN2xuaTJ2RHhTekliT2laV0RVUkk?oc=5))
+  - Signal: A well-funded fintech is going after a specific affluent segment (non-US residents wanting US cards) that traditional issuers serve poorly.
+  - Why it fits: The target customer is wealthy and cross-border, which overlaps with the travel and premium spend that benefit partnerships are built around. Details on its product, issuing bank and benefits were not in the material provided.
+  - Angle: Take: assess it two ways, as a rival for affluent international cardholders and as a possible partner or distribution channel for premium benefits. Worth finding out who issues its cards.
 
 ---
 
 **Sources**
 
-1. [TechCrunch: Karta raises $50M Series B to help rich foreigners use American credit cards](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUE1oMzRQVkFHSW5NMU5SZXNMU1JWNlNPTEJ4enM2MmdzTlhyWkh5emM4YW95cEVoYTVIaDJ3ZUliczM4R1lLQThGcWk5ZHpEMUhZTHVaTWdFM0JFRU52ek1IaGxqYXA3SUJnTl9mNWE1SUhKbTJsWmRpdWNRTFNVWjJxZk1sd3QxYlJ4X05EVzNiR1ZHaXhpU0tpakRQdUFINTFRT3g0ZE8xQk43V3FR?oc=5)
-2. [One Mile at a Time: Wow: Southwest’s Denver Mega-Lounge Will Be The Largest In The Americas](https://onemileatatime.com/news/southwest-denver-lounge-largest-americas/)
+1. [FTN news: Southwest Plans Americas’ Largest Airline Lounge in Denver, With Access Through a New Chase Premium Card](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdkNCY2VaZng5MU95d1A0ZF9JUWJ2eHBBbHF1MzBqMFA3V081amZ0YllJUmgyYXhVZ3BYLWJwNTVYRV9CSzl0ZjR4aDJ3ZHRwRkt1NXMwM2F2WmxGd05rRk5QeWtJYnJZS1ZOOWxoeHlyaXZVVFBBYUo5SklaVkZvYmh6bVlxWF9QcVdmMDloOVdZbGhiVTBTODhsUm1VMGNiZFVFOXFvSlc3LW1TamV6dFNJR2xUeGJ6MGV6RURpSU5SMjBhbnhmaExMT21XTUNxc0l1em5uaVZDWUxV?oc=5)
+2. [Finextra Research: Karta raises $50m to bring US credit cards to affluent foreigners](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSXpKdjBubnpXYmtJeEdXOTBMN2NWeG1pZDF6MlNza2RWb2puOXhCOEY2SnNJc1Zwa0d6bTI5NzJXUXhiMVFDU3dqc1B1bGxvWFlTREtBRVl6TE9hQXA1SmlPcUphUHJUWjlmcTA2aDg0NmZiaXpSRmRNenhxejNkOGhRd0FKVjhhOGVRaXRkQmRmblRYSUVpN2xuaTJ2RHhTekliT2laV0RVUkk?oc=5)
