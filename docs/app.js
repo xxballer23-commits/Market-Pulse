@@ -78,6 +78,7 @@
   const byline = (e) => e ? `<div class="byline">
       <span>Curated by ${esc(e.curator || "Jackson Cummiskey")}</span><span>·</span><span>${fmtDate(e.generated, { weekday: "short", month: "short", day: "numeric", year: "numeric" })}</span>
       ${(e.status || "draft") === "reviewed" ? `<span class="pill reviewed" title="Reviewed ${esc(fmtDate(e.reviewed_at))}">Reviewed</span>` : `<span class="pill draft" title="AI-drafted, not yet reviewed by the curator">Draft, awaiting review</span>`}
+      ${e.revised ? `<span class="pill" title="Revised ${esc(fmtDate(e.revised_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))} to add stories the first version missed">Revised</span>` : ""}
       <span class="pill internal" title="Internal team cut. Facts only before forwarding outside the team.">Internal cut</span>
     </div>` : "";
 

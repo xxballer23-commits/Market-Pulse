@@ -48,8 +48,12 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY || secrets.CLAUDE_API_KEY }}
         run: |
-          kind=$(head -c 20 .github/triggers/sweep 2>/dev/null | tr -cd 'a-z')
-          case "$kind" in auto|daily|monday|friday|briefing) python -m pulse digest "$kind";; *) echo "sweep only";; esac
+          kind=$(head -n1 .github/triggers/sweep 2>/dev/null | awk '{print $1}' | tr -cd 'a-z')
+          case "$kind" in
+            auto|daily|monday|friday|briefing) python -m pulse digest "$kind";;
+            revise) python -m pulse revise $(tail -n +2 .github/triggers/sweep | grep -E '^(https?://|id:)[^ ]+$' | head -10);;
+            *) echo "sweep only";;
+          esac
       - name: Commit digest
         if: always() && github.event_name == 'push'
         run: |

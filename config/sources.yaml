@@ -50,6 +50,15 @@ google_news:
   - {q: 'Citi Strata OR "Citi card" premium benefits', hint: premium_cards}
   - {q: 'Bilt card OR "Bilt Rewards"', hint: premium_cards}
   - {q: '"co-brand" credit card partnership', hint: partnerships}
+  - {q: '"co-branded" credit card launch OR unveil OR introduces', hint: partnerships}
+  - {q: '"World Elite Mastercard" OR "Visa Infinite" new card', hint: premium_cards}
+  - {q: 'unveil OR launches new "credit card" rewards', hint: premium_cards}
+  - {q: '"Bread Financial" OR Synchrony OR Barclays card partner', hint: partnerships}
+  - {q: 'credit card program moves issuer OR "new issuer"', hint: partnerships}
+  - {q: 'site:globenewswire.com credit card', hint: null}
+  - {q: 'site:businesswire.com credit card', hint: null}
+  - {q: 'site:prnewswire.com credit card', hint: null}
+  - {q: 'site:nerdwallet.com new credit card', hint: premium_cards}
   - {q: '"invite-only" credit card OR "ultra-premium" card', hint: premium_cards}
   - {q: 'credit card "annual fee" increase OR refresh', hint: premium_cards}
   - {q: 'airport lounge credit card new opening', hint: premium_cards}

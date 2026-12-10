@@ -67,6 +67,11 @@ def main(argv: list[str]) -> int:
                 f.write("vetted=true\n")
                 f.write(f"vet_id={entry['id']}\n")
                 f.write(f"company={json.dumps(entry['company'])[1:-1]}\n")
+    elif cmd == "revise":
+        from . import manual
+        manual.revise_update(rest)
+        rebuild()
+        store.update_manifest(last_digest=config.iso(config.now_utc()))
     elif cmd == "desk-issue":
         from . import desk
         num = os.environ.get("ISSUE_NUMBER")
