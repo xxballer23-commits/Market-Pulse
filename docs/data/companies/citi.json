@@ -5,6 +5,59 @@
  "vets": [],
  "items": [
   {
+   "id": "dd90f962d103",
+   "title": "Wells Fargo and Citibank to Raise Prime Rates to 7.25% From Dec. 10",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUGFWbVpGV0VpV056SjRLeWRHV211dUF6by1ueGZyUXBYQkRlTUVUSkdQWHZ3U1lnVUJ2SXpFM0w3TjFsVGlxdTJFTlhkRmV6M2k2NEhPUFVQQVhzMS11N2xmWk9fXzRmTm85b1dJLXFXNWd4eTlZRktUWnFKQ1J5UGFOR0tnWDY4eVE?oc=5",
+   "source": "Wisevoter",
+   "source_type": "gnews",
+   "published": "2026-12-09T23:28:00Z",
+   "relevance": 3,
+   "why": "Confirm the rate with primary sources before acting, since a prime move flows directly into variable card APRs.",
+   "summary_ai": "Wells Fargo and Citibank reportedly plan to raise their prime rates to 7.25% starting December 10.",
+   "take": "Confirm the rate with primary sources before acting, since a prime move flows directly into variable card APRs.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Aggregator source, rate figure unverified",
+   "sections": [
+    "wells"
+   ],
+   "breaking": false,
+   "data_points": [
+    "7.25% prime rate",
+    "Dec. 10 effective date"
+   ],
+   "also": []
+  },
+  {
+   "id": "6be08b22f691",
+   "title": "T-Mobile Citi Offer: $50 back on an $80+ wireless payment (targeted)",
+   "url": "https://frequentmiler.com/t-mobile-citi-offer-50-back-on-an-80-wireless-payment/",
+   "source": "Frequent Miler",
+   "source_type": "rss",
+   "published": "2026-12-09T20:45:32Z",
+   "relevance": 3,
+   "why": "Watch whether Citi extends telco card-linked offers to premium cards; a wireless tie-in could be a usable partnership template.",
+   "summary_ai": "Citi is running a targeted merchant offer giving T-Mobile customers a $50 statement credit after an $80+ wireless payment.",
+   "take": "Watch whether Citi extends telco card-linked offers to premium cards; a wireless tie-in could be a usable partnership template.",
+   "take_kind": "take",
+   "partner": "T-Mobile",
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Targeted offer, eligibility unknown",
+   "sections": [
+    "community",
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$50 statement credit",
+    "$80+ wireless payment"
+   ],
+   "also": []
+  },
+  {
    "id": "0d16123c1276",
    "title": "Amex/Chase/U.S. Bank Offers: Get 14% Back At Food Lion (Up To $5/$7 Back)",
    "url": "https://www.doctorofcredit.com/citi-offers-get-3-back-at-food-lion/",
@@ -171,6 +224,30 @@
    "low_confidence": null,
    "sections": [
     "community"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "8db0bbff8172",
+   "title": "Citi ThankYou Program Review: Earning, Redeeming, Transfer Partners, and More",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBU2VVbmNvYkt5WUpFQkNuekZfNXNfSEZfMm1qeEZERWljTnYySG5QSEZraFpWMkItX1B1bWxiazBSaTllZGQ4cFg3UlJYcUJLREhDOXJ5dUEzVUtNMldVYkYtdXhOM3k3UHdQQjNJUHAxcFFoWGtTbw?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-07T18:11:22Z",
+   "relevance": 3,
+   "why": "Useful benchmark for comparing Citi's transfer partner breadth against Amex and Chase programs.",
+   "summary_ai": "Upgraded Points reviews how Citi ThankYou points are earned, redeemed and transferred to partners.",
+   "take": "Useful benchmark for comparing Citi's transfer partner breadth against Amex and Chase programs.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "premium_cards",
+    "partnerships"
    ],
    "breaking": false,
    "data_points": [],

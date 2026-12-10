@@ -1,0 +1,59 @@
+{
+ "name": "Rewards Network",
+ "slug": "rewards-network",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "f04dc93b1efc",
+   "title": "Changes to Rewards Network Dining Programs",
+   "url": "https://www.doctorofcredit.com/changes-to-rewards-network-dining-programs/",
+   "source": "Doctor of Credit",
+   "source_type": "rss",
+   "published": "2026-12-09T22:18:01Z",
+   "relevance": 3,
+   "why": "Audit any Rewards Network dining perks you rely on before the January 2027 change, since VIP status is ending.",
+   "summary_ai": "Rewards Network will change its dining rewards programs from January 1, 2027, and members will lose VIP status.",
+   "take": "Audit any Rewards Network dining perks you rely on before the January 2027 change, since VIP status is ending.",
+   "take_kind": "take",
+   "partner": "Rewards Network",
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "partnerships",
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "January 1, 2027 start",
+    "VIP status eliminated"
+   ],
+   "also": []
+  },
+  {
+   "id": "ef3d3d98f843",
+   "title": "Rewards Network (Dining Card Link Program Including Airlines) Announce Negative Changes",
+   "url": "https://www.doctorofcredit.com/rewards-network-dining-card-link-program-including-airlines-announce-negative-changes/",
+   "source": "Doctor of Credit",
+   "source_type": "rss",
+   "published": "2026-12-09T22:05:00Z",
+   "relevance": 4,
+   "why": "Dining card-link changes can quietly erode card perks; audit which issuer dining benefits depend on Rewards Network.",
+   "summary_ai": "Rewards Network, which runs Neighborhood Nosh and airline dining programs, emailed members about negative program changes.",
+   "take": "Dining card-link changes can quietly erode card perks; audit which issuer dining benefits depend on Rewards Network.",
+   "take_kind": "take",
+   "partner": "Rewards Network",
+   "benefit_move": true,
+   "benefit_type": "dining",
+   "low_confidence": null,
+   "sections": [
+    "partnerships",
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  }
+ ]
+}

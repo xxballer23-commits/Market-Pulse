@@ -5,6 +5,57 @@
  "vets": [],
  "items": [
   {
+   "id": "db526273ac60",
+   "title": "Wells Fargo Autograph Journey Card – Premier & Private Bank Versions (100k Bonus, Additional Benefits)",
+   "url": "https://www.doctorofcredit.com/wells-fargo-autograph-journey-card-premier-private-bank-versions-100k-bonus-additional-benefits/",
+   "source": "Doctor of Credit",
+   "source_type": "rss",
+   "published": "2026-12-09T22:15:26Z",
+   "relevance": 4,
+   "why": "Wells is pushing a tier-targeted premium upgrade; benchmark its bonus and Global Entry credit against Amex and Chase offers.",
+   "summary_ai": "Wells Fargo upgraded the Autograph Journey card for Premier and Private clients with a 100k bonus, Visa Infinite perks and a $120 Global Entry credit.",
+   "take": "Wells is pushing a tier-targeted premium upgrade; benchmark its bonus and Global Entry credit against Amex and Chase offers.",
+   "take_kind": "take",
+   "partner": "Visa",
+   "benefit_move": true,
+   "benefit_type": "credit",
+   "low_confidence": "Tier-targeted eligibility, community source",
+   "sections": [
+    "wells",
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [
+    "100k signup bonus",
+    "$120 Global Entry credit"
+   ],
+   "also": []
+  },
+  {
+   "id": "b2e8a622a061",
+   "title": "How Klarna Group plc (NYSE:KLAR) Is Using Visa's Merchant Platform to Skip the Integration Step",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFR1NjhpczZuQzVGSGZ2T3ZoN2VmUzk2NjB5OWRPdGUzWDVINzNYZ1dJdTJ6MXpaQzJlM3dTbHM4ZjNjZWlBWUV6aTNLRHdaMXdkcURGYzEwdW1pNkkxSVNMbXNheXI5MUtSdGpPaFZXRUN5VlZaM0FVVzdLUHBpWVFqZkdmNEd0U2hYeE9OYlpKZW5VWTAwZC0zX2otRVdxNEdoWDBMcE9jdGlXQ2JtSGRNM3RXM2E1cVE3NGgtbnQxbUtf?oc=5",
+   "source": "kalkine.com",
+   "source_type": "gnews",
+   "published": "2026-12-09T18:36:00Z",
+   "relevance": 4,
+   "why": "Shared payment rails could shorten BNPL rollout time. Test whether issuers can use similar routes for installment features.",
+   "summary_ai": "Klarna is reportedly using Visa's merchant platform to get its BNPL offering live without a standard integration step.",
+   "take": "Shared payment rails could shorten BNPL rollout time. Test whether issuers can use similar routes for installment features.",
+   "take_kind": "take",
+   "partner": "Visa",
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending",
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
    "id": "9913a91cddc7",
    "title": "Visa CEO rips card rate cap idea",
    "url": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/",
@@ -96,7 +147,12 @@
    "data_points": [
     "10% US payment volume growth"
    ],
-   "also": []
+   "also": [
+    {
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVRjbzFkckpOUUpCTVJ5OV84aXc1NVI0R2c5cjhzR1R5cjNPQWw1djNkZE0xYllVNDFwV0wxZm9idnVxUzRGYld4cnlyTFNRRGN4UnJ6aHZzbGtvWUpWZ0NmTktqQVhIQ05fLWhSN19iaDZGaWREZElPZ2N2STdfTWQ4VzBkYzZRZUxWdDhUaU1KRTVvcUZyZGRLNF9EbWd1Y3k1dzJLangyWUdMUVpLVm5KcjA0VWltTU04VFozaDByeE12?oc=5"
+    }
+   ]
   },
   {
    "id": "f018dbc517be",
@@ -284,6 +340,31 @@
    "data_points": [
     "100% off purchase fees",
     "Valid until Dec 19, 2024"
+   ],
+   "also": []
+  },
+  {
+   "id": "9f2c14296985",
+   "title": "Visa, Kakao Bank launch travel debit card supporting 18 currencies in first collaboration",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUSlA5T2x0OWNKS0E4QU5vS3BGemN0d21pVGFVd2x0WWZSb0Z3cTUzQ2JJNEV2RHM2eU4tUUJiNWNZbXNEVF9IbDhGRDc4M0d5OHdFOHJkQQ?oc=5",
+   "source": "헤럴드경제",
+   "source_type": "gnews",
+   "published": "2026-12-07T01:14:12Z",
+   "relevance": 3,
+   "why": "A network-bank travel card in Korea is a useful signal of how multi-currency travel products are spreading beyond US issuers.",
+   "summary_ai": "Visa and Kakao Bank launched a travel debit card that supports 18 currencies, their first joint product.",
+   "take": "A network-bank travel card in Korea is a useful signal of how multi-currency travel products are spreading beyond US issuers.",
+   "take_kind": "read",
+   "partner": "Visa",
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [
+    "18 currencies"
    ],
    "also": []
   },

@@ -28,6 +28,30 @@
  "vets": [],
  "items": [
   {
+   "id": "b2e8a622a061",
+   "title": "How Klarna Group plc (NYSE:KLAR) Is Using Visa's Merchant Platform to Skip the Integration Step",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFR1NjhpczZuQzVGSGZ2T3ZoN2VmUzk2NjB5OWRPdGUzWDVINzNYZ1dJdTJ6MXpaQzJlM3dTbHM4ZjNjZWlBWUV6aTNLRHdaMXdkcURGYzEwdW1pNkkxSVNMbXNheXI5MUtSdGpPaFZXRUN5VlZaM0FVVzdLUHBpWVFqZkdmNEd0U2hYeE9OYlpKZW5VWTAwZC0zX2otRVdxNEdoWDBMcE9jdGlXQ2JtSGRNM3RXM2E1cVE3NGgtbnQxbUtf?oc=5",
+   "source": "kalkine.com",
+   "source_type": "gnews",
+   "published": "2026-12-09T18:36:00Z",
+   "relevance": 4,
+   "why": "Shared payment rails could shorten BNPL rollout time. Test whether issuers can use similar routes for installment features.",
+   "summary_ai": "Klarna is reportedly using Visa's merchant platform to get its BNPL offering live without a standard integration step.",
+   "take": "Shared payment rails could shorten BNPL rollout time. Test whether issuers can use similar routes for installment features.",
+   "take_kind": "take",
+   "partner": "Visa",
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending",
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
    "id": "0031d4e07db7",
    "title": "Adyen, Klarna and Instacart Move Into the Marketing Department",
    "url": "https://www.pymnts.com/news/merchant-innovation/2026/adyen-klarna-and-instacart-move-into-the-marketing-department/",
@@ -345,6 +369,30 @@
    "low_confidence": null,
    "sections": [
     "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "c4e347bd76c4",
+   "title": "Klarna credit card spend growth in December 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OamF1M21lV2JZbF9EOEJydERzOGE5YkNWVmhFM0szZzQzWTdLZ0NhU2wwOE1ybE0zU1lEZ2lhb1p2VjNxbE11OUxXV0JQOVMwWDhKLWVLaG5JYWFvTTZrc09Ba25PTktUX3pN?oc=5",
+   "source": "Coinbase",
+   "source_type": "gnews",
+   "published": "2026-12-06T19:19:00Z",
+   "relevance": 3,
+   "why": "Klarna card volume signals BNPL customers migrating to card products; confirm the figures before citing them.",
+   "summary_ai": "Klarna's credit card spending reportedly grew in December 2026, though the headline gives no figures.",
+   "take": "Klarna card volume signals BNPL customers migrating to card products; confirm the figures before citing them.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending",
+    "spending_data"
    ],
    "breaking": false,
    "data_points": [],
