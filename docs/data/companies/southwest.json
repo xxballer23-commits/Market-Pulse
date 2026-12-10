@@ -5,6 +5,29 @@
  "vets": [],
  "items": [
   {
+   "id": "5b5225a8322a",
+   "title": "Southwest plans major Denver lounge and Chase card access",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWp1c1NHZ3ZLUGRFMFE4bUNQR1JsdWlzUTB3VlNrRFBrRDN4YmdRcG0yR1lkdzlfbEpLa2R2TjNwNDFWSXRuelJONFQ5cUdncU03QjFBamxVU29oRGd1THBIeU1Jb1FYUWgtYlRLNnpDTVJBSzNJd1U2UzZYSjhBdUxUN002S1gzWUZnZjd4akFjRVpWZUJB?oc=5",
+   "source": "www.insideflyer.com",
+   "source_type": "gnews",
+   "published": "2026-12-10T12:54:13Z",
+   "relevance": 4,
+   "why": "Airline lounges opening to co-brand cardholders make lounge access a differentiator; test whether a similar airline lounge deal fits our card.",
+   "summary_ai": "Southwest plans a major Denver lounge that will be accessible to Chase card holders.",
+   "take": "Airline lounges opening to co-brand cardholders make lounge access a differentiator; test whether a similar airline lounge deal fits our card.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": true,
+   "benefit_type": "lounge",
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
    "id": "93a8cf66eb76",
    "title": "Southwest plans to build the biggest airline lounge at Denver International Airport",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY2V6SlktZ0ZPVGdPX1JaZUVWb1U3QldPTGlvcHFWZ2U0VFZyY1pYdUhkWkE5dFd5T2dLX2V1aE5TRXpJSlJEMzJUalNHTnFzRm1iYUw5U05xMVpNTUVBSU04VHBQSlpPX1JHUEJwMXpac1d1TmtIYUdEWlNjRmpKeUdSZUZBX2lJRS1SUmwzVDd2bHl1eWxuU3ppUEJMR1JmOGtPYlZSQWlXSHEzUWtBZ0RvTElxdEZjZUZIOGtQYw?oc=5",
@@ -68,6 +91,35 @@
    "low_confidence": null,
    "sections": [
     "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": [
+    {
+     "source": "Live and Let's Fly",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iT1ROVzdMQkpIU09DaW8ydk94V0RoNFI5X19mZU14dmhIWU9WM2tkS3QteXNwVDJubHFBYlAwZkdEaTNhWFdyRnV5alFXdDZjTUhzeTMxLWs4aGZIMjVGZzBMOFJvSnc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "d42addef69b8",
+   "title": "Southwest to Build Premium Lounge in Denver Airport",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbVYyUmpERVNuMFZqaTI5a1dyZHEycTN4cWlZZkN4WGlnQVMzdlRPdXVUQ3BLOHZSel9DVjB3M25hZ3lqU0xwUU9JRHdpWmRTRS05WlpnQ0JaMm01b1dOc3lWcWMzSkFObFEwcHJYZ0xBYU1BdVlFZ25MN0F0STU0MDVFMG8tSXVtTjBTSEtpcXdMbkRRTEFwcFpwTQ?oc=5",
+   "source": "Moomoo",
+   "source_type": "gnews",
+   "published": "2026-12-09T17:00:43Z",
+   "relevance": 3,
+   "why": "A new airline-branded lounge in Denver could become a lounge access lever for Southwest co-brand card pitches.",
+   "summary_ai": "Southwest plans to build a premium lounge at Denver International Airport.",
+   "take": "A new airline-branded lounge in Denver could become a lounge access lever for Southwest co-brand card pitches.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "premium_cards",
+    "luxury"
    ],
    "breaking": false,
    "data_points": [],

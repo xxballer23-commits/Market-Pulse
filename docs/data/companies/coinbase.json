@@ -5,6 +5,32 @@
  "vets": [],
  "items": [
   {
+   "id": "f095127a6c5a",
+   "title": "Coinbase Launches Stock Rewards on Credit Card Purchases With Up to 4% Back",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWc1NnFTVXV5V3RON0l1Vmx4T3IyUU9ZRmJSblBQSFI2dmo0dU1VNEVXMGc3dEJFb0tDeWhTb283WW9yWmR1WVE1TUdsSnB1NVY5UmVrMWZ4cjIxdEhhNTNNYTlaSmVWM3lLc1B3SWUtcFJMVmlpXzRKaFRHcUZHVklRUlZveDhmTEVuTi1XRURXc1IwTmxiWlZ0QU9wWUJyZ2c?oc=5",
+   "source": "FinanceFeeds",
+   "source_type": "gnews",
+   "published": "2026-12-10T11:51:01Z",
+   "relevance": 3,
+   "why": "A 4% stock-back earn rate sets a new rewards benchmark; price premium earn rates against fintech offers like this.",
+   "summary_ai": "Coinbase is launching a card that pays rewards in stock on purchases, with up to 4% back.",
+   "take": "A 4% stock-back earn rate sets a new rewards benchmark; price premium earn rates against fintech offers like this.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "premium_cards",
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Up to 4% back"
+   ],
+   "also": []
+  },
+  {
    "id": "37310b8d4ab1",
    "title": "Solana Taps Mastercard and 59 Other Firms to Achieve Post-Quantum Security",
    "url": "https://www.pymnts.com/cybersecurity/2026/solana-taps-mastercard-and-59-other-firms-to-achieve-post-quantum-security/",
@@ -25,6 +51,53 @@
    "data_points": [
     "60 participating firms"
    ],
+   "also": []
+  },
+  {
+   "id": "96df627eb496",
+   "title": "Coinbase One Card Adds Stock, ETF and Cash Reward Options",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1aWRjMWNuemIwWkQyQ0NadldtSkhneE52cU9qRHhwbVZRem9VdG1WcHlTcDNkVWtVZHgwMmJTNXFpcUYxN21kbTNRbGZ5bXpBSDRmZw?oc=5",
+   "source": "bloomingbit",
+   "source_type": "gnews",
+   "published": "2026-12-09T19:29:12Z",
+   "relevance": 3,
+   "why": "Reward currencies are widening beyond points and miles into investment assets, which opens a new category for benefit partnerships.",
+   "summary_ai": "The Coinbase One Card now lets cardholders earn rewards in stocks, ETFs or cash.",
+   "take": "Reward currencies are widening beyond points and miles into investment assets, which opens a new category for benefit partnerships.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": true,
+   "benefit_type": "offer",
+   "low_confidence": null,
+   "sections": [
+    "premium_cards",
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "869be3597ac0",
+   "title": "Coinbase gives flagship credit card a Wall Street twist with stock rewards",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVEJwNE9uaVlqdHQwd3dYSUNhUnBwWWE1QVFwaDBkQWxET18tVkZPcXQ1NF9JRmZxSk15MWVRNFl4U0hvSVVhNms2aHIwMS1GOVAxcDc2THFjUE9uX0VwZm5NaWNZVl8yOGJaX0tUaDZ0YkU1LVhFX3h6OWpjTTRRZ3RHNTNqS0FqTGh0ZG1OUWxLcXZZbFplM0hOUnUwZkZEQi1NMmxPLXBjdWJLWW5kbGR6M29BMGxabUJ5R0NJd1PSAcYBQVVfeXFMTlE5eDV1TWZ5VC1vdi1rY1JESG1kTGo1M2JKX2h6NWwtS1BFZHE4NkdTckxoakozcklvaU1PS0ZDWUE2Wlo1Nm5ya3R0YzlUZERMWW1Eb29zM1otNmwzZEZLNEt0S09vWUVvTGpTc3FPbzhYb09yQ19RNlFfT3JEVzBlVnoxWmVVSm9Vc2FoSXhOckwtb0lBSm5zX2VSUjNIcFhvc2kyRE9qQnpoOGVFakZoLXlzbjgyeUpJSlpzNUNnSUNYWmpR?oc=5",
+   "source": "CNBC TV18",
+   "source_type": "gnews",
+   "published": "2026-12-09T17:56:39Z",
+   "relevance": 3,
+   "why": "Equity-based card rewards are a new reward currency; test whether a brokerage or fintech partner could fit a premium offer.",
+   "summary_ai": "Coinbase added stock rewards to its flagship credit card, adding an equity-based reward option.",
+   "take": "Equity-based card rewards are a new reward currency; test whether a brokerage or fintech partner could fit a premium offer.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": true,
+   "benefit_type": "other",
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [],
    "also": []
   },
   {

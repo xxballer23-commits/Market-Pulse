@@ -1,0 +1,34 @@
+{
+ "name": "WebBank",
+ "slug": "webbank",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "5a85c669eaf9",
+   "title": "WebBank partner Avant hit by n0n; 11M people affected",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUTZoNVlUeDNPc2NrS216VldaNFRXZWZ4VDc1aDBTOXJGSW9rU0JoYzlEcmRoLVFSUkFSTm9SZE5jMXJ5R3FkUGxKaDVteEpRajRhNldoeFdlYzJVckJXNTM3aF93Q185ZVJWenlLbVoxNUtlSFpua1pxd3NmNUJoeHY3Rlh1Zk9JZjlOS25DRnZqQQ?oc=5",
+   "source": "American Banker",
+   "source_type": "gnews",
+   "published": "2026-12-09T22:20:28Z",
+   "relevance": 3,
+   "why": "Audit embedded lending partners' security controls and breach-notice terms before any new launch or renewal.",
+   "summary_ai": "Lender Avant, a WebBank partner, suffered a breach affecting about 11 million people.",
+   "take": "Audit embedded lending partners' security controls and breach-notice terms before any new launch or renewal.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending",
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [
+    "11M people affected"
+   ],
+   "also": []
+  }
+ ]
+}
