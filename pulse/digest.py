@@ -62,6 +62,14 @@ def _save(kind: str, body: str, items: list[dict], cites: list[dict], title_extr
     n = config.now_local()
     date = n.strftime("%Y-%m-%d")
     did = f"{date}-{kind}" + (f"-{slug(title_extra)}" if title_extra else "")
+    if kind in ("update", "radar_update"):
+        # A second run on the same day is a new update, not a replacement for the first.
+        taken = {e["id"] for e in _index()["entries"]}
+        n = 2
+        base = did
+        while did in taken:
+            did = f"{base}-{n}"
+            n += 1
     title = f"{TITLES[kind]}{': ' + title_extra if title_extra else ''}, {n.strftime('%a %b %-d')}"
     body = re.sub(r"\A\s*#\s[^\n]*\n+", "", body)  # the site shows its own title
     allowed = allowed_sources(items, web=cites, extra=_living_urls() if living else None)

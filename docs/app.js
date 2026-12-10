@@ -91,7 +91,7 @@
     const also = (i.also || []).length ? `<div class="also">Also covered by ${(i.also || []).slice(0, 4).map((a) => ext(a.url, esc(a.source))).join(", ")}</div>` : "";
     const via = i.source_type === "gnews" ? ` <span class="muted" title="Found through Google News search; link opens the story through Google News">via Google News</span>` : "";
     return `<li class="item">
-      <div class="item-top">${i.breaking ? '<span class="badge breaking-b">Breaking</span>' : ""}${i.benefit_move ? `<span class="badge benefit">Benefit move${i.benefit_type ? ": " + esc(i.benefit_type) : ""}</span>` : ""}${relBars(i.relevance || 0)}<span>${esc(i.source)}${via}</span><span>·</span><span title="${esc(fullTs(i.published))}">${ago(i.published)}</span></div>
+      <div class="item-top">${i.breaking ? '<span class="badge breaking-b">Breaking</span>' : ""}${i.benefit_move ? `<span class="badge benefit">Benefit move${i.benefit_type ? ": " + esc(i.benefit_type) : ""}</span>` : ""}${relBars(i.relevance || 0)}${(i.story_size || 0) >= 3 ? `<span class="badge benefit" title="Several outlets covered this same story">${i.story_size} outlets</span>` : ""}<span>${esc(i.source)}${via}</span><span>·</span><span title="${esc(fullTs(i.published))}">${ago(i.published)}</span></div>
       <a class="item-title" href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
       ${summary ? `<div class="item-sum">${esc(summary)}</div>` : ""}
       ${take}

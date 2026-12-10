@@ -30,6 +30,7 @@ def main(argv: list[str]) -> int:
     if cmd == "sweep":
         stats = collect.sweep()
         enrich.run()
+        enrich.cluster_recent()
         try:
             fred.run()
         except Exception as e:

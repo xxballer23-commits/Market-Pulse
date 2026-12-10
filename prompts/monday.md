@@ -5,7 +5,7 @@ Start with ONE intro line (no heading): what defined the week. If big-issuer lau
 Then these six parts, in this order, with exactly these headings:
 
 ## Part 1: Premium card competitive intel
-How American Express, Chase, Capital One, Citi, Bank of America, Bilt and any other issuer making a notable move are playing in the high-fee and invite-only tiers: launches and refreshes, annual fee changes, lifestyle benefits, experiential access (lounges, events, concierge, travel, dining, entertainment), issuer-hosted moments, partnerships and acquisitions. Skip minor card-tweak noise.
+How American Express, Chase, Capital One, Citi, Bank of America, Bilt and any other issuer making a notable move are playing in the high-fee and invite-only tiers: launches and refreshes, annual fee changes, lifestyle benefits, experiential access (lounges, events, concierge, travel, dining, entertainment), issuer-hosted moments, partnerships and acquisitions. Skip minor card-tweak noise, but always cover new benefit, product or digital experience launches from the big issuers (including AI or app features tied to travel, dining or concierge) and any story marked as covered by many outlets.
 Group by issuer with a bold issuer name. For each move: what changed, with its link. Then a line starting "**Partner:**" naming who powers the benefit (or "not stated"). Then a line starting "**Take:**" (an actionable counter or lesson) or "**Read:**" (interpretation only). Do not force a Take.
 
 ## Part 2: Luxury trends

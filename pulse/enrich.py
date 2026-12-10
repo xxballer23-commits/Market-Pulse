@@ -139,3 +139,42 @@ def run(limit: int | None = None) -> int:
     store.save_items([i for b in batches for i in b])
     print(f"[enrich] tagged {done}/{len(pending)}")
     return done
+
+
+CLUSTER_PROMPT = """You group news items that report the SAME specific event or announcement (for example, several outlets covering one card launch). Different events about the same company are NOT the same story. Return ONLY JSON: {"groups": [["id1", "id2", ...], ...]} listing only groups with 2 or more items. Use the ids exactly."""
+
+
+def cluster_recent(hours: int = 72) -> int:
+    """One cheap pass per sweep: group multi-outlet coverage of the same story, so digests can
+    see that a story is big even when every outlet headlines it differently."""
+    from datetime import timedelta
+    s = config.settings()
+    cutoff = config.iso(config.now_utc() - timedelta(hours=hours))
+    items = [i for i in store.load_recent(4) if i.get("enriched") and i["published"] >= cutoff and i.get("relevance", 0) >= 3]
+    if len(items) < 2:
+        return 0
+    items.sort(key=lambda x: x["published"], reverse=True)
+    items = items[:220]
+    lines = "\n".join(f'{i["id"]} | {", ".join(i.get("companies") or [])} | {i["title"]} | {i.get("summary_ai") or ""}' for i in items)
+    try:
+        out, _ = llm.complete_json(model=s["models"]["enrich"], system=CLUSTER_PROMPT, user=lines,
+                                   task="cluster", max_tokens=3000, mock=lambda: {"groups": []})
+    except Exception as e:
+        print(f"[cluster] skipped: {e}")
+        return 0
+    by_id = {i["id"]: i for i in items}
+    touched = []
+    for g in out.get("groups") or []:
+        ids = [x for x in g if x in by_id]
+        if len(ids) < 2:
+            continue
+        lead = max(ids, key=lambda x: (by_id[x].get("relevance", 0), -len(by_id[x]["published"])))
+        size = sum(1 + len(by_id[x].get("also") or []) for x in ids)
+        for x in ids:
+            by_id[x]["story"] = lead
+            by_id[x]["story_size"] = size
+            touched.append(by_id[x])
+    if touched:
+        store.save_items(touched)
+    print(f"[cluster] {len(out.get('groups') or [])} multi-outlet stories")
+    return len(touched)

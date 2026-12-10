@@ -55,9 +55,42 @@ def item_line(i: dict) -> str:
     return " | ".join(parts)
 
 
+_STOP = set("the and for with new card cards credit adds launches american express amex its their that this from "
+             "into more are will has have about over after says".split())
+
+
+def _toks(t: str | None) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9]+", (t or "").lower()) if len(w) > 2 and w not in _STOP}
+
+
+def story_counts(items: list[dict]) -> dict[str, int]:
+    """Rough story clusters: shares a lead company and enough headline+summary words.
+    Outlets headline the same launch differently, so exact dedupe misses these."""
+    keys = {i["id"]: {canon_company(c) for c in (i.get("companies") or [])[:2]} for i in items}
+    words = {i["id"]: _toks(i["title"]) | _toks(i.get("summary_ai")) for i in items}
+    out = {}
+    for i in items:
+        a, n = words[i["id"]], 1 + len(i.get("also") or [])
+        for j in items:
+            if j is i or not keys[i["id"]] & keys[j["id"]]:
+                continue
+            b = words[j["id"]]
+            if a and b and len(a & b) >= 4 and len(a & b) / len(a | b) >= 0.28:
+                n += 1 + len(j.get("also") or [])
+        out[i["id"]] = max(n, i.get("story_size") or 1)
+    return out
+
+
 def items_block(items: list[dict], limit: int) -> str:
-    items = sorted(items, key=lambda x: (x.get("relevance", 0), x["published"]), reverse=True)[:limit]
-    return "\n".join(item_line(i) for i in items) or "(no items)"
+    counts = story_counts(items)
+    items = sorted(items, key=lambda x: (x.get("relevance", 0), counts.get(x["id"], 1), x["published"]), reverse=True)[:limit]
+    lines = []
+    for i in items:
+        line = item_line(i)
+        if counts.get(i["id"], 1) >= 3:
+            line += f" | STORY COVERED BY ~{counts[i['id']]} OUTLETS"
+        lines.append(line)
+    return "\n".join(lines) or "(no items)"
 
 
 def system_with_context(task_prompt: str) -> str:

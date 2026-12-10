@@ -17,7 +17,7 @@ For each item return an object with:
 - take_kind: "take" when there is an actionable counter or lesson for the BD team, "read" when it is interpretation without a direct action, null when neither adds anything. Do not force a take.
 - take: the one-line take or read (under 25 words), or null.
 - partner: the company powering the benefit or deal (lounge network, dining platform, travel provider, brand), only if the item states or clearly implies it; else null.
-- benefit_move: true if this is a change to a card benefit, fee, perk, or welcome offer on a premium or co-brand card.
+- benefit_move: true if this is a change to a card benefit, fee, perk, or welcome offer on a premium or co-brand card, including new cardholder digital experiences (AI trip or dining tools, concierge apps, booking features) tied to card benefits or partners like Resy.
 - benefit_type: if benefit_move, one of lounge, dining, travel, hotel, airline, entertainment, sporting, retail, concierge, credit, fee, offer, other; else null.
 - issuer: if benefit_move, the card issuer (e.g. American Express); else null.
 - confidence: "ok", or "low" only when the story itself is unconfirmed or rumored, the offer is targeted or has unknown eligibility or end date, or the source is a forum or social post. You only see headlines, so do NOT mark low just because details are not in the headline. Most items are "ok".
