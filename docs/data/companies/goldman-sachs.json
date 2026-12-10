@@ -5,6 +5,60 @@
  "vets": [],
  "items": [
   {
+   "id": "844cbffea83a",
+   "title": "Wells Fargo Sees Lower-Income Spending Rebound as Wages Improve",
+   "url": "https://www.pymnts.com/consumer-insights/2026/wells-fargo-sees-lower-income-spending-rebound-as-wages-improve/",
+   "source": "PYMNTS",
+   "source_type": "rss",
+   "published": "2026-12-10T01:55:58Z",
+   "relevance": 3,
+   "why": "Lower-income spend recovery supports the card volume outlook, but affluent cohorts may be trending differently.",
+   "summary_ai": "Wells Fargo CEO Charlie Scharf says spending by lower-income customers is rising as wages improve.",
+   "take": "Lower-income spend recovery supports the card volume outlook, but affluent cohorts may be trending differently.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "spending_data",
+    "wells"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": [
+    {
+     "source": "PYMNTS.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa09UTzZLQ3U2Uld4d21lU1pKdWpMX0NrTEtBaVdjNEMwSGFmN1pFZllpdGluQ3diNnRGYXJHS0xEOW9hdkJJaXU3RDFudmdlRVZuZ1pnSkdHaDZQYy14X0FnSW4tXzd4SFRoaTlscHJBV3NpeWh2SlJiYkduRXBhVEd4V1dYWWhXTmdXbVpHamZsdGJhZzVXRXlhb19UQTBjbHlQMUx1UW91MURfa1c4?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "edcf8aa0d72e",
+   "title": "Goldman Sachs Warns of \"Lockout\" Side Effects From 10% Credit Card Interest Rate Cap",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4cjhRdlFJYVNneEdvTFYxTTQyVFJ0eDZ0bHlnczNBU3haZjNwTXZUYk5uUWh2M1A5T0ZfMi1nM29qQnZhYkdtbTlscnFPRXZUTUNKT3JXRFVfVlNLcUVtUkhaVlhTMVBPRHoxZC0xMmVUeEcyOVE?oc=5",
+   "source": "BigGo Finance",
+   "source_type": "gnews",
+   "published": "2026-12-09T23:05:00Z",
+   "relevance": 4,
+   "why": "Model premium card revolve economics under a 10% APR cap before pricing new benefits or fee tiers.",
+   "summary_ai": "Goldman Sachs warns that a proposed 10% credit card interest rate cap could cause side effects such as lockouts of borrowers.",
+   "take": "Model premium card revolve economics under a 10% APR cap before pricing new benefits or fee tiers.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "regulatory"
+   ],
+   "breaking": true,
+   "data_points": [
+    "10% rate cap"
+   ],
+   "also": []
+  },
+  {
    "id": "d6c40f4aecdc",
    "title": "Bread Financial at Goldman Sachs conference: growth, credit improve By Investing.com",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWktS1NvWldSSHJwX1Y5MXpsMHNzVXk3dS1Eb1RTYkVYTGpaZ1BwRFZ1bTExd0x1SklOTFcyX1VPWnMybVA1SjJ3SFVobWd5R19OUVoteTZuOVFFVFBlOGdKd0E4OG1LQ1gyWTRrODFaOGNPNGNqdzBMVl9UUVVxel83UC1heC1TYWhndWtHSWFHQWZiclZjNzdjQVhpMHh3RUEtTFE5YmIzcmFfdUJaMnBrZXVFM3FXZEo2YXE5T0I4ZHRn?oc=5",
@@ -26,7 +80,12 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "Investing.com Australia",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZEY5ejkzV0cwdHRwVE1xV0JYSjYyWHJtZWtBREFydEViQVBzOWxNY0VCM1JPUkZTdVM2bko2eElTaEp1VmthYVFLb3dwc2xkZHIyUktQaVpseDZnY0VaSUg3MU5TemMtdjBVWUUwZDVkMzI3aTVFSkd5VmNweE9Ucnh4UnBNT3pTSHFwNlpGOUs4YUZHNUlGTjFKQUxBN05QMUZscjRhV0Z2TzF2c2dnS2lpcDlvMnRKWnhXZlVwalU0em1j?oc=5"
+    }
+   ]
   },
   {
    "id": "4b7b5ea651af",
@@ -119,7 +178,12 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "Investing.com India",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcW1kRkctOXkzYWpvTzc0YjdTZUdjcXJKbWUxbjVMYk41eTVaSUlXMFZlN1lYZkg1dGVFUFdobG5pTGpNZnEzQThPT2xLSWJPU3h3c0diQjI0QjV6WjZyMWpxMld0Z2p0VDBWZmdTb180SzNPd20zUUZtZUdtVGw0dFFDWEdjampLUWZDOHBsODhLV3lLaE5hZ0VWOW9xOXdxNUFad2hqdXZyQzhQMkZmQk1uTVF6TjNwTklxbnplZVlWQQ?oc=5"
+    }
+   ]
   },
   {
    "id": "0eb54305f797",
@@ -265,7 +329,12 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "Investing.com Canada",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY1FnWFVkMEFXZFZQeHppNTVjcy11aVF6dm5ZM1JEb1UtNXNSdm5nZi1tanRjZW1KUUt1bnBOeDhDS3BzRjRkM29tYkZhMTd2TWdCMmFvZjBXZXkxekpfZjhXUmpRSmQzb2ZQU1JQQW9tdG5BdzJFZ2ZFRUlJOUJSVE82c1BNNHRQbjJNaDVuV2kwT2NnblF2UHRzYkF1RFFBbC1XVjhFOHhSSUxtT1BiX0pNMzdfY2hsTk1KRDd1RWpFTVZa?oc=5"
+    }
+   ]
   },
   {
    "id": "e16584bc2aab",
