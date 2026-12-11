@@ -5,6 +5,468 @@
  "vets": [],
  "items": [
   {
+   "id": "6aed192fc5bf",
+   "title": "Affirm wins FDIC approval to set up its own bank",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXBrYm5Vai1zTDNkemVNOXlVWDNHaG42OVBtR2lSVDZQMHRJMUdCU0pVVy1DZmZELUo0NXRpWVF1RGpnN3ZnN05UMHBoSVRUSmZjVlI0SEtfWlhpa1Q5c004YmZGQ2JNT21oS0xVdlJIQUNJVDNocGk1ZE5jNk8wLWU5OUpUXzRqZkE?oc=5",
+   "source": "Financial-News.co.uk",
+   "source_type": "gnews",
+   "published": "2026-12-11T00:43:20Z",
+   "relevance": 4,
+   "why": "A bank charter could change Affirm's funding and embedded lending terms, so revisit any BNPL partnership talks.",
+   "summary_ai": "Affirm received FDIC approval to set up its own bank, giving the BNPL lender a new charter.",
+   "take": "A bank charter could change Affirm's funding and embedded lending terms, so revisit any BNPL partnership talks.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "20f391b875be",
+   "title": "Why Affirm Bank Changes Everything After The Fed Hike",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WbF9aOGw4a1UtLXpocWxoWHBYMWNnZEc2RE1sTUp5QzZ6elk0WS1vQzAtSGxRdmt6UXF4OTF4UDBMWDdDUEgzakhpZTRDdnRXbmJUbW1yUHVtLTA1bGVDTkdSQm1ZNkVqZkV1LUJsWVJ6dw?oc=5",
+   "source": "ИФЗ РАН",
+   "source_type": "gnews",
+   "published": "2026-12-10T23:35:29Z",
+   "relevance": 3,
+   "why": "A bank charter could make Affirm a more direct lending partner for bank card products, if confirmed.",
+   "summary_ai": "An article claims Affirm's bank charter changes its outlook after a Fed rate hike, though the headline offers little detail.",
+   "take": "A bank charter could make Affirm a more direct lending partner for bank card products, if confirmed.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Hype headline, source unverified",
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "66d539801f0e",
+   "title": "Affirm Wins FDIC Approval to Launch Its Own Bank in 2027",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vVVNldjlscV9mU1dodVZGX0FUaWxEeTZ1YnZ5b05XNkJ4S0VRaXpkeU10dF9LaHBIR1Nad1VwVlB1Y2w0N1VhN2g0U0ZNZVpndDVwandKWDBpNmhMZG1yQTVpQlh5TE1Ba1ZOaFR1b3M?oc=5",
+   "source": "www.suaralandak.co.id",
+   "source_type": "gnews",
+   "published": "2026-12-10T23:01:00Z",
+   "relevance": 4,
+   "why": "An in-house bank could reduce Affirm's reliance on partner banks, so reassess its embedded lending terms before renewing.",
+   "summary_ai": "Affirm received FDIC approval to launch its own bank in 2027, a change to its lending structure.",
+   "take": "An in-house bank could reduce Affirm's reliance on partner banks, so reassess its embedded lending terms before renewing.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending",
+    "regulatory"
+   ],
+   "breaking": false,
+   "data_points": [
+    "2027 launch"
+   ],
+   "also": []
+  },
+  {
+   "id": "2e8c0d5080f4",
+   "title": "FDIC Clears Affirm to Build Its Own Bank",
+   "url": "https://www.pymnts.com/legal/bank-regulation/2026/fdic-clears-affirm-to-build-its-own-bank/",
+   "source": "PYMNTS",
+   "source_type": "rss",
+   "published": "2026-12-10T22:58:25Z",
+   "relevance": 4,
+   "why": "A deposit-funded lender could price installment and card-linked credit more aggressively; pressure-test Affirm as a funding partner.",
+   "summary_ai": "Affirm received FDIC approval to set up Affirm Bank, a subsidiary that will take deposits and originate loans.",
+   "take": "A deposit-funded lender could price installment and card-linked credit more aggressively; pressure-test Affirm as a funding partner.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Dec. 10 announcement"
+   ],
+   "also": [
+    {
+     "source": "PYMNTS.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeFRQd2hHREpnWHlNTk01UkVHeC1PdTctbGhkOWszUm9Wc1VHWC14WVdVcTV2UnZWUHpLdzV3QjI2YjB1d1B4UnV0Sk4yMHltN3lHSTVWVG95NjBYek5qVjRoMG1ycEdhd20xSlhHbmNmUUtCemkzaHJfRVdwZ2MybDkzUlBzbUJRYTRBOGlDOC1rQzlvUEE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "6a98a576af5e",
+   "title": "Affirm Secures FDIC Deposit Insurance for Nevada Bank, Eyes Fiscal 2028 Debut",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lUHcwbW1qbGFSWFRLRW8xY19kSU1zd25TVlh1UFMyMkV5ejhmdDBXQ1pSU2wzdVJXRUtrTUpYbWtFY3YzZmVTbG9pVERjTDBNc0JwYzZuSWVaSWsyY1d3ZFZxcjFjN001SzVYVEZIa1JlSjZ0R2c?oc=5",
+   "source": "BigGo Finance",
+   "source_type": "gnews",
+   "published": "2026-12-10T22:35:00Z",
+   "relevance": 4,
+   "why": "The 2028 timeline gives time to plan embedded lending terms, but early talks should keep funding-source flexibility open.",
+   "summary_ai": "Affirm's Nevada bank has received FDIC deposit insurance and targets a fiscal 2028 launch.",
+   "take": "The 2028 timeline gives time to plan embedded lending terms, but early talks should keep funding-source flexibility open.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Fiscal 2028"
+   ],
+   "also": []
+  },
+  {
+   "id": "f92bd8ec3f91",
+   "title": "Affirm Wins FDIC Greenlight For Its Nevada-Chartered Bank, Targeting Fiscal 2028 Launch",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRnplVjgxUmJsVTBfWDQ1QWc3QUpTUGVQb21CVW1DX0RXNy1OVy1fX2dIN3Fmd01QTlFpZUhHSms5c1BGT3ZxSU51b3E4MzN5a3Q1SW5KUWtJWnFSTTZpbVRzUUZPTUlVdHpaUEYxUTRKeHlpUjVSWWhpZFFadG5yM2wxNDRDWGYxZUdaMEtjMEM2blhjc1Ntb1Z3eHhjLThZdzJFMWtQeHplb0F4TWZtU3JMd1VTNXVtN1RScnJUVEdNUWdITFBKTTZVYzdoNGVSUjRGSlNoOGh5cndSWVNSQg?oc=5",
+   "source": "TradingView",
+   "source_type": "gnews",
+   "published": "2026-12-10T21:52:51Z",
+   "relevance": 4,
+   "why": "A bank charter gives Affirm deposit funding and more control over BNPL economics; revisit its embedded lending terms before the launch.",
+   "summary_ai": "Affirm received FDIC approval for a Nevada-chartered bank and is targeting a fiscal 2028 launch.",
+   "take": "A bank charter gives Affirm deposit funding and more control over BNPL economics; revisit its embedded lending terms before the launch.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Fiscal 2028 launch target"
+   ],
+   "also": []
+  },
+  {
+   "id": "c1a8eefe69a4",
+   "title": "Affirm’s FDIC approval enables a deeper dive into banking",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTVVaZDYxQlJOVzNfMDlPZHNVVm5kbU1DMFAxX2t6ZllTTGNzd2lrYWRxLVhpOHBjRjVJRUllWl90eGxzSFRPMm9OR2dNa1Uwa1JPc1AtNWdQZ1JpeHdTUWlpWUlZaXpfT3U4WXFZNm51bzFRUEhxTU01d1VVWWxWY0VwT2FTOFVnQ1pIYXJtb2plWkxHbFI1U3pJMWNEZTFubFNRRw?oc=5",
+   "source": "American Banker",
+   "source_type": "gnews",
+   "published": "2026-12-10T21:12:08Z",
+   "relevance": 3,
+   "why": "Watch whether Affirm Bank's deposit or card products start competing with the co-brand and BNPL partners you already work with.",
+   "summary_ai": "Affirm's FDIC approval could let the BNPL lender push further into full banking services.",
+   "take": "Watch whether Affirm Bank's deposit or card products start competing with the co-brand and BNPL partners you already work with.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "6b2dd1db0b1a",
+   "title": "Affirm wins FDIC approval for Affirm Bank, a Nevada industrial bank",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFVRN1hUQnpnTXRHUGlXcWVvbVNqVzlkQm1FcHRpbUdzckFOdEpiN2ZJQnlHeGRMRURxc21VUVRMTnl5bGh5M0NyTlZiUUdoVlBnRUFGZmF6UlduZjFiUzVZTzNqTjN6Z0Nkcmdhc2tRSXRvYmlMRzQyTEpaOVVlcm9ST251bWQ2bUV2UnZ6cnM?oc=5",
+   "source": "MLQ.ai",
+   "source_type": "gnews",
+   "published": "2026-12-10T20:52:28Z",
+   "relevance": 3,
+   "why": "A chartered bank gives Affirm lower funding costs and more control, which could make it a stronger embedded lending partner.",
+   "summary_ai": "Affirm received FDIC approval to operate Affirm Bank as a Nevada industrial bank.",
+   "take": "A chartered bank gives Affirm lower funding costs and more control, which could make it a stronger embedded lending partner.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "0d299777f65b",
+   "title": "FDIC approves deposit insurance for Affirm’s pl...",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd1NmM1NtNVhvdWJOOUNrUkVEdFVIWjV0UV9PVmhndFdGQ0ZYWjBRdHFLcGFROUJuRVlQSEd0dk95RV9sTHBEOE9HT1ZmNU9EaTJGTjFaSV9xXzUzajh1T2NmM2I5bkxqaG8xQk1LdG56YTFiVkYtX202aDNzeTZWQ3Y4akR0ZmFTbjloMEhFMDhUZ1hMTGx1Zw?oc=5",
+   "source": "Pluang",
+   "source_type": "gnews",
+   "published": "2026-12-10T18:58:15Z",
+   "relevance": 4,
+   "why": "Deposit funding could lower Affirm's cost of capital, so watch how its embedded lending pricing shifts in partner talks.",
+   "summary_ai": "The FDIC has approved deposit insurance for an Affirm platform, a step toward holding customer deposits.",
+   "take": "Deposit funding could lower Affirm's cost of capital, so watch how its embedded lending pricing shifts in partner talks.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "5c2d1884acd5",
+   "title": "FDIC Approves Affirm's Deposit Insurance Application for Proposed Nevada Industrial Bank",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWVdINkFHdm5hMXJOLWxiVi1Pdm10bENvY240ZkRzSlpDUGdpb0oyRzRwdEdjN1ZaaUFBOG1yTFRZNlNaUG1vVGlVX25ab1hIS1VjdWd6WGZ2ZS1jTkVtYzVDT3BycW1CVExscXBFYXhYc1hqRUEzUXFWSmZzVTZ2Rk1KS3BoTGlid1JVNE5WMVNLZw?oc=5",
+   "source": "Wisevoter",
+   "source_type": "gnews",
+   "published": "2026-12-10T18:38:00Z",
+   "relevance": 4,
+   "why": "Watch Affirm's charter for deposit-funded pay-over-time offers that could compete with card installment features.",
+   "summary_ai": "The FDIC approved deposit insurance for Affirm's proposed Nevada industrial bank.",
+   "take": "Watch Affirm's charter for deposit-funded pay-over-time offers that could compete with card installment features.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "779f4d1187bd",
+   "title": "Report Says FDIC Approved Deposit Insurance for Affirm Bank, Unconfirmed",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQmRkRjVrRGp3OXV6NnB3RGxpOGpYWHBFY3JJOHUwOHV0Yl9rTFhHdUVGaDdBc1h4RlZJck1zRGRJMy04U2dpSVZIMUdQbjN6RllSYzEzTXpsNENvWVhWQjQtZHdOSGZNUW1femJVTXJpd2xZRkJBVVJ1THhvNV95WTBB?oc=5",
+   "source": "Wisevoter",
+   "source_type": "gnews",
+   "published": "2026-12-10T18:38:00Z",
+   "relevance": 3,
+   "why": "A report says the FDIC approved deposit insurance for Affirm's bank, but this is not confirmed.",
+   "summary_ai": "A report says the FDIC approved deposit insurance for Affirm's bank, but this is not confirmed.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Unconfirmed report, FDIC approval not verified",
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "140172ce9be8",
+   "title": "FDIC approves deposit insurance for Affirm Bank, set for 2028 launch",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUkVpUDBxMkdtMVVCclotVGJrcU5FcjhLUXZxUGdkdjIzeEhtVk1JWmMtSng4T3huN0ZxaWVnYjRXV1hxaW9ieFJTNW41VDJXRE8tTFkwaXVYZkwwSTRNMzAyOTM0eDVza183U251WEdyVmxWQWVsZFNITmU4dWpoYkxSSVdfeUhlSzVXb2JQTDBGdjV4bU81N3E5MDBtdWw3MWdXZ1FGZUJacVliUDRMeUJHbjF2RGswTTk2UE44X003NTktcEFhUw?oc=5",
+   "source": "StreetInsider",
+   "source_type": "gnews",
+   "published": "2026-12-10T18:31:43Z",
+   "relevance": 4,
+   "why": "The 2028 launch leaves a multi-year runway, so near-term BNPL pricing is unlikely to shift.",
+   "summary_ai": "The FDIC approved deposit insurance for Affirm Bank, with a launch targeted for 2028.",
+   "take": "The 2028 launch leaves a multi-year runway, so near-term BNPL pricing is unlikely to shift.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [
+    "2028 launch"
+   ],
+   "also": []
+  },
+  {
+   "id": "8db7cd5d2f16",
+   "title": "Affirm Wins FDIC Bank Charter in Funding Strategy Shift",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa2NkMVJSVU9GemxTb1RTcnhXMWduM2xkRjF4bGdDbWRFWHRfUG9fekFhYnBqaEtfV0hMX2ZLQ3lnWnpHZnNiNWRqRFBnMjdsUC1RVjE5ZXJQTUxIUnpUbGNPRkhUQ25EX1dWaVYyV1hlUFFhZFQydVBKMlFsRU1XNGNqSUdvTjlOMHVDT2NqclhMUQ?oc=5",
+   "source": "The Tech Buzz",
+   "source_type": "gnews",
+   "published": "2026-12-10T18:31:37Z",
+   "relevance": 4,
+   "why": "Deposit funding could lower Affirm's cost of capital and sharpen its pricing against card installment products.",
+   "summary_ai": "Affirm's FDIC charter win is framed as a shift in how it funds its lending.",
+   "take": "Deposit funding could lower Affirm's cost of capital and sharpen its pricing against card installment products.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "1bb7293d54d0",
+   "title": "Affirm Receives FDIC Approval for Proposed Bank",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUzFad3VtQmdhZmJGakpvY2ZMbi1PNm5zM2FqT0g3RVlSS2pQUE1zYjRQY29oR2pQVERlUEdURG80ZTFyX0YtaGl1dGlTamdvOHgyQk13T1g5UnJCY3VHUkFDaDlBd0JIR29hV2hTYURmWDBsS1FWby1IdjNRRmpPOVN5XzlyVFpkOUVKZXlleDZMWUxJWGJwNEYxNGpuQ3hlSWtHU3Vuc0VoejF3bDFDUnRQY3g2SGVXZXpfZ2RWTXl0WExxaFFmcTl5dXJWc2FaQ1JQckxMZ0JOTWtFVE00aHpfMmNBdzVwTENyQmlqaXNSdw?oc=5",
+   "source": "Oz Arab Media",
+   "source_type": "gnews",
+   "published": "2026-12-10T18:30:34Z",
+   "relevance": 3,
+   "why": "Affirm received FDIC approval for its proposed bank, according to Oz Arab Media.",
+   "summary_ai": "Affirm received FDIC approval for its proposed bank, according to Oz Arab Media.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "c6d7f30c88fa",
+   "title": "Affirm to Move Forward As Nevada Chartered Bank Following FDIC Approval for Deposit Insurance",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOXRkMlF4YnlSel8xUGxpdmV0ZFdaSl9DdlZfemFHZ0ptNTZuT3p4d1FjbVhZYWI5Wko4eHI2cFczdmxyYVNhaVdEdFd2Rk1IQVV2aGpDYlZOLWxsR1dXWFV5MWJ1dWFXSVB1bEx2RklOMXNzNVhKU1BDUkVKMUc4UHY2ZER6SXFvMm9IaTB0bjAwbmZ4Vm8tWGc2TEhfNEVRbTgxYkdmRTMzRTlkZ3JNTDMtSWlrVVhfZ2RXbDhiSUZ6SFZOSFg2MjdIUGwwNWFZSjJWN2FrZUpCQQ?oc=5",
+   "source": "Crowdfund Insider",
+   "source_type": "gnews",
+   "published": "2026-12-10T18:24:13Z",
+   "relevance": 3,
+   "why": "Affirm owning a bank could change how BNPL is funded and may open new embedded lending options for card issuers to watch.",
+   "summary_ai": "Affirm is moving ahead with a Nevada chartered bank after the FDIC approved its deposit insurance.",
+   "take": "Affirm owning a bank could change how BNPL is funded and may open new embedded lending options for card issuers to watch.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "4ad72dc5318a",
+   "title": "FDIC approves Affirm’s deposit insurance application for Affirm Bank",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdEhWWnROal9pS0VFR2ppWFJDaUZISE9UVFJyaFVFV3hQa2V1bUw4ZWZ5WWJuQW4xVmJwcG1XMmYycGJkQkFMbU1BbjBiNndjN2dDb2VqZGVKRkhHTFA4Wll6NTBKeWZodWlueGtWMmNHalptLXpTMXZISGxlWEJXclJDNTlWYzJJMWpSWmxzeERQdTVZaXNYRTkweWlDQWVwZjI2OFZHcjM1M3BYN3BqTllTUXFQTHd6?oc=5",
+   "source": "TipRanks",
+   "source_type": "gnews",
+   "published": "2026-12-10T18:20:19Z",
+   "relevance": 3,
+   "why": "Affirm gaining deposit insurance strengthens its funding base, which could make it a more durable BNPL partner for issuers.",
+   "summary_ai": "The FDIC approved deposit insurance for Affirm Bank, a step in Affirm's bank charter plans.",
+   "take": "Affirm gaining deposit insurance strengthens its funding base, which could make it a more durable BNPL partner for issuers.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "c0b0dcc75cb2",
+   "title": "Affirm Bank’s FDIC deposit insurance approval claim lacks confirmation",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01WUhEbW9NLVFZYWdFanI1NTkwRUZjSlNRRHc5LWgzRjFqSENYaDM0VzIzNXk4YnRxRVhKd09GNGRPc2xocmpUdk4xNE9mSDk0dHhPR1BCYXZwdjgyblI0d3RWQkpXTFlkanJxM01sZHNEZzdUcEU1SV9ENA?oc=5",
+   "source": "Crypto Briefing",
+   "source_type": "gnews",
+   "published": "2026-12-10T18:09:48Z",
+   "relevance": 3,
+   "why": "Hold until confirmed; if true, Affirm's bank charter could change how it structures pay-over-time partnerships.",
+   "summary_ai": "A crypto outlet reports Affirm Bank received FDIC deposit insurance approval, but the claim is not yet confirmed.",
+   "take": "Hold until confirmed; if true, Affirm's bank charter could change how it structures pay-over-time partnerships.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Unconfirmed claim from crypto outlet",
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "7f5dbb2c0197",
+   "title": "Affirm receives FDIC approval to establish Affirm Bank",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMG9seHdGM1gtQm91ZlB3M051bWtYa3Vla0tkMkRJQ3RKWERoSUJMZkxRM2VBQjlHb0dMSUp4aGJ1WEtDcTR3NmpYYS0wVEU1U1A2TEZsRnpzVGhnTmQyd285NGh3NGdDNmhJYl9Hc0tLSDZlcDdmYmlEOXFRZkRpLXpROHFVSnZqMVZoNWo3YjFmZkJNSU53YWphVXFYR2JFU01tb183NVRKTGdESktKcA?oc=5",
+   "source": "Business Wire",
+   "source_type": "gnews",
+   "published": "2026-12-10T18:06:00Z",
+   "relevance": 4,
+   "why": "Reassess Affirm terms for card-linked installment offers, since owning a bank may shift its funding and partner-bank model.",
+   "summary_ai": "The FDIC approved Affirm's application to establish Affirm Bank, a move into chartered banking for the BNPL lender.",
+   "take": "Reassess Affirm terms for card-linked installment offers, since owning a bank may shift its funding and partner-bank model.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": true,
+   "data_points": [],
+   "also": [
+    {
+     "source": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcDNfeHNDVDN2enQwYkNueG5VYUdmOURycmVGZUZTMDVYQnE0Sm9mYXRFUDFsWjlGbTFxLUozQlo0WHFUSjFzRDc2WmZfRGc0MnljcncwMDdUR2FNOVQ4SUVJRW5LV2w1QlpYcjVDcHY4UXA4TTZUS283NUR0RDQ0QXlLSjg0eU1CSjlrS2dOTFNpWnZJaXpKeU1NNzRhQQ?oc=5"
+    },
+    {
+     "source": "TipRanks",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRi1zM0NRUXhwLUZKTlB4bVRxZHhxdjcxZ2tkUjdWWjJuWGwwYmZ2aDJQNE1fZTdERkZqeGxNVnhMcWZyTGdyRjYxbXRNZkpsaGJFMUVCSDI0VkM4Ym5hRXo0WVZuY3Zra1V1c2lTNzFldV8tR0hCbVM5WTZoMXYteGFGQ0l3UUlGa1FtdGhBWlFTa01hQzVFSlhmUHZQekh1dTJtc0J3cw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "0a45f42391d2",
+   "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yN2w1NkUyWEo4TVV4TlNlMXBaRUFoaHhHdGU2a1d3a3FzN1BKM2ZDczVrdVZOMC1BV0lxZWNubThjaTJ2MURUUFltQzdDeEhXcEIycGU1Mll2OHYzZFhZWTNGdWt3NUxSTEJ1ejY5c9IBdEFVX3lxTE1tUWpoOFVMMkJMcHlOMkoxOXJEek1sV1g4RmhmNG1abVhieW9za2pIU3djLXJGQVBDMERMM2lEaVFCVmZidzNBYUhKd1BNTU5HLVFaU2ZXbUU5dERyOFlnOVhyNndkWG92c1IyX0dvQk1sNFAw?oc=5",
+   "source": "CNBC",
+   "source_type": "gnews",
+   "published": "2026-12-10T18:03:25Z",
+   "relevance": 4,
+   "why": "A bank charter could let Affirm fund loans directly, which may change how it negotiates with bank partners.",
+   "summary_ai": "Affirm received FDIC approval to establish its own bank, as the Fed raises interest rates.",
+   "take": "A bank charter could let Affirm fund loans directly, which may change how it negotiates with bank partners.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": true,
+   "data_points": [],
+   "also": []
+  },
+  {
    "id": "5352f9abc861",
    "title": "Affirm Sees November Growth Accelerate as Holiday Shopping Boosts Volume",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcXFlbDFIbzdiT1lFYTVQS1VRcDhNc1pmN2V3YkpBajdtRmNzcDZ5UTdGclRydDhmaG9nVWUzX2FJRnZKRTVYYXFhOUZPbkc4N3piVmFCeWhRWTYwdkdBNGhPemRnV3hwc0w3by1QbVhjQlYzQjNDdm4wZVNqd3pIbkg1aUtHZjdpME1IS3pHM1AzdmdsdUI1clBFQzZ5MEk0ZFpSYkFR?oc=5",

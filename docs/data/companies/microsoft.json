@@ -5,6 +5,27 @@
  "vets": [],
  "items": [
   {
+   "id": "75f24ac811aa",
+   "title": "Microsoft Rushes Emergency Patch as Attackers Target Windows Web Servers",
+   "url": "https://www.pymnts.com/cybersecurity/2026/microsoft-rushes-emergency-patch-as-attackers-target-windows-web-servers/",
+   "source": "PYMNTS",
+   "source_type": "rss",
+   "published": "2026-12-11T01:13:38Z",
+   "relevance": 1,
+   "why": "Microsoft issued an emergency patch for an actively exploited vulnerability in IIS on Windows servers.",
+   "summary_ai": "Microsoft issued an emergency patch for an actively exploited vulnerability in IIS on Windows servers.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
    "id": "63dacf599525",
    "title": "Microsoft’s AI Cuts Collection Costs by a Third",
    "url": "https://www.pymnts.com/news/b2b-payments/2026/microsofts-ai-cuts-collection-costs-by-a-third/",
