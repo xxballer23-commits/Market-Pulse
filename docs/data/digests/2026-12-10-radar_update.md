@@ -1,0 +1,18 @@
+Two moves worth flagging: Karta's $50M Series B for a borderless card with an AI concierge, and Cardless crossing into top-15 US issuer scale (with a ~$38B purchase volume target for 2026).
+
+- **Karta**: Karta raised a $50M Series B to expand its borderless credit card and AI concierge for international clients, a US-focused card with concierge as a core feature. ([Business Wire](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTWxnTER5MDhBTVV0b0U2c3VQVXVpOW0xMzNtTzI5enBxQkVqS2J5b0tucU9oVHo0Yi1rclpOVFhKZEZVMHF5bmhteTk2QVVYT0F1SUJSUTM4X3hJWV9xX0JNYlZLYjMtbGg4elNXZGFjUDdld292cVNycld4dFZhTGsyZDdWUkl0YjVjTS1DQk9TejRmUUFzbFg2Ry1mdVE1ZE95ZERPYVoxVzNsZkJqNWhSRTN2MUdmTTZtSkZlbGVudTJKd0taZ0Y1VEtJcWgyWVNKSTJPbkRwbUdIY0I4TTliTjFpQVpkd0RVZmYzd2w2dldvQzB0WA?oc=5))
+  - Signal: A $50M Series B for a concierge-led, cross-border card shows venture money flowing into premium service layers for internationally mobile, affluent clients. Coverage notes the AI concierge is central to the pitch, not a bolt-on.
+  - Why it fits: International and globally mobile affluent clients are a natural fit for premium card benefits. An AI concierge could scale a service benefit that is costly to staff with human teams.
+  - Angle: Take: vet Karta as a possible concierge or cross-border services vendor, and compare its card features against ours. Ask about integration options, service levels for HNW clients and who owns the client relationship.
+
+- **Cardless**: Cardless says it has become a top-15 US card issuer, with $38 billion in purchase volume and $200M in annualized revenue as its AI card platform expands. ([PR Newswire](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSVhGX09MYndTTEdkS0dhZ3RGdzVtRkEwcFYwUXdMNEVtTGNkOWsxZUxUSkt6eEFVMmRES1FtdDhkQzhZUnZkZ251Si1RdG1rRGNZYXNLU0x6bDhWTGZsblFuTlNrNnBWRWxxZXV1LVNZNG1mWXhpTjFuZ2tkRFdadkRKTm43TUNQUkE3eHh3RHhUdUhGYmxucExqY0ZieVdORFREUllnLWVhWTBWRHZGY25pM2ZraVUxTlRtVGM0Y19uWGxaSlpwT0NpVVVYVTVpdE1Hc1EtQ1JiTGd3V2c?oc=5))
+  - Signal: A fintech-led co-brand platform at this scale (company-reported figures) is now a credible competitor for brand partnerships and a possible embedded-card partner. Its growth shows brands will move to platforms that package cards and loyalty together.
+  - Why it fits: Cardless competes for the same brand and loyalty partners that power premium card benefits. Its scale may also make it a route to partner brands or a model for how co-brands get built.
+  - Angle: Take: benchmark Cardless's partner roster, product and perks against ours, and watch which affluent-skewing brands it signs next. Decide whether it is more useful as a competitor to counter or a platform to work with.
+
+---
+
+**Sources**
+
+1. [Business Wire: Karta Raises $50M Series B to Expand its Borderless Credit Card and AI Concierge for International Clients](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTWxnTER5MDhBTVV0b0U2c3VQVXVpOW0xMzNtTzI5enBxQkVqS2J5b0tucU9oVHo0Yi1rclpOVFhKZEZVMHF5bmhteTk2QVVYT0F1SUJSUTM4X3hJWV9xX0JNYlZLYjMtbGg4elNXZGFjUDdld292cVNycld4dFZhTGsyZDdWUkl0YjVjTS1DQk9TejRmUUFzbFg2Ry1mdVE1ZE95ZERPYVoxVzNsZkJqNWhSRTN2MUdmTTZtSkZlbGVudTJKd0taZ0Y1VEtJcWgyWVNKSTJPbkRwbUdIY0I4TTliTjFpQVpkd0RVZmYzd2w2dldvQzB0WA?oc=5)
+2. [PR Newswire: Cardless Becomes Top 15 U.S. Card Issuer With $38 Billion in Purchase Volume and $200M in ARR](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSVhGX09MYndTTEdkS0dhZ3RGdzVtRkEwcFYwUXdMNEVtTGNkOWsxZUxUSkt6eEFVMmRES1FtdDhkQzhZUnZkZ251Si1RdG1rRGNZYXNLU0x6bDhWTGZsblFuTlNrNnBWRWxxZXV1LVNZNG1mWXhpTjFuZ2tkRFdadkRKTm43TUNQUkE3eHh3RHhUdUhGYmxucExqY0ZieVdORFREUllnLWVhWTBWRHZGY25pM2ZraVUxTlRtVGM0Y19uWGxaSlpwT0NpVVVYVTVpdE1Hc1EtQ1JiTGd3V2c?oc=5)
