@@ -1,6 +1,41 @@
 {
  "entries": [
   {
+   "digest_id": "2026-12-11-radar_update-2",
+   "kind": "update",
+   "date": "2026-12-11",
+   "generated": "2026-12-12T03:45:50Z",
+   "intro": "Two notable moves this week: Affirm's FDIC bank approval and Amex's ChatGPT offers plugin.",
+   "items": [
+    {
+     "company": "Affirm",
+     "what": "Affirm won FDIC approval for its proposed US bank subsidiary (an industrial bank charter in Nevada). It plans to launch the bank next summer.",
+     "signal": "The approval lets Affirm move toward funding loans with its own deposits. Banking Dive and Payments Dive both report the summer launch target.",
+     "why_fit": "Affirm is a major POS installment player. Cheaper funding could change the pricing and terms it offers embedded partners, and put it in more direct competition with bank-issued card installment features.",
+     "angle": "Take: revisit any Affirm-related terms before the next renewal conversation. Consider how our own card installment features stack up if Affirm's funding costs fall. Pricing impact is not yet confirmed.",
+     "partner_type": "BNPL / embedded lending",
+     "item_id": "d2bbdf88e575",
+     "url": "https://www.bankingdive.com/news/affirm-fdic-bank-charter-approval-nevada/877102/",
+     "source": "Banking Dive",
+     "published": "2026-12-11T15:30:00Z",
+     "relevance": 4
+    },
+    {
+     "company": "American Express",
+     "what": "Amex launched an Amex Offers plugin in ChatGPT. Cardmembers can find and enroll in card offers directly inside the AI assistant.",
+     "signal": "A major issuer is using an AI assistant as a card-offer channel. OpenAI is the technology partner.",
+     "why_fit": "Merchant and partner offers are a core card-benefit lever. A new discovery channel could change how affluent cardholders find and redeem perks.",
+     "angle": "Take: explore whether ChatGPT-sourced enrollments can be tracked for partner reporting. Watch whether other issuers follow with similar plugins.",
+     "partner_type": "AI platform / offers distribution",
+     "item_id": "6ac19e33cc87",
+     "url": "https://www.finextra.com/pressarticle/111950/amex-offers-gets-a-chatgpt-plugin?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "source": "Finextra",
+     "published": "2026-12-11T16:08:00Z",
+     "relevance": 4
+    }
+   ]
+  },
+  {
    "digest_id": "2026-12-11-radar_update",
    "kind": "update",
    "date": "2026-12-11",
