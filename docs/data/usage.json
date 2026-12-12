@@ -705,6 +705,21 @@
      "model": "claude-sonnet-5-5"
     }
    }
+  },
+  "2026-12-12": {
+   "input_tokens": 63183,
+   "output_tokens": 2728,
+   "web_searches": 0,
+   "calls": 1,
+   "by_task": {
+    "digest_friday": {
+     "calls": 1,
+     "input_tokens": 63183,
+     "output_tokens": 2728,
+     "web_searches": 0,
+     "model": "claude-sonnet-5-5"
+    }
+   }
   }
  }
 }
