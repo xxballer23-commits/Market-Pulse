@@ -5,6 +5,29 @@
  "vets": [],
  "items": [
   {
+   "id": "f094a20e7308",
+   "title": "The FDIC Just Approved Affirm Bank. A 35% Grower Trades at 11.5x Earnings.",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE42RUZtR0k5S0hESlE4S0ViMlc2UFZkaHVsS0w2Z1lvUmZ6clRoMThfU2x4Q1VvU0NJdncw?oc=5",
+   "source": "Howl.Link",
+   "source_type": "gnews",
+   "published": "2026-12-12T21:03:02Z",
+   "relevance": 4,
+   "why": "A chartered Affirm could reduce its reliance on bank partners, which would change embedded BNPL terms we may negotiate.",
+   "summary_ai": "The FDIC has approved Affirm Bank, a step toward Affirm taking deposits and lending on its own balance sheet.",
+   "take": "A chartered Affirm could reduce its reliance on bank partners, which would change embedded BNPL terms we may negotiate.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": true,
+   "data_points": [],
+   "also": []
+  },
+  {
    "id": "78322cbd4c52",
    "title": "US Fintech Weekly: Affirm Secures Bank Charter As Fed Rate Hike And Crypto Slump Pressure Brokerages",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaWhPTWxzMlFtRXNqX3JHUDFkR1BacGpia3VoWnlhblRrSWh5blFZYkVTc1dsdkFqOHNQTmNfcmFvNlRBdmhLM2JzRUZ1aTRVMDZfNDJCemd4NFVYT0NfQllpWEJFeTd5LWZDWk1lU2pscjBmV3ZuaVNFc3VmemtuMnQxQmFpODVZUmVpVFBBWUJZV1F0czRnTzlIVXYtV0hKblJCYTlwQ0cxbVE0bmo2cUdjQ1BIUUN4cXFXNm52bjZyWTUweG16M1VpY21tUHFPQzNJbmZYRm5Rby1IUDVXN25ERTBPM2pGNUN3dlZ2UFR2QQ?oc=5",
@@ -25,7 +48,12 @@
    ],
    "breaking": true,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbGFLNlVtdHJqYjZnOF9vWGFFaWZmZWlmMzNMSDk0Yng0NTV6bHJfUFRaN2FkOXlBSElfejNQSWx0Yzg4bWlhcnk1LVB5YzhwdC0xZ01ZZktIMzlmRTBMVGUxbTFJQXdxTGZWWWVZV0tHdnB6dHRHTXFzMEVkeFdyYkx5ZklpY3NzLWgtZFJQR3h1TVNkbzZicXExSnJaZlNHNmYyT2JLTWlfRUt5Y1JCZ0FXYkZLM0o1RmJuOFFINFhLYWNmcXl2S3M1b3h6UmxFa3dBXzBFcy0xZWZtNkpORlZpQjQ2Z3BKY1o4VDI5WlN6WHE4dFE?oc=5"
+    }
+   ]
   },
   {
    "id": "3ad3f485dcc7",
@@ -48,6 +76,32 @@
    ],
    "breaking": false,
    "data_points": [],
+   "also": []
+  },
+  {
+   "id": "8ecb65f01260",
+   "title": "Affirm Soars 8% as Wells Fargo Keeps It in Its “Fab 5 of Fintech”",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOEpaaW1QcVNkd01HMldXME9Cek1xS1U1bkpMSGJ5eXpqZzBPLVhxd0Z3MGVCY1QxbE93b2pNVEZjNlAxWGYzVDJ6REFBNl8xdFgxRk5Wek82YWd4bWt2bnMyYXdTSFlDR3RKUmxDZnhMNE9LRGVZTF82VDdOWDFTc05XczhVcjFCcTREMlhYUEtYZGN1ZjQyX2Rwc1RzMXY4RXJJTWtLaXNUcEZMQ0lyWml5VXdWcWhQMmQ3U09xWm5FOG1Ua1ExUA?oc=5",
+   "source": "TIKR.com",
+   "source_type": "gnews",
+   "published": "2026-12-11T20:01:17Z",
+   "relevance": 3,
+   "why": "A major bank keeping Affirm on its fintech watchlist signals continued bank appetite for BNPL partnerships.",
+   "summary_ai": "Wells Fargo kept Affirm on its list of top fintech names, and Affirm shares rose 8% on the news.",
+   "take": "A major bank keeping Affirm on its fintech watchlist signals continued bank appetite for BNPL partnerships.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending",
+    "wells"
+   ],
+   "breaking": false,
+   "data_points": [
+    "8% share gain"
+   ],
    "also": []
   },
   {

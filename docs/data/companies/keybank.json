@@ -1,0 +1,31 @@
+{
+ "name": "KeyBank",
+ "slug": "keybank",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "4687045c49cd",
+   "title": "[AK, CO, CT, ID, IN, MA, ME, MI, NY, OH, OR, PA, UT, VT, or WA] Keybank $300/$500 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/unknown-location-restrictions-keybank-200-checking-bonus/",
+   "source": "Doctor of Credit",
+   "source_type": "rss",
+   "published": "2026-12-12T20:41:35Z",
+   "relevance": 1,
+   "why": "KeyBank has a checking bonus for residents of listed states, with the amount reported differently in the title and body.",
+   "summary_ai": "KeyBank has a checking bonus for residents of listed states, with the amount reported differently in the title and body.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "State-limited offer, conflicting amounts",
+   "sections": [],
+   "breaking": false,
+   "data_points": [
+    "$200 checking bonus"
+   ],
+   "also": []
+  }
+ ]
+}

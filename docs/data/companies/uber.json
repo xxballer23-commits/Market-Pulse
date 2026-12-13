@@ -5,6 +5,55 @@
  "vets": [],
  "items": [
   {
+   "id": "1b7d1a6acc3c",
+   "title": "Key facts: Uber-Rivian 10,000 AV pact; 2,000 by 2027; shares hit low",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeTVKNGt2ckNOUjRzeWVOTEdoQ2xOWVE5QVRVdF9IR1k2OW5aa3NyY19kR3d1ZEtmcTl5dTRacHNsMmtaTEFPd1NZeWs3cUNJRmRBb0VOT0d6Vi1weUNGcjRHQUhYaEk2dnVkczBHbDdoaWdiR3RVc2hKWGRPX2FDZVpKaWphbHhHSWpRMEFSVTdwVlZSaFdfelZ4ZkpWbndqMW5pNnU0U25ESlZhdnBHRmtGd3UtNGc3RFdIWTBHRmxsWlNIeWc?oc=5",
+   "source": "TradingView",
+   "source_type": "gnews",
+   "published": "2026-12-12T08:00:00Z",
+   "relevance": 1,
+   "why": "Uber and Rivian agreed to deploy 10,000 autonomous vehicles, with 2,000 targeted by 2027, as Rivian shares hit a low.",
+   "summary_ai": "Uber and Rivian agreed to deploy 10,000 autonomous vehicles, with 2,000 targeted by 2027, as Rivian shares hit a low.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [
+    "10,000 AVs",
+    "2,000 by 2027"
+   ],
+   "also": []
+  },
+  {
+   "id": "44e192513276",
+   "title": "Why is Uber stock down? A Wells Fargo downgrade over Tesla and Waymo robotaxis, and a seventh straight loss",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREZfT2VUdlEzZWE3YmM1WUZoUmxnU3o5SEY4eTBCWXQ4RDBiYi1kMFJ1MnR1SFk0Q0NXMEc5UTczLVUzVWRxME9RZjRZbF91T1JuUEdYbUtlQzJWNlRJQ3ozYVY3ZU1qNjhKZWZ2dDE0T09QNkg1NXJReE9yOExwaHV3R3VfcjBDUkN1NzNxbnlrd0VaNjZJM0Z6Qi1zME9sclpzZFdmaFBWay1xbDhyRUowdDZqQQ?oc=5",
+   "source": "Nacionale",
+   "source_type": "gnews",
+   "published": "2026-12-12T04:54:57Z",
+   "relevance": 2,
+   "why": "Equity research is off-core for the card team; only useful as context on how Wells Fargo views Uber.",
+   "summary_ai": "Wells Fargo downgraded Uber stock, citing robotaxi competition from Tesla and Waymo as shares extend losses.",
+   "take": "Equity research is off-core for the card team; only useful as context on how Wells Fargo views Uber.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "wells"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Seven straight losses"
+   ],
+   "also": []
+  },
+  {
    "id": "9fc149ab6408",
    "title": "UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition — Downgrades Lyft",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcXlCbzNOWEJ4bHhLNGp0NkZOOGMwRE9GMW1nMkoyZldjUnBGSG5aOEJrNmZKeGZiNlRGS3VIdGt4TjZJNFJaazM2MDYyMmpLaVAzbW1RVksxdDFpalQxd1hhcmwwMkJiT0g1XzFQcUVrSmJYRGxXVTFkcDZYN0ROZ3Q5UjdDbnpJWVhGMWZDSS1LVzIxQk9ZSmgxSEZmNFZDWXdIZTZ6WlpwTmhMck1qdW5HNjFQYTVnc3NxcE5JZ29jNURxcFB5YmVRS284OVYtODlqdFg3TnQ5QmhjSFpEQUExTkhTZFZJZnNNSVJ3?oc=5",
@@ -23,7 +72,12 @@
    "sections": [],
    "breaking": false,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlBSd1hEd0lLNmhqZzlFQkpoVnY4M28ybU54TFNmQXFUMV9TYVNWZHNKZWFYTENVamg4ZzdmUm9jMG9teDFVbk1weG5WM1RnZFNjWlA4TFVKcXFQX0FtRXJyTDV6QkdLQzcxdTR0MmJKNE9BVHFfRjVMYXBZbFZLbUtsN3dGdG5pMWJweDUzV2o2N1U?oc=5"
+    }
+   ]
   },
   {
    "id": "035a7eaad30f",
@@ -161,6 +215,29 @@
    "also": []
   },
   {
+   "id": "e7dc3908b996",
+   "title": "Wells Fargo Cuts Uber to Equal Weight, Cuts Price Target to $64 on Waymo and Tesla Threat",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ba1owVnZpRjdTWmdzTzRGZXlVUU5xdlN5bmk4M2NKVFExaGY5VFdHUGtCS1pJek5xc25XRzZSMWw0akRiMGVyUWJYY1VncEZsOHVUZkJJWll2ajlIQVFYT3I4T2E1TXY0dE5wbVNveTMyQW9kUXc?oc=5",
+   "source": "BigGo Finance",
+   "source_type": "gnews",
+   "published": "2026-12-11T12:05:00Z",
+   "relevance": 1,
+   "why": "Wells Fargo downgrades Uber to equal weight and cuts its price target over robotaxi competition.",
+   "summary_ai": "Wells Fargo downgrades Uber to equal weight and cuts its price target over robotaxi competition.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [
+    "$64 price target"
+   ],
+   "also": []
+  },
+  {
    "id": "2f0e6aa25254",
    "title": "Uber stock rating downgraded by Wells Fargo on mobility market concerns",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSUJYRE9xWmxHcVREdXdLUVltWVF6d2d3aUJqaEhQV1NWSmNLUkpXd1BSa3E0WFFBTE4xSUFRNTdwdVZ3SkZwd1NpeDFleHpodDJYUU9aMFdrcTVRX0NxU05SRlc2YXluUlRzY1UtQllzWmdpVV91ZXR2Y0w3UkRUdm1OVmtNak83THZJWGF3SDdDbFoyajJYMXNzVHF0NEhIS0pLZGlLOWZBRXdqa0FuTTJOZldTRFlOUmtRVkZDYzZYdkJmUUJmTDROdWE?oc=5",
@@ -228,6 +305,31 @@
    ],
    "breaking": false,
    "data_points": [],
+   "also": []
+  },
+  {
+   "id": "21e5c5833359",
+   "title": "Amex Platinum Uber Credit: How To Use Up to $200 a Year",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTHNuV20tOG04OExnTGdaaUcwSUk4RFpDVVlNLXFmU0MwWElxZUt4NEZsVm0xdzR1LXdyTnZvZmFpWDA4d3hIVWJvMTJtM3B0djQwU0stdmVTbUF5NGI1SzNFN3hlNUcwcjhwQXQzSVB4WlI5MlZIdVhtc19yQ2FNVW5fRjhqekYzdlprZUJOakJaSVhBTlE?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-10T09:27:38Z",
+   "relevance": 2,
+   "why": "A how-to guide explains how Amex Platinum cardholders can use the annual Uber credit.",
+   "summary_ai": "A how-to guide explains how Amex Platinum cardholders can use the annual Uber credit.",
+   "take": null,
+   "take_kind": null,
+   "partner": "Uber",
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Up to $200 a year Uber credit"
+   ],
    "also": []
   },
   {

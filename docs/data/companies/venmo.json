@@ -1,0 +1,34 @@
+{
+ "name": "Venmo",
+ "slug": "venmo",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "d44270eddb23",
+   "title": "[Targeted] Venmo: Spend $20+ With Debit Card, Get $20 Back",
+   "url": "https://www.doctorofcredit.com/targeted-venmo-spend-40-with-debit-card-get-40-back/",
+   "source": "Doctor of Credit",
+   "source_type": "rss",
+   "published": "2026-12-12T23:12:06Z",
+   "relevance": 2,
+   "why": "Fintech wallet cash back competes for everyday spend; useful pricing benchmark, not a premium card move.",
+   "summary_ai": "Venmo is running a targeted debit card offer paying cash back on qualifying spend, with reported terms that differ between headline and summary.",
+   "take": "Fintech wallet cash back competes for everyday spend; useful pricing benchmark, not a premium card move.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Targeted offer, eligibility unknown",
+   "sections": [
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$20 cash back",
+    "$20+ spend threshold"
+   ],
+   "also": []
+  }
+ ]
+}

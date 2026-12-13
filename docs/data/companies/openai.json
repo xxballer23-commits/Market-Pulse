@@ -71,6 +71,29 @@
    "also": []
   },
   {
+   "id": "a8731fcec957",
+   "title": "Southwest Airlines Launches ChatGPT Plugin for Flight Searches",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1Yk9ySndiR0hJcUZ2LXpjWDdJTWlUUUtFYnRzLUZ6X2gtcGNTNkNpckpBdU1RYlNwbmdETGEwYTBrWHhzdGM1OUNNblRuWERoRnY4ZDVpbWFDTDg3LXN4WUZYTkNRSkJuUXd5YW5xeDB0aUFM?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-11T15:17:17Z",
+   "relevance": 2,
+   "why": "AI assistants are becoming booking channels; watch for travel loyalty integrations inside chat platforms.",
+   "summary_ai": "Southwest Airlines has launched a ChatGPT plugin that lets users search flights inside the chat.",
+   "take": "AI assistants are becoming booking channels; watch for travel loyalty integrations inside chat platforms.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
    "id": "1074e618da34",
    "title": "American Express® Launches Amex Offers® Plugin in ChatGPT",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObldnbEpvQVh0UHhTYlFtM0U4eEt6YzE2b3JHVGxBUG05LVlQNDQ0ckgtbVI5WWE3QXB3c1o4T1E5TjNOOURoY1JHNmNnLXFhTGtVcldrWlRGanFkTGVrWWFFTUUxeGJxbnZoV1dvWU43cWtITmxMMHoxNVVBX19YV1d2UWtyXzJlZ0lpOXAxQVVrVTRtb0tqTi1za2Utb1k?oc=5",
@@ -81,6 +104,35 @@
    "why": "AI assistants may become a new channel for card-linked offers; track whether other issuers pursue similar ChatGPT plugins.",
    "summary_ai": "American Express has launched its Amex Offers feature as a plugin inside ChatGPT, letting cardholders reach card offers through the AI assistant.",
    "take": "AI assistants may become a new channel for card-linked offers; track whether other issuers pursue similar ChatGPT plugins.",
+   "take_kind": "take",
+   "partner": "OpenAI",
+   "benefit_move": true,
+   "benefit_type": "offer",
+   "low_confidence": null,
+   "sections": [
+    "premium_cards",
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": [
+    {
+     "source": "American Express",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDlDR3VIakJNaWI1ZXRFekktQ2NTQkQybDFtb1k4ak4xWVAyaW5HSWZWOHZZb05CUlpxS2hMOWVEbUN4TkgwaWZmTXRudEZWTFVsV1hCRGxFUHFtcnVDOWNHU3dONVFNY0t1dDZyTk15R0c4aEdLX0MtVEktS1NUNUpIakhPQ1RCaTVUamM1SE9oS0ZvNl9qQmtGQ2V1UEJ6REFj?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ee18c3ef7d49",
+   "title": "American Express Brings Cardholder Shopping Deals to ChatGPT",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSXpucDJvelN0YnNqTVBZUmFqSHFBaXJkTmNIaHo4RlNnd0wtQmZLQzkwVEt4VWtjcFdWajZ2RXRfY3N6dDRqR2tnSWdPdWZZbXJpeERpSzY0VEkzclE3UEZmX05EaldqZGlDR1VURno0dmdweWF3b2gyNGtZR2ZRdGhLaE15TDYwUE1OUi01X0h5dVJGbDhPVg?oc=5",
+   "source": "ADWEEK",
+   "source_type": "gnews",
+   "published": "2026-12-11T14:00:00Z",
+   "relevance": 4,
+   "why": "Card offers inside AI assistants could become a new distribution channel, so pitch merchants on AI-surfaced cardholder deals.",
+   "summary_ai": "American Express is offering cardholder shopping deals inside ChatGPT, extending card benefits into an AI assistant.",
+   "take": "Card offers inside AI assistants could become a new distribution channel, so pitch merchants on AI-surfaced cardholder deals.",
    "take_kind": "take",
    "partner": "OpenAI",
    "benefit_move": true,
