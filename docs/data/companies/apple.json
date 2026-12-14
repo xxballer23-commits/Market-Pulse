@@ -5,6 +5,97 @@
  "vets": [],
  "items": [
   {
+   "id": "62bceb4f6840",
+   "title": "Apple Eyes Mass Product Launch to Mark iPhone’s 20th Birthday",
+   "url": "https://www.pymnts.com/technology/2026/apple-eyes-mass-product-launch-to-mark-iphones-20th-birthday/",
+   "source": "PYMNTS",
+   "source_type": "rss",
+   "published": "2026-12-14T01:15:44Z",
+   "relevance": 1,
+   "why": "Apple is reportedly planning a large product launch to mark the iPhone's 20th anniversary in 2027.",
+   "summary_ai": "Apple is reportedly planning a large product launch to mark the iPhone's 20th anniversary in 2027.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [
+    "2027 iPhone 20th anniversary"
+   ],
+   "also": []
+  },
+  {
+   "id": "945705073ab9",
+   "title": "Apple Pay Adds PayPal Pay Later for Buy Now, Pay Later Purchases",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYU5zbFN6SF92dWhjVnhuVlRlXzY3UDBGRW9wLV93UHl3WDlTdV9JVmpoTW5pUVVQejEyNkV0WXRCNFF1TlhpN3dfNXpaeWE0ZkF5bGR4UjRNdUhzZkVKTERaQWJIYnpzb0JPS3hiMjRtYXBXV0pZU01tdnd5WF9yUFgwSTc5Rk0zNWRiVkxXbzNmVFJlSXlEdm5GYjRnZw?oc=5",
+   "source": "The Mac Observer",
+   "source_type": "gnews",
+   "published": "2026-12-13T15:49:40Z",
+   "relevance": 3,
+   "why": "Wallet-level BNPL is spreading, so weigh offering pay-over-time inside your own digital wallet experience.",
+   "summary_ai": "Apple Pay users can now split eligible purchases with PayPal Pay Later at checkout.",
+   "take": "Wallet-level BNPL is spreading, so weigh offering pay-over-time inside your own digital wallet experience.",
+   "take_kind": "take",
+   "partner": "PayPal",
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "677398812f6d",
+   "title": "Apple Plans Its Biggest Product Frenzy Ever for the iPhone’s 20th Birthday",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUgtbm9rWXZuRTVjWWNMb3ZRNVBSWUNabmZvckFyLXg5WUtMeU15X2RXblY1NUZrVnRyc1kwUmF5M21BT0pieE1YYWh4NlI5MnRHVzBnZzZORzExSDcyRkp3amtMemJNRHJFc0hiRmxsYVJjYl9pV2Ywd29ITTZ3MXl4MlA5QktoSVZNVTNTd2hxNEtrVU9VU2lJNzE4dFJZR2NHaUdZM2c5ei1kVS0yRklKWGhoeklOSHBoRXRyWGFBRXViLUE?oc=5",
+   "source": "Bloomberg.com",
+   "source_type": "gnews",
+   "published": "2026-12-13T15:00:02Z",
+   "relevance": 1,
+   "why": "Bloomberg reports Apple is preparing a major product push for the iPhone's 20th anniversary.",
+   "summary_ai": "Bloomberg reports Apple is preparing a major product push for the iPhone's 20th anniversary.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "a67324e83642",
+   "title": "PayPal joins Apple's list of buy now, pay later providers",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHVSdlpjUTJZTWw4eV92bTZIb21kN3VVV0hnYWRJTkdURF9WMWNQanFfMi1zSlhOMXBtTUxVVklJY3VocXQ3VDdLcjhITTY2T01iRUZlZTkyYkFlOUN0V2RIUkNTWkZXem5STjdMN2JyNlJHTmprN0N3aEpRYlJzR3pDUkpBcjdyWHAyTUpjUW9NWUpycnc?oc=5",
+   "source": "NewsBytes",
+   "source_type": "gnews",
+   "published": "2026-12-13T10:02:31Z",
+   "relevance": 4,
+   "why": "Apple's BNPL shelf now includes PayPal, so check how installment options compete with card checkout.",
+   "summary_ai": "PayPal is now listed among the buy now, pay later providers on Apple's platform.",
+   "take": "Apple's BNPL shelf now includes PayPal, so check how installment options compete with card checkout.",
+   "take_kind": "take",
+   "partner": "PayPal",
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending",
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
    "id": "a616f311890d",
    "title": "PayPal Pay Later starts rolling out to Apple Pay users in the US",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1idnlEYjNBREJuVFZIbURaVTROemFMYnZWb3JmQUFfR0txNG5xbHpkaERXUkVESWpSZHV1d2ZUaDhGVTN4VzdQMDFPOUNZNFNtUjRHaGlOUkxMMDJhSkpka3lMUTNtd1ZmV1E?oc=5",
@@ -26,7 +117,12 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWnRZcEh6QWRaWjNxQndLdGhtbVZXbDRHZ0xwc2JGM0xsaWN4ZFZhZlpBaUtqX3FuU1BLSktaZnpRMjhQQVE2Z1RJZWxsclg5X3RaRHVKOHp6RXpiTWpLWGRDV0kwY2tOOEhxS1lpNDF5NUJOcnZLZTJybDhON05WRTJ5MnFXTXBGc09lTUIzVUd6REhCTFlReFpEbV9UMmYyWVBhMVlBTTJJZDd2dmo4T0lxaGZJSGtzb0ZXWC1UYXlyU0FvaFBQU1ZhM1NPQ3N2U1pB?oc=5"
+    }
+   ]
   },
   {
    "id": "f7229f90830a",
