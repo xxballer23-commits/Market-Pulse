@@ -1,7 +1,24 @@
 {
  "name": "Hertz",
  "slug": "hertz",
- "watch": null,
+ "watch": {
+  "name": "Hertz",
+  "slug": "hertz",
+  "category": "travel",
+  "what": "Car rental company, now bookable directly inside Bilt Travel alongside Sixt.",
+  "why_fit": "Rental car direct booking is a travel perk model that could be matched in a premium travel benefit.",
+  "status": "signed",
+  "added": "2026-12-14",
+  "updated": "2026-12-14",
+  "history": [
+   {
+    "date": "2026-12-14",
+    "status": "signed",
+    "note": "Bilt launched direct Hertz and Sixt bookings and loyalty-eligible hotel rates this week.",
+    "url": "https://thepointsguy.com/news/bilt-miles-more-transfer-partner-travel-updates/"
+   }
+  ]
+ },
  "vets": [],
  "items": [
   {

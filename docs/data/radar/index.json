@@ -1,6 +1,106 @@
 {
  "entries": [
   {
+   "digest_id": "2026-12-14-radar",
+   "kind": "weekly",
+   "date": "2026-12-14",
+   "generated": "2026-12-14T10:56:16Z",
+   "intro": "A moderate sourcing week: a few real partner-type plays (a funded concierge fintech, a funded travel app, an AI offers channel, a lounge operator, an Amex-Hyatt-style loyalty pairing) alongside a lot of issuer offer noise that is benchmarking, not partnering.",
+   "items": [
+    {
+     "company": "Karta",
+     "what": "Fintech issuing US credit cards to affluent non-US residents, paired with an AI concierge.",
+     "signal": "Raised a $50M Series B on Dec 9, 2026.",
+     "why_fit": "Targets a wealthy international segment and has concierge tech that could be licensed or white-labeled for premium benefits.",
+     "angle": "AI concierge vendor or referral channel for affluent cross-border cardholders.",
+     "partner_type": "concierge",
+     "item_id": "92edafe421f3",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTWxnTER5MDhBTVV0b0U2c3VQVXVpOW0xMzNtTzI5enBxQkVqS2J5b0tucU9oVHo0Yi1rclpOVFhKZEZVMHF5bmhteTk2QVVYT0F1SUJSUTM4X3hJWV9xX0JNYlZLYjMtbGg4elNXZGFjUDdld292cVNycld4dFZhTGsyZDdWUkl0YjVjTS1DQk9TejRmUUFzbFg2Ry1mdVE1ZE95ZERPYVoxVzNsZkJqNWhSRTN2MUdmTTZtSkZlbGVudTJKd0taZ0Y1VEtJcWgyWVNKSTJPbkRwbUdIY0I4TTliTjFpQVpkd0RVZmYzd2w2dldvQzB0WA?oc=5",
+     "source": "Business Wire",
+     "published": "2026-12-09T16:00:00Z",
+     "relevance": 4
+    },
+    {
+     "company": "Scapia",
+     "what": "Indian travel fintech with AI-driven travel products.",
+     "signal": "Raised $63M, reported Dec 12, 2026.",
+     "why_fit": "Well-funded travel booking stack with AI tooling, a category that can power card travel benefits.",
+     "angle": "In-app booking or AI trip-planning perk for premium travel cardholders.",
+     "partner_type": "travel",
+     "item_id": "bb9902482321",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VZkRhdTE0cmF5OThteXB0Q1lYQUlvOXFDWlFFbF8xWkJEaUdVOWZaU0ZIeGR1RjhvLXhUbVJVOV9tZ2lSbFJ0dUhBb29pOGU1UHNPbGQ5c3JhcnR4dWZOSTJlZFI1X2kwTEE?oc=5",
+     "source": "https://safariindia.com/",
+     "published": "2026-12-12T15:41:29Z",
+     "relevance": 4
+    },
+    {
+     "company": "American Express x OpenAI (Amex Offers in ChatGPT)",
+     "what": "Amex Offers plugin that lets cardmembers find and enroll in card-linked offers inside ChatGPT.",
+     "signal": "Launched Dec 11, 2026.",
+     "why_fit": "Shows AI assistants becoming a distribution channel for card-linked offers, which merchants and AI platforms will want from other issuers too.",
+     "angle": "Counter with our own offers presence on AI assistants, with merchant partners attached.",
+     "partner_type": "fintech",
+     "item_id": "6ac19e33cc87",
+     "url": "https://www.finextra.com/pressarticle/111950/amex-offers-gets-a-chatgpt-plugin?utm_medium=rssfinextra&utm_source=finextrafeed",
+     "source": "Finextra",
+     "published": "2026-12-11T16:08:00Z",
+     "relevance": 4
+    },
+    {
+     "company": "Plaza Premium Group",
+     "what": "Global airport lounge operator.",
+     "signal": "Opened an expanded Montreal-Trudeau lounge with Desjardins (a bank partner) on Dec 8, 2026.",
+     "why_fit": "Already a bank-co-branded lounge operator, so the model is proven for issuer-funded access.",
+     "angle": "Bank-branded lounge access or guest passes for premium cardholders.",
+     "partner_type": "lounge",
+     "item_id": "131ace6c9cde",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTGRRR2dXVVJzZFVzdDNncDVwUlZlX2I1ZWQtc1Y3RkFQRkxZc1BSSXdxaWYyb1JyZHZBRFo0b2dzd0JwNk05Sk9TeVFrekJZS0NMaVFtMlR3emE3NTJ6WGNldGxlLU5TN0xza1oyVkFta0V1anVGd0NBa2ZHRnoxS3BfV09uNFJjcmpiZGFwcmNIeV90aUUyQVdjTEw3VGN6QXE3U21KLTBhY3V1M1E4YmtGMWlFZmRKMUN4RU1xUEo2SU5ENkxYMUpNVW93Y0hxaGh0LUR4Zw?oc=5",
+     "source": "Airport Suppliers",
+     "published": "2026-12-08T17:03:02Z",
+     "relevance": 4
+    },
+    {
+     "company": "Southwest Airlines (Denver Icon Lounge with Chase)",
+     "what": "Southwest is building a nearly 70,000 sq ft lounge in Denver, opening in 2029, with access tied to a new Chase premium card.",
+     "signal": "Announced Dec 9, 2026 as an issuer-funded airline hub lounge.",
+     "why_fit": "Airline hub lounges are becoming a co-brand differentiator, and Southwest is chasing premium travelers.",
+     "angle": "Take: scope whether a comparable airline or hub lounge arrangement is available to counter this.",
+     "partner_type": "lounge",
+     "item_id": "3ada04ff7214",
+     "url": "https://onemileatatime.com/news/southwest-denver-lounge-largest-americas/",
+     "source": "One Mile at a Time",
+     "published": "2026-12-09T15:23:56Z",
+     "relevance": 4
+    },
+    {
+     "company": "Etihad Guest and World of Hyatt",
+     "what": "Airline and hotel loyalty programs linking accounts with dual earning and point transfers.",
+     "signal": "Expanded partnership announced Dec 10, 2026, with a status match coming in 2027.",
+     "why_fit": "Cross-program earning and status matching is a benefit structure that can be bundled into premium card offerings.",
+     "angle": "Template for pairing an airline and a hotel partner in a travel benefit package.",
+     "partner_type": "loyalty",
+     "item_id": "743864fc79c0",
+     "url": "https://onemileatatime.com/news/etihad-hyatt-partnership/",
+     "source": "One Mile at a Time",
+     "published": "2026-12-10T16:36:56Z",
+     "relevance": 4
+    },
+    {
+     "company": "Bilt (Hertz, Sixt, loyalty-eligible hotel rates)",
+     "what": "Rewards platform expanding its travel booking layer.",
+     "signal": "On Dec 10, 2026 Bilt added direct Hertz and Sixt bookings and loyalty-eligible hotel rates, alongside the Lufthansa Miles & More transfer.",
+     "why_fit": "Shows which travel suppliers are willing to plug into a rewards platform's booking channel.",
+     "angle": "Rental car and hotel-rate perks as a booking-layer benefit; Hertz and Sixt are the suppliers to approach.",
+     "partner_type": "travel",
+     "item_id": "dc9fdabb75c2",
+     "url": "https://thepointsguy.com/news/bilt-miles-more-transfer-partner-travel-updates/",
+     "source": "The Points Guy",
+     "published": "2026-12-10T14:30:34Z",
+     "relevance": 4
+    }
+   ]
+  },
+  {
    "digest_id": "2026-12-11-radar_update-2",
    "kind": "update",
    "date": "2026-12-11",

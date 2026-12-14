@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:05:47Z",
+ "updated": "2026-12-14T10:54:45Z",
  "entries": [
   {
    "date": "2026-11-30",
@@ -58,6 +58,14 @@
    "confirmed": true
   },
   {
+   "date": "2027-01-07",
+   "title": "Chase Sapphire referral rule change takes effect (restricts which referrals earn 15,000 points)",
+   "type": "event",
+   "company": "Chase",
+   "url": "https://thepointsguy.com/credit-cards/sapphire-referral-rules-2027/",
+   "confirmed": true
+  },
+  {
    "date": "2027-01-14",
    "title": "JPMorgan Chase Q4 2026 earnings (call 8:30am ET). First big-bank report",
    "type": "earnings",
@@ -91,34 +99,42 @@
   },
   {
    "date": "2027-01-15",
-   "title": "Richemont trading update for the quarter ended Dec 31, 2026 (Richemont's annual report lists only 'January 2027'; the 15 Jan date is an estimate based on last year's 15 Jan 2026 update)",
+   "title": "Richemont trading update for the quarter ended Dec 31, 2026 (Richemont lists only 'January 2027'; the 15 Jan date is an estimate based on last year's update)",
    "type": "earnings",
    "company": "Richemont",
    "url": "https://www.richemont.com/investors/corporate-calendar/",
    "confirmed": false
   },
   {
-   "date": "2027-01-20",
-   "title": "Synchrony Q4 2026 earnings (estimated; last year's Q4 call was Jan 27, 2026 at 8:00am ET, 2026 Q4 date not yet found)",
+   "date": "2027-01-19",
+   "title": "Capital One Q4 2026 earnings (one aggregator shows Jan 19 after market close; other sources say only 'late January'; company has not confirmed)",
    "type": "earnings",
-   "company": "Synchrony",
-   "url": "https://fortune.com/company-assets/769/quartr/earnings-release-8-k-2072f-2026-01-27-11-35-53.pdf",
+   "company": "Capital One",
+   "url": "https://stockinvest.us/earnings-report/0HT4.L",
    "confirmed": false
   },
   {
-   "date": "2027-01-21",
-   "title": "Capital One Q4 2026 earnings (estimated; sources split between Jan 19, Jan 21 and Jan 26, no company confirmation found)",
+   "date": "2027-01-20",
+   "title": "Synchrony Q4 2026 earnings (estimated; last year's Q4 release was Jan 27, 2026, 2026 Q4 date not yet found)",
    "type": "earnings",
-   "company": "Capital One",
-   "url": "https://quartr.com/companies/capital-one-financial-corporation_4980",
+   "company": "Synchrony",
+   "url": "https://www.sec.gov/Archives/edgar/data/1601712/000160171226000003/syf-20260127.htm",
    "confirmed": false
   },
   {
    "date": "2027-01-22",
-   "title": "American Express Q4 2026 earnings (estimated; company has announced 2026 call dates only through Q3, and aggregators split between Jan 22 and Jan 29)",
+   "title": "American Express Q4 2026 earnings (estimated; company has announced call dates only through Q3 2026, and one aggregator lists Jan 29)",
    "type": "earnings",
    "company": "American Express",
    "url": "https://www.tipranks.com/stocks/axp/earnings",
+   "confirmed": false
+  },
+  {
+   "date": "2027-01-28",
+   "title": "LVMH 2026 annual results (aggregators show Jan 28; LVMH's own agenda says only 'January 2027')",
+   "type": "earnings",
+   "company": "LVMH",
+   "url": "https://www.lvmh.com/static/letter-to-shareholders-july-2026/",
    "confirmed": false
   },
   {

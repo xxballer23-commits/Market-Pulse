@@ -58,12 +58,5 @@
   "sources_ok": 56,
   "sources": 62
  },
- "last_digest": "2026-12-12T11:52:13Z",
- "llm_error": {
-  "task": "cluster",
-  "type": "RuntimeError",
-  "status": null,
-  "message": "Output hit the 3000 token limit and may be incomplete",
-  "at": "2026-12-14T10:52:57Z"
- }
+ "last_digest": "2026-12-14T10:56:17Z"
 }

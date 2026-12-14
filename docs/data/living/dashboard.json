@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:05:27Z",
+ "updated": "2026-12-14T10:54:28Z",
  "indicators": [
   {
    "id": "citi_luxury_spend",
@@ -156,6 +156,15 @@
      "note": "All 196 lots sold for $110.1M with fees, the highest total ever for a watch auction. Hammer total was $87.9M against a high pre-sale estimate of $50.5M.",
      "url": "https://www.thebrief.news/en/standard/article/51205/phillips-watch-auction-brings-in-1101-million-the-most-ever-for-a-timepiece-sale",
      "added": "2026-12-07"
+    },
+    {
+     "period": "Sotheby's Important Watches New York, Dec 7 2026",
+     "date": "2026-12-07",
+     "value": 95.0,
+     "display": "95% sell-through",
+     "note": "191 of 201 lots sold for $33.5M with fees, Sotheby's second-highest New York watch sale. Christie's (Dec 4) and Phillips (Dec 5-6) both sold 100%.",
+     "url": "https://www.hautetime.com/sothebys-important-watches-new-york-results-2026/",
+     "added": "2026-12-14"
     }
    ],
    "group": "auction"
@@ -237,6 +246,24 @@
      "note": "Top lot of a record $110.1M two-day watch sale. Sold to an anonymous phone bidder after about ten minutes of bidding.",
      "url": "https://www.phillips.com/auction/NY080226",
      "added": "2026-12-07"
+    },
+    {
+     "period": "Sotheby's Important Watches New York, Dec 7 2026",
+     "date": "2026-12-07",
+     "value": null,
+     "display": "Patek Philippe 5374/300P-001 platinum, $3.23M, Sotheby's",
+     "note": "Top lot of a $33.5M sale. Sold within estimate and set a record for the reference. Four F.P. Journe watches also passed $1M.",
+     "url": "https://nationaljeweler.com/articles/15572-sotheby-s-new-york-watch-auction-totals-34m",
+     "added": "2026-12-14"
+    },
+    {
+     "period": "Sotheby's Princess Diana Revenge Dress sale, Dec 9 2026",
+     "date": "2026-12-09",
+     "value": null,
+     "display": "Princess Diana 'Revenge Dress', $7.2M, Sotheby's",
+     "note": "$5.8M hammer, $7.196M with fees. World auction record for any fashion garment, about 24x the high estimate of $300K. Bought by an unnamed institution after about 15 minutes of bidding.",
+     "url": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
+     "added": "2026-12-14"
     }
    ]
   },
