@@ -5,6 +5,56 @@
  "vets": [],
  "items": [
   {
+   "id": "77d0ce10cf2d",
+   "title": "Apple, Chase and Google Vie to Shape Payment Decisions",
+   "url": "https://www.pymnts.com/big-tech/2026/apple-chase-and-google-vie-to-shape-payment-decisions/",
+   "source": "PYMNTS",
+   "source_type": "rss",
+   "published": "2026-12-14T09:00:48Z",
+   "relevance": 3,
+   "why": "Agentic checkout is becoming a card-choice battleground; the card must be the default the agent reaches for.",
+   "summary_ai": "Apple Pay, a Chase AI shopping agent and Gmail-linked business agents are competing to shape how consumers pay and finance purchases.",
+   "take": "Agentic checkout is becoming a card-choice battleground; the card must be the default the agent reaches for.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "partnerships",
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "93fd049fa1f8",
+   "title": "Today Only: Earn Up To 4x Bonus Airline Miles On Apple Purchases",
+   "url": "https://onemileatatime.com/deals/bonus-miles-apple/",
+   "source": "One Mile at a Time",
+   "source_type": "rss",
+   "published": "2026-12-14T05:31:11Z",
+   "relevance": 2,
+   "why": "A one-day shopping portal offer provides up to 4x bonus airline miles on Apple purchases.",
+   "summary_ai": "A one-day shopping portal offer provides up to 4x bonus airline miles on Apple purchases.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Up to 4x miles",
+    "Today only"
+   ],
+   "also": []
+  },
+  {
    "id": "62bceb4f6840",
    "title": "Apple Eyes Mass Product Launch to Mark iPhone’s 20th Birthday",
    "url": "https://www.pymnts.com/technology/2026/apple-eyes-mass-product-launch-to-mark-iphones-20th-birthday/",
@@ -24,6 +74,31 @@
    "breaking": false,
    "data_points": [
     "2027 iPhone 20th anniversary"
+   ],
+   "also": []
+  },
+  {
+   "id": "8b80808fbec3",
+   "title": "PayPal Is Giving Eligible Apple Pay Users a Way to Split an In-Store Purchase Into 4 Payments Right From Their iPhone at Checkout",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TMjJNLXZIWHcwM1Z5ODdBTmNva3g2Y0R5cGg1RTNKY0dtSTNMcUxObVRpMTBlZ3ZpellCNzZMWVMxYXFOdWRRUUlCczZJdF8xS0NMTnZvSGFjdTlmRjR2YllTQjVZQS1qRC1xQkZTWWdMNTQ?oc=5",
+   "source": "Gotechtor",
+   "source_type": "gnews",
+   "published": "2026-12-13T21:55:18Z",
+   "relevance": 4,
+   "why": "In-store pay-in-4 inside Apple Pay pressures card issuers to match installment features at the wallet level.",
+   "summary_ai": "Eligible Apple Pay users can split in-store purchases into four payments directly on their iPhone at checkout.",
+   "take": "In-store pay-in-4 inside Apple Pay pressures card issuers to match installment features at the wallet level.",
+   "take_kind": "take",
+   "partner": "PayPal",
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [
+    "4 payments"
    ],
    "also": []
   },
@@ -67,6 +142,29 @@
    "benefit_type": null,
    "low_confidence": null,
    "sections": [],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "2610333fdc99",
+   "title": "PayPal adds Pay Later to Apple Pay in the United States",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY2FJUF9kM25aeWMyZEtsVGJtanEzZU1UZTEwN2JjNWtqS3FUMmlyQkRXbGhGajVkSTBnenV3MzlNeXBMYTRfOU0yS0J4bTR0dEJ2NnljRXhPNXJ3NjhoN05SSmxENmFUSXM5YUYybW9lXzdxZ29zZ3dJMVBuOG1rT0FUODlOd0tMM2l4UFVKM0oxX2RONjByZ1VhS21MVnB4Ym5N?oc=5",
+   "source": "TechTimes Vietnam",
+   "source_type": "gnews",
+   "published": "2026-12-13T12:05:46Z",
+   "relevance": 4,
+   "why": "Wallet-embedded BNPL is pulling pay-over-time into checkout, so premium card installment features need to compete there.",
+   "summary_ai": "PayPal is adding its Pay Later option to Apple Pay for US users.",
+   "take": "Wallet-embedded BNPL is pulling pay-over-time into checkout, so premium card installment features need to compete there.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending"
+   ],
    "breaking": false,
    "data_points": [],
    "also": []
