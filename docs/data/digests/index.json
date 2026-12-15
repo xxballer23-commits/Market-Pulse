@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "id": "2026-12-15-update-2",
+   "type": "update",
+   "product": "briefing",
+   "date": "2026-12-15",
+   "title": "Briefing Update, Tue Dec 15",
+   "file": "digests/2026-12-15-update-2.md",
+   "generated": "2026-12-15T10:53:04Z",
+   "item_count": 2,
+   "high_signal": 2,
+   "item_ids": [
+    "2110bd53aab6",
+    "921e5e1538f1"
+   ],
+   "curator": "Jackson Cummiskey",
+   "status": "draft",
+   "cut": "internal",
+   "sources": 2,
+   "unverified_links_removed": 0
+  },
+  {
    "id": "2026-12-15-radar_update",
    "type": "radar_update",
    "product": "radar",
