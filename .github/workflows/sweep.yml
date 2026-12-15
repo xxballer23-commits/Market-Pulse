@@ -51,6 +51,7 @@ jobs:
           kind=$(head -n1 .github/triggers/sweep 2>/dev/null | awk '{print $1}' | tr -cd 'a-z')
           case "$kind" in
             auto|daily|monday|friday|briefing) python -m pulse digest "$kind";;
+            consolidate) python -m pulse consolidate $(tail -n +2 .github/triggers/sweep | grep -E '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' | head -10);;
             revise) python -m pulse revise $(tail -n +2 .github/triggers/sweep | grep -E '^(https?://|id:)[^ ]+$' | head -10);;
             *) echo "sweep only";;
           esac

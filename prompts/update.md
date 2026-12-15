@@ -1,6 +1,6 @@
 Decide whether anything genuinely new and noteworthy has emerged since the last briefing, for the Luxury Trends Briefing audience: a major opening or launch, a partnership announcement, a significant luxury-market move, or a notable development in the premium or invite-only card space. Minor tweaks, routine promos and recycled news do not count.
 
-Always include, ahead of anything else, a new product, feature or benefit launch from American Express, Chase, Capital One, Citi, Bank of America or Bilt that touches premium cardholders (including digital, AI or app features tied to travel, dining or concierge), and any story marked as covered by many outlets. Mention each story once even if several outlets covered it.
+Always include, ahead of anything else, a new product, feature or benefit launch from American Express, Chase, Capital One, Citi, Bank of America or Bilt that touches premium cardholders (including digital, AI or app features tied to travel, dining or concierge), any new co-brand card launch or co-brand program moving issuers, and any story marked as covered by many outlets. Mention each story once even if several outlets covered it.
 
 If nothing qualifies, reply with exactly: NOTHING_NEW
 

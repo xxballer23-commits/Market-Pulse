@@ -95,6 +95,12 @@ def _save(kind: str, body: str, items: list[dict], cites: list[dict], title_extr
 
 def approve(edition_id: str, by: str) -> dict | None:
     idx = _index()
+    if edition_id.lower() == "all":
+        drafts = [e for e in idx["entries"] if e.get("status", "draft") == "draft"]
+        for e in drafts:
+            e.update(status="reviewed", reviewed_by=by, reviewed_at=config.iso(config.now_utc()))
+        store.write_json(INDEX, idx)
+        return {"id": "all", "title": f"{len(drafts)} editions"} if drafts else None
     if edition_id.lower() in ("latest", ""):
         target = next((e for e in idx["entries"] if e.get("status", "draft") == "draft"), None)
     else:
@@ -359,3 +365,94 @@ def auto() -> None:
 
 
 daily = weekday  # back compat for `digest daily`
+
+
+# ---------- cleanup: one update and one radar update per day ----------
+
+CONSOLIDATE_NOTE = ("This is the single consolidated update for the day, replacing several partial runs. "
+                    "Cover the day's most important items once each. Never reply NOTHING_NEW.")
+
+
+def consolidate(date: str) -> None:
+    """Merge every briefing update and every radar update published for `date` into one of each."""
+    idx = _index()
+    by_id = {i["id"]: i for m in store.months_on_disk() for i in store.load_month(m)}
+    s = config.settings()
+    for kind in ("update", "radar_update"):
+        group = [e for e in idx["entries"] if e["type"] == kind and e["date"] == date]
+        if len(group) < 2:
+            continue
+        ids = list(dict.fromkeys(x for e in group for x in e.get("item_ids", [])))
+        items = [by_id[x] for x in ids if x in by_id]
+        latest = max(group, key=lambda e: e["generated"])
+        if kind == "update":
+            from .common import items_block, system_with_context
+            body, cites = llm.complete(
+                model=s["models"]["writer"], system=system_with_context(config.prompt("update") + "\n\n" + CONSOLIDATE_NOTE),
+                user=f"Edition date: {date}.\n\nAll items from the day's runs ({len(items)}):\n{items_block(items, 80)}",
+                task="digest_consolidate", max_tokens=4000,
+                mock=lambda: "Consolidated.\n\n" + "\n".join(f"- **{i['title']}** ([{i['source']}]({i['url']}))" for i in items[:7]))
+            extra = {"consolidated_from": [e["id"] for e in group]}
+        else:
+            rx = store.read_json(RADAR, {"entries": []})
+            picks, seen = [], set()
+            for e in sorted(group, key=lambda e: e["generated"]):
+                r = next((x for x in rx["entries"] if x["digest_id"] == e["id"]), None)
+                for p in (r or {}).get("items", []):
+                    if p["company"].lower() not in seen:
+                        seen.add(p["company"].lower())
+                        picks.append(p)
+            lines = ["Partnership opportunities that broke during the day."]
+            for p in picks:
+                lines.append(f"- **{p['company']}**: {p['what']} ([{p['source'] or 'source'}]({p['url']}))\n"
+                             f"  - Signal: {p['signal']}\n  - Why it fits: {p['why_fit']}\n  - Angle: {p['angle']}")
+            body, cites = "\n\n".join(lines), []
+            extra = {"radar_count": len(picks), "consolidated_from": [e["id"] for e in group]}
+        # drop the partial editions, then save one edition under the plain id for that date
+        for e in group:
+            p = store.path(e["file"])
+            if p.exists():
+                p.unlink()
+        idx["entries"] = [e for e in idx["entries"] if e not in group]
+        store.write_json(INDEX, idx)
+        n = config.now_local()
+        did = f"{date}-{kind}"
+        body = re.sub(r"\A\s*#\s[^\n]*\n+", "", body)
+        body, stats = finalize(body, allowed_sources(items, web=cites))
+        store.write_text(f"digests/{did}.md", body)
+        from datetime import date as _d
+        title = f"{TITLES[kind]}, {_d.fromisoformat(date).strftime('%a %b %-d')}"
+        entry = {"id": did, "type": kind, "product": PRODUCT[kind], "date": date, "title": title,
+                 "file": f"digests/{did}.md", "generated": latest["generated"],
+                 "item_count": len(items), "high_signal": sum(1 for i in items if i.get("relevance", 0) >= 4),
+                 "item_ids": ids[:200], "curator": curator(), "status": "draft", "cut": "internal",
+                 **stats, **extra}
+        if any(e.get("revised") for e in group):
+            entry["revised"] = True
+        idx = _index()
+        idx["entries"].append(entry)
+        idx["entries"].sort(key=lambda e: e["generated"], reverse=True)
+        store.write_json(INDEX, idx)
+        if kind == "radar_update":
+            rx = store.read_json(RADAR, {"entries": []})
+            rx["entries"] = [x for x in rx["entries"] if x["digest_id"] not in extra["consolidated_from"]]
+            rx["entries"].append({"digest_id": did, "kind": "update", "date": date, "generated": latest["generated"],
+                                  "intro": "Partnership opportunities that broke during the day.", "items": picks})
+            rx["entries"].sort(key=lambda x: x["generated"], reverse=True)
+            store.write_json(RADAR, rx)
+        print(f"[consolidate] {date} {kind}: merged {len(group)} into {did} ({len(items)} items)")
+
+
+def remove_editions(ids: list[str]) -> None:
+    idx = _index()
+    gone = [e for e in idx["entries"] if e["id"] in ids]
+    for e in gone:
+        p = store.path(e["file"])
+        if p.exists():
+            p.unlink()
+    idx["entries"] = [e for e in idx["entries"] if e["id"] not in ids]
+    store.write_json(INDEX, idx)
+    rx = store.read_json(RADAR, {"entries": []})
+    rx["entries"] = [x for x in rx["entries"] if x["digest_id"] not in ids]
+    store.write_json(RADAR, rx)
+    print(f"[cleanup] removed {[e['id'] for e in gone]}")

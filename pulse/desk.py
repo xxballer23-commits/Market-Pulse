@@ -72,5 +72,6 @@ def handle(title: str, body: str, author: str | None, number: int | None) -> dic
         e = digest.approve(_clean(arg, 60), config.settings()["site"].get("curator", author))
         if not e:
             return {"action": "none", "message": f"No edition found for '{arg}'."}
-        return {"action": "approve", "path": f"#/digest/{e['id']}", "message": f"{e['title']} marked reviewed."}
+        path = "#/feed?tab=archive" if e["id"] == "all" else f"#/digest/{e['id']}"
+        return {"action": "approve", "path": path, "message": f"{e['title']} marked reviewed."}
     return {"action": "none", "message": "Unknown command"}
