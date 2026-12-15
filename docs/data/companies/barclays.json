@@ -52,6 +52,10 @@
     {
      "source": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVFRjaWptQkpMOUFxMkV3R0xZRGRBb0FiT2VyVFlNa2Q1WUpzVGp5STBqbEw5TlF5R1BseHp4MmdPYTE2WEZLd3VTX1BzQjRtcmswQm5nVzY3UEhPc1Z2X3EyYmhFRGNaVzlJdUFyUkx1b0FyZ1JobF8tXzZ0RHlOVEJ2T3RBVGJUVWV1SjVEUmk3T1NrYW1ZalhtUDhXcmg2R3IybnBrZ0YzcGp4Ums0YUs4eGZNQUhMU2lGN3NBa2FqNUJFZTZNYl9waUE5Q1MyeXc5ag?oc=5"
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQekNHZk1ZbHB0bWRzYVFjRGFLVTcxV0xSTUJ2SWEwc1ZMNXVpajVUXzd3XzFIMU9vc1VyZ09hYWkyNVJlV0NFbDRVVXdZTlk2bkNBeExackFFdzFVZ0xCMTdQNTVWeTd6YUhhbWJGeWhmeW5PdHhXcGJKQm9ONzhVQUUtdjdLb2dmd3RHUmNWX2R1MjlaVTE2Wl9SRE41ZURLbWc2QmhkUHZ3RVJ4QWVpSjg4SW1Sdw?oc=5"
     }
    ]
   },
@@ -144,6 +148,30 @@
    "breaking": false,
    "data_points": [
     "2 European luxury stocks downgraded"
+   ],
+   "also": []
+  },
+  {
+   "id": "31c9369db047",
+   "title": "Barclays hands customers £450 payment - 30 days to act",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSWJaY3lETi1OOWRtVG9Wb3RMMVkwTWNMR1NTZV9zSlZaWnFLWVRzLWZKREdHYmRLSllXQWVmWXQxOTdfR1ZmVEkzN0YwODlSMDlZN0tBYVg4M0NKYjZrZnBYX2FDalp3clFSRFR5Q283UE82VXNNWGJiUGQ4aTRzTGs3cEZDNXIzSk55dGI0SW01Y3BYVFlZMFFn0gGfAUFVX3lxTE93c3o2UVpmanRqU2d4aWhwMUY5dkJ5UURzYjhZQm51Z0JIQUlVTzBjeXRTY3Y0VG5jeUc3T0RBajh3cVZYUjFyNzdseE5zc0NvNWo3dnJodXBvcWQ2d1h0c3FvUXVSS0ItSWZsaVpqQzRzcWxkQTdVb3FTeGxVNVctNXJwcmNNWWVwazdCMFdMbzRSQlVoWWh1LVkxejRTYw?oc=5",
+   "source": "Daily Express",
+   "source_type": "gnews",
+   "published": "2026-12-14T10:55:00Z",
+   "relevance": 1,
+   "why": "A UK tabloid reports Barclays customers can claim a £450 payment within 30 days, with no official confirmation in the headline.",
+   "summary_ai": "A UK tabloid reports Barclays customers can claim a £450 payment within 30 days, with no official confirmation in the headline.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Unverified tabloid claim, possible scam pattern",
+   "sections": [],
+   "breaking": false,
+   "data_points": [
+    "£450 payment",
+    "30 days to act"
    ],
    "also": []
   },

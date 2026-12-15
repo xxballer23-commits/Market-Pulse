@@ -48,7 +48,16 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "The Malaysian Reserve",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbktiTER2ZlhhSk1lM0ppZVctajctNldmYkxBUzIzdnJiU1U1aEVZakJ3NFhiaFhhbklJUFdScV9MUXpWRWxXdF9rMDV1OVBQNkxDeWE4dEhPMnpUMjdXRFJzNU0zaUlLNElHTmJEX29OdmdTSENPeFR6THY0cGp6c3gzMlJxUWw2ZHlJNjdELTBFUnBuYU5kLTF0R2NpUjdMcGs0Y2d4UHNOazUwQnBFaVZhSXR4X0VxS2NIMmVoN2dqc3c0UnRCM0ZUX2hGS3d1RHhyMXRaWkxCQ1dRREFMenRlUlBqSzNjdUhpUA?oc=5"
+    },
+    {
+     "source": "Travelling for Business",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQU2VTcklqSS1Obm5vVFVzRm5GZ2FoU1daanFxcXlVcXgzZXQ2SzBFZXZHdFJ6eVBfcXIzZ0Q4WEZuS1dYVXJBclpxQkNMZXZSYngxdVhQVTdNdmZPQkNwS0hkeHJLcWZBTU05SnRJS3pZZEZ0NHluYUp1YW5wbUJ6YWNoNjhWZzhtNHY3aHlNcVBGbVN0LTU1Q0V5UzFXNWxDejhtY1RDLXpWbVhTUk9wTmw0TXpsbS1Ua281czhWdUtxVXk1OW9WQ3hVU0RZNXJWb2dMRVFnbS1lTlhhYUpzQllTTWRIX1dURmpV?oc=5"
+    }
+   ]
   },
   {
    "id": "d1454428b818",
@@ -73,6 +82,32 @@
    "breaking": false,
    "data_points": [
     "2027"
+   ],
+   "also": []
+  },
+  {
+   "id": "e8db1789e376",
+   "title": "Weekly Recap: Marriott plans nearly 20 luxury openings and two Sydney hotels expected in 2027",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQWVWUUZhZFBaMVBGbExqSWxfd0x6QURkOVlfUTNYcHdVX1VJV3V1ZG9aS2RQQ2tnMVQ0S3hfSmpobHBOWUVXS2ZlOTVWNGtOYkJtYTJuZVp6cWwtNE42X2VkemJ5SlFSZHVxbHZMb0xEZGdmanpFaS13Z25YTERxYkk1amNCZ2p3RE4zTFVNRjFXaHVZeFp5X0N6bUh6cHRQZ3NZZ2JqM29WdWs4ZzNwcllrV0VVWXhtZnhkTnlFTFI1eUoyYXBESkVhcHEzYWxERF9Nb0E2TmVjenNJTnpoZDhrOXdvVWhUbmc?oc=5",
+   "source": "TradingView",
+   "source_type": "gnews",
+   "published": "2026-12-14T11:00:00Z",
+   "relevance": 3,
+   "why": "A growing luxury hotel pipeline gives hotel-credit and travel partners fresh inventory to build offers around.",
+   "summary_ai": "Marriott plans nearly 20 luxury hotel openings, including two Sydney properties expected in 2027.",
+   "take": "A growing luxury hotel pipeline gives hotel-credit and travel partners fresh inventory to build offers around.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "luxury"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Nearly 20 luxury openings",
+    "Two Sydney hotels in 2027"
    ],
    "also": []
   },
@@ -238,6 +273,32 @@
    "breaking": false,
    "data_points": [
     "2027 opening"
+   ],
+   "also": []
+  },
+  {
+   "id": "a178a4c34534",
+   "title": "How To Earn 100,000+ Marriott Bonvoy Points [In 90 Days]",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaS1lNjhfVk5oUnFHd1hBU3VMV2QyNTBGRnBZUHFqd01SY19DNnBGS3B1U09pQ1RIOHNKMDRDQlFNNXJiUmh4U3p3QmlrbGxDLVlfYTU4cFgtSjZiRlBmaVVpWFlZVnlseV9xSjVUSEFyNE1tNDJnaGtfMVF4RmNNdDJWSkJnWlhfUWk0?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-13T14:13:25Z",
+   "relevance": 2,
+   "why": "A points guide outlines how to earn more than 100,000 Marriott Bonvoy points within 90 days.",
+   "summary_ai": "A points guide outlines how to earn more than 100,000 Marriott Bonvoy points within 90 days.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "100,000+ points",
+    "90 days"
    ],
    "also": []
   },
