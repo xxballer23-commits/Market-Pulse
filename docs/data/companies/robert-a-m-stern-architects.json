@@ -25,7 +25,12 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTzhqaGJoVy1RUTQ5UWpvWVlOSVhfT0x0ckVKT2k1c2tFcC1vd2NxbjM2V3B0MHR5MHFYOEtqWEJ3VkJxMzJSa21VajUzSEhZTGI5aXVoWVprM094OE1nZGxBT3F3aG9vZjRyN3Izd0h6aG9YY1dfTE1JWVVoTy1MWTZySEtreXlTaFhNbkRpUWJyc3F0R09ZUEQzZFppWlI1VHc?oc=5"
+    }
+   ]
   }
  ]
 }
