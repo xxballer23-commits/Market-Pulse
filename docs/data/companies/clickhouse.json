@@ -1,0 +1,32 @@
+{
+ "name": "ClickHouse",
+ "slug": "clickhouse",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "2ec20e072990",
+   "title": "ClickHouse Raises $500 Million to Help Enterprises Cut AI Costs",
+   "url": "https://www.pymnts.com/news/investment-tracker/2026/clickhouse-raises-500-million-to-help-enterprises-cut-ai-costs/",
+   "source": "PYMNTS",
+   "source_type": "rss",
+   "published": "2026-12-15T00:58:27Z",
+   "relevance": 1,
+   "why": "ClickHouse raised $500 million in Series E funding for its AI data platform, aimed at lowering enterprise AI costs.",
+   "summary_ai": "ClickHouse raised $500 million in Series E funding for its AI data platform, aimed at lowering enterprise AI costs.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [
+    "$500 million Series E",
+    "$25 billion valuation"
+   ],
+   "also": []
+  }
+ ]
+}
