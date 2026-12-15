@@ -1,9 +1,9 @@
 name: Digest
-# Mon 6:40am ET: Monday weekly edition (+ living pages). Tue-Fri 6:40am ET: daily brief.
+# Weekday morning editions are started by the 5:50am ET scheduled task (push trigger), not a GitHub cron:
+# GitHub's cron ran up to 21 hours late and published duplicate updates at odd hours.
 # Fri 5:50pm ET: Week in Review.
 on:
   schedule:
-    - cron: "47 10 * * 1-5"
     - cron: "17 22 * * 5"
   workflow_dispatch:
     inputs:
