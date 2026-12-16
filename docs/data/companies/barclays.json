@@ -25,7 +25,12 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "WPDE",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa2xUYmFvRVpCbjBwU0h1ck5qanNla04wT2o3MkVnTnh5QlQwMTFPR3A0c3V3NjY3cFM3c3FsZ1pyMEhsWHo2LVU1dEJEWVRGV3ZsMGRINkE2U29QRW5pNXVoU0lLOHpoZzJKbEY4LXpkVWJwTkNRUXd0WmV6dWIxaTFoMnBpZXQ3dmdNclc0cnlLN2hYSTBiSE41WF9wWmQxMDhTZGZjRGZ3X3ZhSndRSGVmd1c4UDNZY196VmRn?oc=5"
+    }
+   ]
   },
   {
    "id": "ad9679c6554a",
@@ -145,6 +150,29 @@
    "benefit_type": null,
    "low_confidence": null,
    "sections": [],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "5642ad84c9a2",
+   "title": "The bad year continues for LVMH, with Barclays downgrade",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNblpCNHhqQWhBN0MzSUpRY2JMLWpBOHpiWlJKTWxzOHFFMDdlUU5uVURPd3lUSjVOVERvX1FLMUtseDlRd2xsYkRUeU1jZmxIc2xnb19zVFd2VHJGcEtFR1pxSldMLVpMVzc3UzdzZHRVOG9Vb1g4cllPd3pudGJvRGxKM0thdGxPMXg0RFVpeHF5REQxUDVPS3EwUk1RdHpaSkFjQTN6NmdKZklET1lxeUlJTzdsMDFhYWhYcFVpanQ?oc=5",
+   "source": "marketscreener.com",
+   "source_type": "gnews",
+   "published": "2026-12-14T16:04:07Z",
+   "relevance": 2,
+   "why": "Analyst downgrades reflect investor worry about luxury demand, not a direct card signal; check spend data for confirmation.",
+   "summary_ai": "Barclays downgraded LVMH, extending a difficult run for the luxury group.",
+   "take": "Analyst downgrades reflect investor worry about luxury demand, not a direct card signal; check spend data for confirmation.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "luxury"
+   ],
    "breaking": false,
    "data_points": [],
    "also": []
