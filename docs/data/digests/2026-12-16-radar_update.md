@@ -1,0 +1,22 @@
+Two moves stand out this week: American Airlines and DoorDash launched a miles-earning tie-up on delivery spend, and Amex confirmed it will upgrade its invite-only Centurion Card.
+
+- **American Airlines x DoorDash**: AAdvantage members can now earn 1 mile per $1 on DoorDash orders of $20 or more, with no earning limit reported. Offer end date and eligibility details are unclear in some coverage. ([Doctor of Credit](https://www.doctorofcredit.com/american-airlines-doordash-launch-partnership-earn-1x-aa-miles-on-20-orders/))
+  - Signal: Launched Dec 15 and covered by multiple outlets, including a [Yahoo Finance press release](https://news.google.com/rss/articles/CBMioAFBVV95cUxQd29yWldfdEoxQUNGeFNGTlBwWGtKWUlZYkVCUE1kajlibmRYQ2lFZms0bUNKZXkxY3VHOUg3YzQ0a254azdLSThjcnllLVRYV1V0OGtTejVkcjRnVm9IclZfQVNGNnF4NkNUU2Y5OHJ6YzdGQ2d0TGNNMVpFZXRmcHgtaHZPcnQ5UFJaWURiSkZUZTY0SU5sOFZ3RWcwb2Ji?oc=5) and [Frequent Miler](https://frequentmiler.com/american-airlines-doordash-launch-partnership-earn-1-mile-per-1-when-spending-20/). Investor reaction is covered by [Yahoo Finance](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTUZyd0tkMS1Td3MwNFg3Vnc2U2RLTWFmSXRSV3lqTXk2TERDYWpnRmZMUVRZdkYtOVNZT21ELTdYQjJKUVVid19rVkJ2aFl2QWcwS1RING5oQzVsSFFFRGxiQUg3bDJVYTUxY2JBZlhhNVRxcGhXVkNtREs3QXZpaFlaYTNORktnNUlLTWc4UjNKSDRZckNrUmI3T1UtSWt0c0l5ZGw4OHM1R00?oc=5).
+  - Why it fits: Delivery is high-frequency everyday spend among affluent households, and it is now a miles-earning category. This shows DoorDash will plug into airline loyalty programs.
+  - Angle: Take: test whether DoorDash would co-market with or be card-linked to an issuer, and whether an earn structure could lift card usage on food delivery.
+
+- **American Express (Centurion Card)**: Amex told Centurion cardholders it plans to significantly enhance dining, travel and hospitality service. A separate analysis points to a 2027 refresh of the card. ([Doctor of Credit](https://www.doctorofcredit.com/american-express-to-enhance-centurion-black-card/))
+  - Signal: [Doctor of Credit](https://www.doctorofcredit.com/american-express-to-enhance-centurion-black-card/) reports the cardholder communication. [Global Brands Magazine](https://news.google.com/rss/articles/CBMiaEFVX3lxTE82bU9kR2RSWXZhRWJhN3Q0OC1LMF9qV2UwLW03Z1JJUXBZUHBZNWZXNjFDMkZiLURXcXJiRnotUU5LNFBKUjJycEJBVl9MQWh1XzVFbi1jN2dqV2hOYUtEN0lKRHV4cDlZ?oc=5) covers the 2027 timing. Specific perks and partners have not been disclosed.
+  - Why it fits: This is the top end of the market we compete for. A service upgrade at the invite-only tier points to likely new or expanded concierge, dining, travel and hospitality partners.
+  - Angle: Take: get the specifics as they emerge and benchmark against our own invite-only tier. Any partners Amex adds could be targets we should approach first.
+
+---
+
+**Sources**
+
+1. [Doctor of Credit: American Airlines & DoorDash Launch Partnership: Earn 1x AA Miles On $20+ Orders](https://www.doctorofcredit.com/american-airlines-doordash-launch-partnership-earn-1x-aa-miles-on-20-orders/)
+2. [Yahoo Finance: Turn Your Next Delivery Into Your Next Getaway: DoorDash and American Airlines Introduce New AAdvantage® Miles Benefit](https://news.google.com/rss/articles/CBMioAFBVV95cUxQd29yWldfdEoxQUNGeFNGTlBwWGtKWUlZYkVCUE1kajlibmRYQ2lFZms0bUNKZXkxY3VHOUg3YzQ0a254azdLSThjcnllLVRYV1V0OGtTejVkcjRnVm9IclZfQVNGNnF4NkNUU2Y5OHJ6YzdGQ2d0TGNNMVpFZXRmcHgtaHZPcnQ5UFJaWURiSkZUZTY0SU5sOFZ3RWcwb2Ji?oc=5)
+3. [Frequent Miler: American Airlines & DoorDash launch partnership: Earn 1 mile per $1 when spending $20+](https://frequentmiler.com/american-airlines-doordash-launch-partnership-earn-1-mile-per-1-when-spending-20/)
+4. [Yahoo Finance: How Investors Are Reacting To American Airlines Stock DoorDash Miles Partnership](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTUZyd0tkMS1Td3MwNFg3Vnc2U2RLTWFmSXRSV3lqTXk2TERDYWpnRmZMUVRZdkYtOVNZT21ELTdYQjJKUVVid19rVkJ2aFl2QWcwS1RING5oQzVsSFFFRGxiQUg3bDJVYTUxY2JBZlhhNVRxcGhXVkNtREs3QXZpaFlaYTNORktnNUlLTWc4UjNKSDRZckNrUmI3T1UtSWt0c0l5ZGw4OHM1R00?oc=5)
+5. [Doctor of Credit: American Express To ‘Enhance’ Centurion Black Card](https://www.doctorofcredit.com/american-express-to-enhance-centurion-black-card/)
+6. [Global Brands Magazine: Amex Centurion Card: 3 Big Signals Behind the 2027 Refresh](https://news.google.com/rss/articles/CBMiaEFVX3lxTE82bU9kR2RSWXZhRWJhN3Q0OC1LMF9qV2UwLW03Z1JJUXBZUHBZNWZXNjFDMkZiLURXcXJiRnotUU5LNFBKUjJycEJBVl9MQWh1XzVFbi1jN2dqV2hOYUtEN0lKRHV4cDlZ?oc=5)

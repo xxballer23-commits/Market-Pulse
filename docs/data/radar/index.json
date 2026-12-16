@@ -1,6 +1,41 @@
 {
  "entries": [
   {
+   "digest_id": "2026-12-16-radar_update",
+   "kind": "update",
+   "date": "2026-12-16",
+   "generated": "2026-12-16T10:53:36Z",
+   "intro": "Two moves stand out this week: American Airlines and DoorDash launched a miles-earning tie-up on delivery spend, and Amex confirmed it will upgrade its invite-only Centurion Card.",
+   "items": [
+    {
+     "company": "American Airlines x DoorDash",
+     "what": "AAdvantage members can now earn 1 mile per $1 on DoorDash orders of $20 or more, with no earning limit reported. Offer end date and eligibility details are unclear in some coverage.",
+     "signal": "Launched Dec 15 and covered by multiple outlets, including a [Yahoo Finance press release](https://news.google.com/rss/articles/CBMioAFBVV95cUxQd29yWldfdEoxQUNGeFNGTlBwWGtKWUlZYkVCUE1kajlibmRYQ2lFZms0bUNKZXkxY3VHOUg3YzQ0a254azdLSThjcnllLVRYV1V0OGtTejVkcjRnVm9IclZfQVNGNnF4NkNUU2Y5OHJ6YzdGQ2d0TGNNMVpFZXRmcHgtaHZPcnQ5UFJaWURiSkZUZTY0SU5sOFZ3RWcwb2Ji?oc=5) and [Frequent Miler](https://frequentmiler.com/american-airlines-doordash-launch-partnership-earn-1-mile-per-1-when-spending-20/). Investor reaction is covered by [Yahoo Finance](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTUZyd0tkMS1Td3MwNFg3Vnc2U2RLTWFmSXRSV3lqTXk2TERDYWpnRmZMUVRZdkYtOVNZT21ELTdYQjJKUVVid19rVkJ2aFl2QWcwS1RING5oQzVsSFFFRGxiQUg3bDJVYTUxY2JBZlhhNVRxcGhXVkNtREs3QXZpaFlaYTNORktnNUlLTWc4UjNKSDRZckNrUmI3T1UtSWt0c0l5ZGw4OHM1R00?oc=5).",
+     "why_fit": "Delivery is high-frequency everyday spend among affluent households, and it is now a miles-earning category. This shows DoorDash will plug into airline loyalty programs.",
+     "angle": "Take: test whether DoorDash would co-market with or be card-linked to an issuer, and whether an earn structure could lift card usage on food delivery.",
+     "partner_type": "Dining and delivery",
+     "item_id": "9cdc2dcde2d0",
+     "url": "https://www.doctorofcredit.com/american-airlines-doordash-launch-partnership-earn-1x-aa-miles-on-20-orders/",
+     "source": "Doctor of Credit",
+     "published": "2026-12-15T17:23:40Z",
+     "relevance": 4
+    },
+    {
+     "company": "American Express (Centurion Card)",
+     "what": "Amex told Centurion cardholders it plans to significantly enhance dining, travel and hospitality service. A separate analysis points to a 2027 refresh of the card.",
+     "signal": "[Doctor of Credit](https://www.doctorofcredit.com/american-express-to-enhance-centurion-black-card/) reports the cardholder communication. [Global Brands Magazine](https://news.google.com/rss/articles/CBMiaEFVX3lxTE82bU9kR2RSWXZhRWJhN3Q0OC1LMF9qV2UwLW03Z1JJUXBZUHBZNWZXNjFDMkZiLURXcXJiRnotUU5LNFBKUjJycEJBVl9MQWh1XzVFbi1jN2dqV2hOYUtEN0lKRHV4cDlZ?oc=5) covers the 2027 timing. Specific perks and partners have not been disclosed.",
+     "why_fit": "This is the top end of the market we compete for. A service upgrade at the invite-only tier points to likely new or expanded concierge, dining, travel and hospitality partners.",
+     "angle": "Take: get the specifics as they emerge and benchmark against our own invite-only tier. Any partners Amex adds could be targets we should approach first.",
+     "partner_type": "Concierge, dining and hospitality",
+     "item_id": "3bfff28e264e",
+     "url": "https://www.doctorofcredit.com/american-express-to-enhance-centurion-black-card/",
+     "source": "Doctor of Credit",
+     "published": "2026-12-15T20:30:13Z",
+     "relevance": 4
+    }
+   ]
+  },
+  {
    "digest_id": "2026-12-15-radar_update",
    "kind": "update",
    "date": "2026-12-15",
