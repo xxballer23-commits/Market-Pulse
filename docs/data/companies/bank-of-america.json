@@ -97,7 +97,12 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSjRZV1RvNlZ4Y2FhZFJJaHlnQXNSazlpc0F5Mi1uNWliNHd2bXB5YlUwZFR5c3lyemN1QjY3bndGdVdhdDVHY1J3RHhsOVkzaFUyX0J0MHMxVF9CZUxIdElTT0xwRG1qcXBQalh0eXF5dzljLTkxbHZPdnNoSXQ3R3NCQmJOV2s?oc=5"
+    }
+   ]
   },
   {
    "id": "387d964016b8",
@@ -791,33 +796,6 @@
    "sections": [],
    "breaking": false,
    "data_points": [],
-   "also": []
-  },
-  {
-   "id": "7207ec591c35",
-   "title": "Rakuten Adds More Citi Cards To Portal (Up To $300)",
-   "url": "https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/",
-   "source": "Doctor of Credit",
-   "source_type": "rss",
-   "published": "2026-12-01T15:00:01Z",
-   "relevance": 4,
-   "why": "Portal bonuses on Citi premium cards show issuers buying traffic; test a comparable Rakuten incentive for our cards.",
-   "summary_ai": "Rakuten has added Citi, Bank of America and Chase cards to its portal with extra bonuses on several Citi cards.",
-   "take": "Portal bonuses on Citi premium cards show issuers buying traffic; test a comparable Rakuten incentive for our cards.",
-   "take_kind": "take",
-   "partner": "Rakuten",
-   "benefit_move": true,
-   "benefit_type": "offer",
-   "low_confidence": "Portal offer, end date not stated",
-   "sections": [
-    "premium_cards",
-    "partnerships"
-   ],
-   "breaking": false,
-   "data_points": [
-    "Up to $300 bonus",
-    "$50 bonus on select Citi cards"
-   ],
    "also": []
   },
   {
