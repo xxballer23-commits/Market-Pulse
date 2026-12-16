@@ -1,0 +1,34 @@
+{
+ "name": "Evolve",
+ "slug": "evolve",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "9a8581319afd",
+   "title": "Evolve to pay NY AG $1.1M over data breach",
+   "url": "https://www.bankingdive.com/news/evolve-pay-ny-ag-1-1m-data-breach/885956/",
+   "source": "Banking Dive",
+   "source_type": "rss",
+   "published": "2026-12-15T19:42:50Z",
+   "relevance": 2,
+   "why": "Check sponsor-bank and fintech partner breach history in due diligence before embedding any card or lending program.",
+   "summary_ai": "Evolve will pay the New York attorney general $1.1 million over a 2023-24 data breach, after reviewing only some compromised files.",
+   "take": "Check sponsor-bank and fintech partner breach history in due diligence before embedding any card or lending program.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "regulatory"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$1.1M payment",
+    "2023-24 data breach"
+   ],
+   "also": []
+  }
+ ]
+}

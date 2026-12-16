@@ -26,7 +26,12 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "Yahoo Finance Singapore",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVzdQX09lYWh2XzJqcXBzTTU3UDNPd0JiNy00WnlrZ2QwZUxGMmNDMUdnd0JfdFF5WTZuZUJoTmFtSVpuZXNiZlRhLVZGSlh1aW5PYVIxUTlPWVVxSkMwc2w4S3duV2hvOS1aMGpRWE1fZmE1Q0VWeDdtRUViSnVzWldyMVZfbzR5b0NZ?oc=5"
+    }
+   ]
   }
  ]
 }
