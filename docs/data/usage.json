@@ -913,6 +913,28 @@
      "model": "claude-sonnet-5-5"
     }
    }
+  },
+  "2026-12-17": {
+   "input_tokens": 88718,
+   "output_tokens": 80896,
+   "web_searches": 0,
+   "calls": 18,
+   "by_task": {
+    "enrich": {
+     "calls": 16,
+     "input_tokens": 51379,
+     "output_tokens": 74896,
+     "web_searches": 0,
+     "model": "claude-haiku-5-5"
+    },
+    "cluster": {
+     "calls": 2,
+     "input_tokens": 37339,
+     "output_tokens": 6000,
+     "web_searches": 0,
+     "model": "claude-haiku-5-5"
+    }
+   }
   }
  }
 }
