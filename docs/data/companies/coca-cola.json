@@ -1,0 +1,32 @@
+{
+ "name": "Coca-Cola",
+ "slug": "coca-cola",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "0ad1a8308c38",
+   "title": "Amazon: Purchase $20 In Coca-Cola, Sprite, Bodyarmor & More, Get $10 Off (Discount As Big As $30 Off $40)",
+   "url": "https://www.doctorofcredit.com/amazon-purchase-40-in-drinks-get-20-off/",
+   "source": "Doctor of Credit",
+   "source_type": "rss",
+   "published": "2026-12-16T20:23:32Z",
+   "relevance": 1,
+   "why": "Amazon offers $10 off a $40 drinks purchase, and a checkout glitch reportedly lets the discount apply twice for $20 off.",
+   "summary_ai": "Amazon offers $10 off a $40 drinks purchase, and a checkout glitch reportedly lets the discount apply twice for $20 off.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Stacking glitch, end date unknown",
+   "sections": [],
+   "breaking": false,
+   "data_points": [
+    "$10 off $40 drinks spend",
+    "$20 off if promo stacks"
+   ],
+   "also": []
+  }
+ ]
+}

@@ -5,6 +5,34 @@
  "vets": [],
  "items": [
   {
+   "id": "42ef1933e85f",
+   "title": "ANA Amex Offer: Spend $2,500+ & get 30K Membership Rewards or $300 back",
+   "url": "https://frequentmiler.com/ana-amex-offer-spend-2500-get-30k-membership-rewards-or-300-back/",
+   "source": "Frequent Miler",
+   "source_type": "rss",
+   "published": "2026-12-17T00:45:35Z",
+   "relevance": 3,
+   "why": "Repeated extensions show Amex is testing ANA co-brand offers. Benchmark against your own co-brand welcome economics.",
+   "summary_ai": "Targeted ANA Amex offers were extended through December 22, 2026, requiring spend for bonus points or cash back.",
+   "take": "Repeated extensions show Amex is testing ANA co-brand offers. Benchmark against your own co-brand welcome economics.",
+   "take_kind": "take",
+   "partner": "ANA",
+   "benefit_move": true,
+   "benefit_type": "offer",
+   "low_confidence": "Targeted offer, eligibility unknown",
+   "sections": [
+    "community",
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$2,500 spend",
+    "30,000 Membership Rewards points",
+    "Through Dec 22, 2026"
+   ],
+   "also": []
+  },
+  {
    "id": "848c7d6352b0",
    "title": "Suruga Bank ANA Branch Launches New Customer Campaign Offering Up to 6,500 Miles",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90dVNvWGw4djN1VVBGUU5HaEhBbUZZbjJ6X3F6ZEp2ZHhXci1pVGNmV1owX212VjJhYVAwbzdza1BtMDlGZ0M5Nm9tLUhaRlFDZjhEYQ?oc=5",
@@ -73,35 +101,6 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
-  },
-  {
-   "id": "42ef1933e85f",
-   "title": "ANA Amex Offer: Spend $2,500+ & get 30K Membership Rewards or $300 back",
-   "url": "https://frequentmiler.com/ana-amex-offer-spend-2500-get-30k-membership-rewards-or-300-back/",
-   "source": "Frequent Miler",
-   "source_type": "rss",
-   "published": "2026-12-01T21:45:57Z",
-   "relevance": 3,
-   "why": "Targeted ANA Amex spend bonuses are a benchmark for co-brand acquisition offers; compare our bonus thresholds against this $2,500 spend level.",
-   "summary_ai": "Targeted ANA Amex offers were extended to December 15, 2026, paying either 30,000 points or a $300 credit after $2,500 spend.",
-   "take": "Targeted ANA Amex spend bonuses are a benchmark for co-brand acquisition offers; compare our bonus thresholds against this $2,500 spend level.",
-   "take_kind": "take",
-   "partner": "ANA",
-   "benefit_move": true,
-   "benefit_type": "offer",
-   "low_confidence": "Targeted offer, eligibility unknown",
-   "sections": [
-    "premium_cards",
-    "community"
-   ],
-   "breaking": false,
-   "data_points": [
-    "$2,500 spend",
-    "30,000 points",
-    "$300 statement credit",
-    "Through Dec 15, 2026"
-   ],
    "also": []
   }
  ]
