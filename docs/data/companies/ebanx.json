@@ -1,33 +1,37 @@
 {
- "name": "EBANX",
+ "name": "Ebanx",
  "slug": "ebanx",
  "watch": null,
  "vets": [],
  "items": [
   {
-   "id": "91032c26c772",
-   "title": "Pix Payment Volume Doubled on Black Friday, EBANX Data Shows",
-   "url": "https://www.pymnts.com/digital-payments/2026/pix-payment-volume-doubled-on-black-friday-ebanx-data-shows/",
-   "source": "PYMNTS",
+   "id": "fc2878f232e1",
+   "title": "Ebanx partners with Booking.com to expand payment access for Brazilian travellers",
+   "url": "https://www.finextra.com/pressarticle/111995/ebanx-partners-with-bookingcom-to-expand-payment-access-for-brazilian-travellers?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
    "source_type": "rss",
-   "published": "2026-11-30T21:24:55Z",
-   "relevance": 2,
-   "why": "EBANX data shows Pix payment volume doubled over Black Friday in emerging markets, with higher order values for alternative payment methods.",
-   "summary_ai": "EBANX data shows Pix payment volume doubled over Black Friday in emerging markets, with higher order values for alternative payment methods.",
-   "take": null,
-   "take_kind": null,
-   "partner": null,
+   "published": "2026-12-17T13:15:00Z",
+   "relevance": 3,
+   "why": "Instalment-at-checkout tie-ins with major travel platforms show how embedded BNPL can sit alongside travel card benefits.",
+   "summary_ai": "Ebanx partnered with Booking.com to offer instalment payment options to Brazilian travellers booking trips.",
+   "take": "Instalment-at-checkout tie-ins with major travel platforms show how embedded BNPL can sit alongside travel card benefits.",
+   "take_kind": "read",
+   "partner": "Ebanx",
    "benefit_move": false,
    "benefit_type": null,
    "low_confidence": null,
    "sections": [
-    "spending_data"
+    "lending",
+    "partnerships"
    ],
    "breaking": false,
-   "data_points": [
-    "Black Friday (Nov. 27)"
-   ],
-   "also": []
+   "data_points": [],
+   "also": [
+    {
+     "source": "GlobeNewswire",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMjI5MUE3UWFXVFdHZmNfS2s3aGthakhHMGRVakh0bGYwMDlfTzFwNDh3QWhxZU0ydGZidHpHYUNSVzRsYkk2QTJ2ZzhfOFlwOWM3bjZzbDQwU3V5RUFxcDBmVG1BRlZzcVFJUE9OekQ4TEFtQmNISzBYbVBMU2FEa0p4TVhNdTVQay1Ma1RqN25WbzR4ZFZCZFFob1h3dmVuRDVfRmRGcXJwMFBJaFZzZHZDdEVpa1ozbVo5ZWxwMkR0V2xrMlR5UlJtLWhoMzdhYm1LcXdJbzI0MUZIemhuRW5rS0hZcm8?oc=5"
+    }
+   ]
   }
  ]
 }
