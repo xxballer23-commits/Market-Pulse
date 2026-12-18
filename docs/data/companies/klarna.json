@@ -78,7 +78,12 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "Yahoo Finance Australia",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85d095dVVlZnZ4d09KUlRWLTVwNE5nbDg3MEJUTHV6VldkUEprdk4zQkxKNk96cnpWbHcyTkIwbmJHeDV1R1MwdGgzdzRJdXRHX3N5am5NMjNGRlB5eXdLd3Zpb2VETHJxbXZmU2d0N3Q1TDlVQy1RaDhuVFRCZUk?oc=5"
+    }
+   ]
   },
   {
    "id": "0a1ed1780954",
@@ -182,6 +187,32 @@
    "also": []
   },
   {
+   "id": "2f7268aac21c",
+   "title": "Klarna Pays $16 Million to Settle FTC Case",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TNS01Y3UxV29fMElzVXVZcnM5TWlKRU4zZmRKdGhCRjhpZllFQ1hwNUxoaVlzS1BxRjFWV2R4dTJlclBkd2hwMDBNUTBpQmo4LWh2cXVRcXhaRF84OEsxUXEyNXB0UFpGTkxvTUktMkx0QWQ3d3pERTVJUQ?oc=5",
+   "source": "Baller Alert",
+   "source_type": "gnews",
+   "published": "2026-12-17T03:19:34Z",
+   "relevance": 3,
+   "why": "FTC enforcement on BNPL raises the compliance bar for embedded lending partners.",
+   "summary_ai": "Klarna agreed to pay $16 million to settle an FTC case over its lending practices.",
+   "take": "FTC enforcement on BNPL raises the compliance bar for embedded lending partners.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "lending",
+    "regulatory"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$16 million settlement"
+   ],
+   "also": []
+  },
+  {
    "id": "7a6a49bf3f55",
    "title": "Klarna will pay a $16 million settlement for misleading consumers",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VjaHctZmtGc1MzUjBBaVlKal9qaGtrQlExbVJ0S2ZuWlpZSW1URWZSMVJkb18zeS1OTUM2LTBhRTBVd2RtRjI2ZV9OeDRZT0hnSGNSenNVZHlkOWxSLTlnVlVZenQzNHZqQlBoREoyS1B0emxvdno1UHFvYnU2c1hKNGdhUmFXNU5IOGZZTEFVYUJPTDhqOVlYQWdJMV9odDN1bVlqcEpaZGFXbEE?oc=5",
@@ -233,6 +264,55 @@
    "also": []
   },
   {
+   "id": "2a6dddd0007b",
+   "title": "Wedbush initiates Klarna Group Plc at Neutral with $14 price target",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONE9Zd25aUTROWEZIWVRMSTRieUVNQWM4c2Y1SWVGWnZpb0ZEaFlfcHBJVkY2Sk5GTVBVbTFSRHRrSzZ6VVNFcFg1NUJoQTNyVGdCczU3UUMxeU1Sc1pVV0lMU0FKN1lPT0FwdVRZelpGcHZvQ2JTNWd4cGE5R0pyUWp4M2Zjd3JKS0lUVW0zeENDT2NTZWtnQXNFUWhYS1ptamxuazNDSzdBSXBVQ1VtVlE2Ni1yQQ?oc=5",
+   "source": "scanx.trade",
+   "source_type": "gnews",
+   "published": "2026-12-16T17:39:28Z",
+   "relevance": 1,
+   "why": "Wedbush starts coverage of Klarna Group with a neutral rating and a $14 price target.",
+   "summary_ai": "Wedbush starts coverage of Klarna Group with a neutral rating and a $14 price target.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [
+    "$14 price target"
+   ],
+   "also": []
+  },
+  {
+   "id": "f7229f90830a",
+   "title": "Apple prepares to launch a new device leasing program in collaboration with Klarna by the end of July",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNGlGX0UtdllzQUIyLWNCLWtBTTQxLVI3RkFkY1N5Q3V4ZFJtdjlCWWtkQ1MxSGN5S0Z6Wi1Vbm00cWZPS0pGZWdlUUJNQnJfOEtFXzQ4azRjVlpJajhRclNGT1ozeVhyaXY1Tk02c04yX09qeUN6d25WWUdpdHhna1paejhZVldOaEtwVEV3ZHc1eFNwUDRidmVJSnA5Vy12ZkJ0VFBGSFVucW96dHh4eVd4MFVpaU9OOUxQb1Q2UFp3eDduQ290RDQyLVV0cHliV01ZVm1zaVltcGdPbDhIYVRkYWpjZTA?oc=5",
+   "source": "آي-فون إسلام",
+   "source_type": "gnews",
+   "published": "2026-12-16T17:10:41Z",
+   "relevance": 3,
+   "why": "A Klarna-backed Apple leasing program would push BNPL into device spend; watch whether Apple Card gets tied in.",
+   "summary_ai": "Report says Apple plans a device leasing program with Klarna, launching by the end of July.",
+   "take": "A Klarna-backed Apple leasing program would push BNPL into device spend; watch whether Apple Card gets tied in.",
+   "take_kind": "read",
+   "partner": "Klarna",
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Unconfirmed report from secondary source, timing may slip",
+   "sections": [
+    "lending",
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Launch by end of July"
+   ],
+   "also": []
+  },
+  {
    "id": "9789491f95a4",
    "title": "Apple Launches Apple Upgrade Program for Device Leasing in Collaboration with Klarna in the US",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNckdkY2hvRTZlaHVaeHlXX21URGd5bGtPeXBEeml3MGctZXJxQUZ5V3lXSjlrSElIdjhNWW1vWFZfM2ozTzhqazlvQlllTjVYNTdvamF0bVhIWm5OdERUMFNHNmE5ZHo1aGFncWtIbUVrbHU2OU84RGdyZ19tWlAxWjhPZkhTNkcwYWM4UVRwU1B0d0x1elFIT0FPeDFRaUdiTmtlUXVabVRaWW1uclVmY3F1dmxmNFVPZktsWi1VVmZxX21NOTBrVGVTNTliTzdpaHE5Yzk1QTJWZGIxQ0E?oc=5",
@@ -280,7 +360,12 @@
    "data_points": [
     "$16M settlement"
    ],
-   "also": []
+   "also": [
+    {
+     "source": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTURLS0lTX0tYTkM0M0I4bHg0U2RTSGNlNjhOaHFnbHFUR2ZZR21CZ084N2dTNzYxelRHMVBqWXljSEM2dVhaYzVkcHN4LVg5TnhpTW1xT3lhbzVNWjFxcEdWUlV4bW1abTg1SVRRdDhfVG15b1NwRkQzTXptNHJwSHFMdlNRRk1ubHpnT2RkN2tudk1abmNNSlBSNkh3VG9RU3lVLVRMT2ZVQi1HbzNRQ1lnSUxkT0FsOWN4S1V3?oc=5"
+    }
+   ]
   },
   {
    "id": "59ab96ae86d9",
@@ -862,32 +947,6 @@
    "breaking": false,
    "data_points": [
     "19 European markets"
-   ],
-   "also": []
-  },
-  {
-   "id": "f7229f90830a",
-   "title": "Apple prepares to launch a new device leasing program in collaboration with Klarna by the end of July",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNGlGX0UtdllzQUIyLWNCLWtBTTQxLVI3RkFkY1N5Q3V4ZFJtdjlCWWtkQ1MxSGN5S0Z6Wi1Vbm00cWZPS0pGZWdlUUJNQnJfOEtFXzQ4azRjVlpJajhRclNGT1ozeVhyaXY1Tk02c04yX09qeUN6d25WWUdpdHhna1paejhZVldOaEtwVEV3ZHc1eFNwUDRidmVJSnA5Vy12ZkJ0VFBGSFVucW96dHh4eVd4MFVpaU9OOUxQb1Q2UFp3eDduQ290RDQyLVV0cHliV01ZVm1zaVltcGdPbDhIYVRkYWpjZTA?oc=5",
-   "source": "آي-فون إسلام",
-   "source_type": "gnews",
-   "published": "2026-12-10T18:16:49Z",
-   "relevance": 4,
-   "why": "A Klarna-backed device lease could pull affluent Apple buyers into installment products, so watch for card-linked tie-ins.",
-   "summary_ai": "Apple reportedly plans a device leasing program with Klarna, targeted to launch by the end of July.",
-   "take": "A Klarna-backed device lease could pull affluent Apple buyers into installment products, so watch for card-linked tie-ins.",
-   "take_kind": "take",
-   "partner": "Klarna",
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": "Unconfirmed report from secondary source",
-   "sections": [
-    "lending",
-    "partnerships"
-   ],
-   "breaking": false,
-   "data_points": [
-    "Launch by end of July"
    ],
    "also": []
   },

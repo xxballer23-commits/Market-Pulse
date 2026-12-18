@@ -5,6 +5,53 @@
  "vets": [],
  "items": [
   {
+   "id": "8ce8ea13424c",
+   "title": "DOJ blasts JPMorgan, other banks in debanking report",
+   "url": "https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/",
+   "source": "Banking Dive",
+   "source_type": "rss",
+   "published": "2026-12-17T17:21:36Z",
+   "relevance": 2,
+   "why": "Debanking scrutiny could shape how issuers handle account closures for high-profile customers.",
+   "summary_ai": "A DOJ report faults JPMorgan and other banks over account closures, but the D.C. U.S. attorney found no laws were broken.",
+   "take": "Debanking scrutiny could shape how issuers handle account closures for high-profile customers.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "regulatory"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "2668004c08c3",
+   "title": "J.P. Morgan Private Bank Equips 10,893 Advisors With 25+ AI Agents",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeUlHVms0bUpCekd3MmhaYzB2S3JlTENmbnZOYUVoSmZZblp6WHRtSFIwYmRCS1g0d291b3QweHJwSUtJX3FPXzNYSGsyQmtsUEpoNTJtTml5MkhsaE5iNFZDM3dVQWFHR2g0VUJRS0ZnQU9jM1dLUC1Td1U3V3dSSlRvektGTXV1Um4yTWJB?oc=5",
+   "source": "JournalArta",
+   "source_type": "gnews",
+   "published": "2026-12-17T17:13:29Z",
+   "relevance": 2,
+   "why": "Rival private banks are investing in advisor tooling, a signal of how competitors will court affluent clients.",
+   "summary_ai": "J.P. Morgan Private Bank is rolling out more than 25 AI agents to about 10,900 advisors.",
+   "take": "Rival private banks are investing in advisor tooling, a signal of how competitors will court affluent clients.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [
+    "10,893 advisors",
+    "25+ AI agents"
+   ],
+   "also": []
+  },
+  {
    "id": "92f448c477cd",
    "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
    "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",

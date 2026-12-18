@@ -5,6 +5,48 @@
  "vets": [],
  "items": [
   {
+   "id": "3b16193d1022",
+   "title": "New York City passes bill tightening oversight on Amazon delivery model",
+   "url": "https://www.retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254/",
+   "source": "Retail Dive",
+   "source_type": "rss",
+   "published": "2026-12-17T22:01:00Z",
+   "relevance": 1,
+   "why": "New York City's Delivery Protection Act, which tightens oversight of Amazon's delivery model, is one step from becoming law.",
+   "summary_ai": "New York City's Delivery Protection Act, which tightens oversight of Amazon's delivery model, is one step from becoming law.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "6c75df686bdb",
+   "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+   "url": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
+   "source": "Retail Dive",
+   "source_type": "rss",
+   "published": "2026-12-17T17:13:00Z",
+   "relevance": 1,
+   "why": "Senator Markey asked major retailers to keep tariff refund windfalls out of executive pay packages.",
+   "summary_ai": "Senator Markey asked major retailers to keep tariff refund windfalls out of executive pay packages.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
    "id": "0ad1a8308c38",
    "title": "Amazon: Purchase $20 In Coca-Cola, Sprite, Bodyarmor & More, Get $10 Off (Discount As Big As $30 Off $40)",
    "url": "https://www.doctorofcredit.com/amazon-purchase-40-in-drinks-get-20-off/",
@@ -72,6 +114,31 @@
    "data_points": [
     "$5 back",
     "$20 spend"
+   ],
+   "also": []
+  },
+  {
+   "id": "7689c468102c",
+   "title": "Get up to $100 in Amazon Gift Cards When You Buy Delta Gift Cards This Holiday Season",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SSXc3RmZvaUt3MVRvVERBMzdieExWb3BKMWZKaUR1enV1X214ZUkzZWNQYkh0ckpyR0VqTkhxR05aSEhrMG1PSVhPMlVSYVhLZVp5cWVnX01qT3JLQVE2c0EyNE0?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-16T17:34:11Z",
+   "relevance": 2,
+   "why": "Holiday promotion offers up to $100 in Amazon gift cards with Delta gift card purchases.",
+   "summary_ai": "Holiday promotion offers up to $100 in Amazon gift cards with Delta gift card purchases.",
+   "take": null,
+   "take_kind": null,
+   "partner": "Amazon",
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Up to $100 Amazon gift cards"
    ],
    "also": []
   },
