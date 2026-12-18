@@ -1,55 +1,67 @@
 {
- "name": "Sandisk",
+ "name": "SanDisk",
  "slug": "sandisk",
  "watch": null,
  "vets": [],
  "items": [
   {
-   "id": "16d3d4dfd52d",
-   "title": "Sandisk Rises 4% Despite Wells Fargo Target Cut",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWTFsT3RYOUNDa012bEQwWXVOZGdSSngzVU8wSGhqZ2Uxd1BpMmpKZGlFNldpUnd0S1Y5eEFNamw3NVQwSHhaUXN2SjV4dGROX18tN0Q1Q1RQb0dwQWRUc3ZhcTNhbGhGWlNBak9jV0pQcjBBX3F0SEZ6SS1sWjVSQw?oc=5",
-   "source": "Timothy Sykes",
+   "id": "ad854acda5c5",
+   "title": "Wells Fargo Slashes SanDisk Stock Price Target by 39% to $100",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZFFrYXlmdzN6TmRPWlBtS2RGTU9fSV9hOXhuTFp0ZlF1V2dGNlo3Z18xN1dhaEcxcmpIMnpJZTYtN0hLcF9uZG1FTi02WjdBNlFXUXhGTGRFSWk2ZW5uUkdsdHJzenBMbmV6UUlVUl9ZaGRZV05vVDkxVTVWYi1pQVV4LTh3bGtOb01UUkxaZ29jVjJ2X1k2dm4yZ2s1Z2xBYy1hcGtYeXRVT2cyZ3dnTDlGMHZYVVJCVmtZ?oc=5",
+   "source": "TradingView",
    "source_type": "gnews",
-   "published": "2026-12-17T14:45:00Z",
+   "published": "2026-12-18T09:40:23Z",
    "relevance": 1,
-   "why": "Sandisk shares rose about 4% after Wells Fargo lowered its price target on the stock.",
-   "summary_ai": "Sandisk shares rose about 4% after Wells Fargo lowered its price target on the stock.",
+   "why": "An analyst cut its price target on SanDisk shares sharply, with Wells Fargo as the research source.",
+   "summary_ai": "An analyst cut its price target on SanDisk shares sharply, with Wells Fargo as the research source.",
    "take": null,
    "take_kind": null,
    "partner": null,
    "benefit_move": false,
    "benefit_type": null,
    "low_confidence": null,
-   "sections": [],
+   "sections": [
+    "wells"
+   ],
    "breaking": false,
    "data_points": [
-    "Shares up 4%"
+    "39% target cut",
+    "$100 target"
    ],
    "also": []
   },
   {
-   "id": "a499560b177d",
-   "title": "Semiconductor Stocks Could Keep ‘Bouncing,’ But 2028 Visibility Limited, Says Wells Fargo — NVDA, INTC, SNDK Targets Cut",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3Y3NFVodUJ4Q2dLOExiN2J2d2lPcThEQ0M2MmxkeGtTUWh6dWF4NkgxNklpSmpYcV96MUNQWXRSQUZoNFFSTlRPOUNQdnhGSWF0RkRGWllOdW5DWm5fWkNsazdYbURMNDM2b0NMa2hTMVlqZGhuOE5YNUVqZmRDdDNObGpTVWowM014czRDSTRxblJWdjhHSTdMRmU0MFZaeUVUZDlvczg?oc=5",
+   "id": "14d062e61f08",
+   "title": "SanDisk Rises 6% Despite Wells Fargo Slashing Its Price Target to $100 From $163, as Memory Stocks Rally Ahead of Micron’s Report",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ1J5cTFiR3ZxMTBvNjRqbzJXdkkxMEIxclZXaEppRENTVTlDSDhqLTRXcFJtQjYyRFRXQi1JWFhVS1M2VDlzdWNjWUliRmlpdFhWQVh1X3hQQ3ZSdVJZZndFNTl6NDlpRTNDVElvRlRaNnpKZzlNd2VwUDdwM1RNWVdvTlgwWFZ6cS1rUy1pTUYwSzZoaS1BMDJn?oc=5",
    "source": "Yahoo Finance",
    "source_type": "gnews",
-   "published": "2026-12-17T12:32:27Z",
+   "published": "2026-12-17T19:06:56Z",
    "relevance": 1,
-   "why": "Wells Fargo analysts see semiconductor stocks may keep rebounding but cut price targets for Nvidia, Intel and Sandisk.",
-   "summary_ai": "Wells Fargo analysts see semiconductor stocks may keep rebounding but cut price targets for Nvidia, Intel and Sandisk.",
+   "why": "Wells Fargo cut its SanDisk price target as memory stocks rallied ahead of a Micron report.",
+   "summary_ai": "Wells Fargo cut its SanDisk price target as memory stocks rallied ahead of a Micron report.",
    "take": null,
    "take_kind": null,
    "partner": null,
    "benefit_move": false,
    "benefit_type": null,
    "low_confidence": null,
-   "sections": [],
+   "sections": [
+    "wells"
+   ],
    "breaking": false,
-   "data_points": [],
+   "data_points": [
+    "$100 price target",
+    "Cut from $163"
+   ],
    "also": [
     {
-     "source": "Stocktwits",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZ1FpTFNVMUp4NTZ3Q0V4ZzhXOHk5eWFsUndabzZvOUNHU0ZDT1AwdXVSUWRueGNBZkxIVVU4YnV6X0k5OURkejhONUpRZ1dJUEcyZExycHBMWEx5MmFubXhkMmEtS25lWTdlZXNtTUNSU21mZkRwNHgwZjlvWkZqcHJlb1RWd1VBdVpyM0FncEhxTHZqek1pRDRWd0RFV0M5X0FKcDZ5TW1TRUdTbFNBaWk1Z3RFQzQtX1kzOElQeHY1VDdKUDV0Y2EzdWZuTXJzaEhJRkt2aU9qb2tqVl9TUlRTQTdJaDhxTHdFUF9vYUUzNmpRS3J0YzZpTzF2QjVqLTc1cnhYOA?oc=5"
+     "source": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTDUzSkdCSXNzV2R6VTUxOHpMcFZaaTQ5UEg4TVJ6MVNSdTlvMWU3RFBsd3lWUFR4NVIycTgtd0hjVWhCQW5FdXlpQVlTdTZDQjRVTzJEQjZ2RW5MMVpuNE9Ya3BUQ1RRWTByYnI1NllzZ0ZFekVpbl9ocklzajhBLW56NnFDYzRmWmE2STlGR2hqQU1FeHh2WWwzQXJvUzkyZ19iT19COXZOUjQ4ZWJxamdlN1htVnV5bGtuTmhoaGRrMjJBTk9CX0VfWmhFSXdCZ2JZZ2h0U0k5VXhMWjBOUTN2d2xhSjdCdGo0VWR1T3NFMEdIOGlsdC1nYWo?oc=5"
+    },
+    {
+     "source": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPS1pYaEdrU0xlanAyZlU2VWZremRvdDhyU1dIVXU3MU1HcDlNYXdaaF9WaUNDdHd0cmMzanJNT2ZWVGRYdHhScXNhYnFrV1RFZVZvMWwtR2pMbXZXUU5EVTg3ajVUdG5vV0Rta1hqNVhWTm5ZU1R2em9vNkRaVmV2U3JKT1l4V3pZUThqOEpfTjJlenl1RzgxXzBrZ2MxMXFTWkxieFk2OGxNbnBtejhobEc1M1g4aWlzV2VPaGthRk9MNkVudWZhQlh1cWRSdElKZHhfOGxMLW1OcHRYSHVDT2d5WlR0TmUxbVlacl9WT2lPWmFHN1lDdlB1eU1pYVdSWkE1RzNNNkRVa1l0RlJ2QlBWYjdQY2h4cW03NjNQcllvV3FoenB4Y2ZWUS1teVkwR3c?oc=5"
     }
    ]
   }
