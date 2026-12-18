@@ -1,6 +1,28 @@
 {
  "entries": [
   {
+   "digest_id": "2026-12-18-radar_update",
+   "kind": "update",
+   "date": "2026-12-18",
+   "generated": "2026-12-18T10:53:58Z",
+   "intro": "Two things stand out this week: Uber is reportedly shopping a card for Uber One members, and Affirm is moving into luxury e-commerce through Farfetch.",
+   "items": [
+    {
+     "company": "Affirm / Farfetch",
+     "what": "Affirm is now available at checkout on luxury marketplace Farfetch in the US, UK and Canada, adding pay-over-time options for luxury shoppers.",
+     "signal": "Announced partnership, covered by about four outlets including PYMNTS.",
+     "why_fit": "High-ticket luxury purchases are core affluent spend. Installment options at checkout compete directly with card payment for these purchases.",
+     "angle": "Take: study Farfetch's checkout placement and terms, and test whether a card-linked pay-over-time feature, paired with rewards, could keep luxury spend on card.",
+     "partner_type": "BNPL / luxury e-commerce",
+     "item_id": "fac91ad12150",
+     "url": "https://www.pymnts.com/bnpl/2026/affirm-partners-with-farfetch-to-bring-bnpl-to-luxury-shoppers/",
+     "source": "PYMNTS",
+     "published": "2026-12-17T15:24:00Z",
+     "relevance": 4
+    }
+   ]
+  },
+  {
    "digest_id": "2026-12-17-radar_update",
    "kind": "update",
    "date": "2026-12-17",
