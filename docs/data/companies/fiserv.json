@@ -5,6 +5,29 @@
  "vets": [],
  "items": [
   {
+   "id": "28cb892f912b",
+   "title": "Fiserv stock expands American Express tie-up with Clover card",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTTlTS0xMQjFTMV9xeG1LNXlzSTFhdGtpS3I0dXc2bFRDT3JEYXUyaS01cV8xQTdBZ3I5RThoSjkzVDNBel9hX2RPOXZuOWVrMGFMUWtQa3hFU1gwa2xIbnUtMUUydUdNcHc3dHZkWjdwak1paHVxZHhXU0VxemROU1FET29nY2I3QUkzVE1qd1lrYTdCTXlYbE9Va3dYY29mVld5UnBXQXFodzFCRUlNWXd6ZFo5YllPM0hkZ2UxcU4xUQ?oc=5",
+   "source": "AD HOC NEWS",
+   "source_type": "gnews",
+   "published": "2026-12-18T21:05:23Z",
+   "relevance": 2,
+   "why": "Amex and Fiserv deepening merchant acquiring ties does not directly change cardholder perks.",
+   "summary_ai": "Fiserv is widening its tie-up with American Express around the Clover card, a merchant-side payments arrangement.",
+   "take": "Amex and Fiserv deepening merchant acquiring ties does not directly change cardholder perks.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
    "id": "5eb74de66bca",
    "title": "Amex, Fiserv expand ties",
    "url": "https://www.paymentsdive.com/news/amex-fiserv-expand-ties/886303/",
@@ -30,9 +53,9 @@
   {
    "id": "c5675fd8d054",
    "title": "Fiserv Takes on Quantum Cyber Threat with New Security Practice",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWVBnVENjU05NdlZEOEtZbndiRlFneEhqZkdneVNiQ2FvdTVvc0ZCbDBKbGh4dXF1MENxdHJPb25PQ2RTc0dFaC1NLThoWVRJbXRLMU5xeEJyZTZQR2xLRjNqMWtoR2p3dEJnM1Z4X0VXaTh2WGJKeFM0bWlOalpIOXRSMkJpSWNwMU44RzY3d283VnU3dUw0bkV0V01Fekh6MU9GTmpjYnZVZC1CSVF4TFQyMG1zTE5yWTVsbFNhMmRZbXZ1UWdyUTYwRzAxblhN?oc=5",
-   "source": "GlobeNewswire",
-   "source_type": "gnews",
+   "url": "https://www.finextra.com/pressarticle/112007/fiserv-takes-on-quantum-cyber-threat-with-new-security-practice?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "source_type": "rss",
    "published": "2026-12-18T14:00:00Z",
    "relevance": 1,
    "why": "Fiserv has launched a security practice aimed at helping clients prepare for cyber threats from quantum computing.",
@@ -46,7 +69,12 @@
    "sections": [],
    "breaking": false,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "GlobeNewswire",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWVBnVENjU05NdlZEOEtZbndiRlFneEhqZkdneVNiQ2FvdTVvc0ZCbDBKbGh4dXF1MENxdHJPb25PQ2RTc0dFaC1NLThoWVRJbXRLMU5xeEJyZTZQR2xLRjNqMWtoR2p3dEJnM1Z4X0VXaTh2WGJKeFM0bWlOalpIOXRSMkJpSWNwMU44RzY3d283VnU3dUw0bkV0V01Fekh6MU9GTmpjYnZVZC1CSVF4TFQyMG1zTE5yWTVsbFNhMmRZbXZ1UWdyUTYwRzAxblhN?oc=5"
+    }
+   ]
   },
   {
    "id": "598fb4d4c7c1",

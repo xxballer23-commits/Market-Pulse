@@ -25,7 +25,12 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "PYMNTS.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN0l6bnRsTmpRT2V6Tm1nNUZaSTNUdk5mcXd6TlY5WS02S1VTczhDbHNmUGdPUFEtT01WSnNxaWVqRV8wRkQ3cFEyQnhtTFRSdEw3LW9nMHpad1V1bjZoUXlUdHdOWVRsaDhneU0teWNMa3lPR2JjSlc1bTU5OHRJV1pvUkFRc0hfV1doU2NoaXh4dFZpYnM4NDlnV0ZqOExhSktB?oc=5"
+    }
+   ]
   },
   {
    "id": "5d07f7a4cdad",
@@ -1051,33 +1056,6 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
-  },
-  {
-   "id": "86a59316ffc5",
-   "title": "Perfectgift.com: 10% Off Giftcards, up to $15 Discount (Visa, Choice, Target, Home Depot, Lowe’s, Instacart, Uber & More)",
-   "url": "https://www.doctorofcredit.com/perfectgift-com-10-off-giftcards-up-to-15-discount-visa-target-hd-lowes-instacart-uber-more/",
-   "source": "Doctor of Credit",
-   "source_type": "rss",
-   "published": "2026-12-08T16:02:59Z",
-   "relevance": 2,
-   "why": "Perfectgift.com is offering 10% off gift cards sitewide, capped at a $15 discount, using a promo code.",
-   "summary_ai": "Perfectgift.com is offering 10% off gift cards sitewide, capped at a $15 discount, using a promo code.",
-   "take": null,
-   "take_kind": null,
-   "partner": null,
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": "Promo end date not stated",
-   "sections": [
-    "community"
-   ],
-   "breaking": false,
-   "data_points": [
-    "10% off sitewide",
-    "Up to $15 discount",
-    "Code GIFTMORE10"
-   ],
    "also": []
   },
   {
