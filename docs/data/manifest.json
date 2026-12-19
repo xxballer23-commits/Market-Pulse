@@ -4,7 +4,7 @@
   "2026-12"
  ],
  "feed_days": 45,
- "feed_count": 14166,
+ "feed_count": 14368,
  "sections": [
   {
    "id": "premium_cards",
@@ -51,19 +51,12 @@
   "curator_github": "xxballer23-commits",
   "url": "https://xxballer23-commits.github.io/Market-Pulse/"
  },
- "last_sweep": "2026-12-19T00:44:35Z",
+ "last_sweep": "2026-12-19T15:32:49Z",
  "last_sweep_stats": {
-  "new": 61,
-  "merged": 4,
-  "sources_ok": 59,
+  "new": 207,
+  "merged": 9,
+  "sources_ok": 57,
   "sources": 62
  },
- "last_digest": "2026-12-19T01:17:13Z",
- "llm_error": {
-  "task": "cluster",
-  "type": "RuntimeError",
-  "status": null,
-  "message": "Output hit the 3000 token limit and may be incomplete",
-  "at": "2026-12-19T00:44:33Z"
- }
+ "last_digest": "2026-12-19T01:17:13Z"
 }
