@@ -158,7 +158,7 @@ def cluster_recent(hours: int = 72) -> int:
     lines = "\n".join(f'{i["id"]} | {", ".join(i.get("companies") or [])} | {i["title"]} | {i.get("summary_ai") or ""}' for i in items)
     try:
         out, _ = llm.complete_json(model=s["models"]["enrich"], system=CLUSTER_PROMPT, user=lines,
-                                   task="cluster", max_tokens=3000, mock=lambda: {"groups": []})
+                                   task="cluster", max_tokens=8000, mock=lambda: {"groups": []})
     except Exception as e:
         print(f"[cluster] skipped: {e}")
         return 0
