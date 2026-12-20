@@ -1,0 +1,35 @@
+{
+ "name": "TDECU",
+ "slug": "tdecu",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "959ac647e1e7",
+   "title": "[TX only] TDECU $400 Checking Bonus",
+   "url": "https://www.doctorofcredit.com/tx-only-tdecu-100-checking-bonus/",
+   "source": "Doctor of Credit",
+   "source_type": "rss",
+   "published": "2026-12-20T15:00:07Z",
+   "relevance": 1,
+   "why": "TDECU offers a Texas-only checking bonus, though the headline and body disagree on the amount.",
+   "summary_ai": "TDECU offers a Texas-only checking bonus, though the headline and body disagree on the amount.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Title and summary conflict on bonus amount",
+   "sections": [
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$400 headline bonus",
+    "$100 in summary",
+    "Texas residents only"
+   ],
+   "also": []
+  }
+ ]
+}

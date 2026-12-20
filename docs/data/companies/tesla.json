@@ -5,6 +5,27 @@
  "vets": [],
  "items": [
   {
+   "id": "a5c92ef1ab2b",
+   "title": "Tesla: Trending News, Latest Updates, Analysis",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LRWI3bjAwZ1hCWHdNaExMc0NhQktSQ1pxQXZEOWxrRHZnUUxUQzVxVVJ3cldhemtGcGFwWC1PbnpZN05SVFFvbkdR?oc=5",
+   "source": "Bloomberg.com",
+   "source_type": "gnews",
+   "published": "2026-12-20T00:38:59Z",
+   "relevance": 1,
+   "why": "A generic trending-news page collects recent Tesla headlines and analysis.",
+   "summary_ai": "A generic trending-news page collects recent Tesla headlines and analysis.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
    "id": "b08c37226566",
    "title": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWluZ3lReFRfR21SeUw3bmNJS05LQXpYMl9KVGdBT280UGNzWFN1X2dwUVZtZUk1UzBxSDZUS240dDVmMi1fVGpCNWZ0Slp2R2pHdy02ZHhxMTBWQlE1MVc5Sl9rQTRoOTRVZzBmVHZjTW05Y19mOG9fQ0NEV1FSWThXakJwUy1sNzBYaFB6dmFOalRmdlpZ?oc=5",
@@ -25,7 +46,12 @@
    "data_points": [
     "9x Waymo's profit per ride"
    ],
-   "also": []
+   "also": [
+    {
+     "source": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbkl2WDJHdmxoRmQ2Y09RaC1mR0U2OHBUOTlISUVKdk5ScTZCRF9xVjNhUTcwdmFvZUsyN0ZmMjdPTVpQQmhZSkZndFVXcFRwaERacnN4S25sUlgySTl5d2NXWVpqQTBHMEUxYmdvRm0ydjFBTUUwYUhLOWN5QTNMWkN4U0hOeEdQSXFCV0ZGS3VKcWhEeFVVOS1OMHdkTE1DMDhqcW8tdzFMUnlpV215VEZpVXR5VE11T0MwRmpvblByeTA?oc=5"
+    }
+   ]
   },
   {
    "id": "958c8c60d937",
