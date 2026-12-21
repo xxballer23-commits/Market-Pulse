@@ -549,7 +549,12 @@
   "fetched": "2026-12-20T20:12:04Z",
   "summary": "",
   "hint": "wells",
-  "also": [],
+  "also": [
+   {
+    "source": "TIKR.com",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVzU0emlQa3hDbHdGVzlPdHV0MTdoc0lIZUswbnJCSHU2dzdCSzJtSkRCMHhzcldkYmVYQ2JlWEM4XzRnRnJ3LS1xQnNzNWI4bi1nOVJaWWJKNkJ4OGhzYkhkUWNHX3RENUp4Szkwa0pkOW9RNnloaFBhVFhuWXpuSzdBcXRIU2pHZnoyTUdwejRVVUo3blRNSXRmMA?oc=5"
+   }
+  ],
   "enriched": true,
   "sections": [
    "wells"
@@ -17159,7 +17164,12 @@
   "fetched": "2026-12-20T15:43:52Z",
   "summary": "",
   "hint": "lending",
-  "also": [],
+  "also": [
+   {
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMZlI5cjNpNHpQN1Y5NUsxRU4ybU5FLW9tdU1JQ1FfMDJVNEQ0TDhaaE5WU2JtcFFYU0ZhTjRWUkZZUTJnQmVHVEpUSjI?oc=5"
+   }
+  ],
   "enriched": true,
   "sections": [
    "lending"
@@ -22070,6 +22080,10 @@
    {
     "source": "AP News",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5"
+   },
+   {
+    "source": "The Lewiston Tribune",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVE9RamZWOTBCcXJPQWhwZERKMjF1X0pnZkRmY29waGxMMkd5aHZ2cE1kRWtXQ1h1ckNPeWZ1Y09UYjZja1U1RlFjQy1jcFhFVUM4a3JQa3RVd3BUQzc4c0gwX0k0YUVUaDE5NjlJb1pFRC1BSzR3MFNzb2RtY2ZjTENxZWVDLVJNRDJ0aWZQc19DdUtrWTBSblRBa21QMnRtc0M4aUxZVQ?oc=5"
    }
   ],
   "enriched": true,
@@ -145498,45 +145512,6 @@
   "issuer": null,
   "nyc": null,
   "data_points": [],
-  "low_confidence": null,
-  "enrich_v": 3
- },
- {
-  "id": "33e3b74481fb",
-  "url": "https://www.doctorofcredit.com/staples-no-purchase-fee-on-200-visa-gift-cards-10-31-11-6-limit-5/",
-  "title": "Staples: No Purchase Fee On $200 Visa Gift Cards (11/15/26 – 1/2/27)",
-  "source": "Doctor of Credit",
-  "via": null,
-  "source_type": "rss",
-  "published": "2026-12-13T20:45:28Z",
-  "fetched": "2026-12-14T02:02:06Z",
-  "summary": "",
-  "hint": "community",
-  "also": [],
-  "enriched": true,
-  "sections": [
-   "community"
-  ],
-  "subcategory": null,
-  "companies": [
-   "Staples",
-   "Visa"
-  ],
-  "relevance": 1,
-  "breaking": false,
-  "summary_ai": "Staples stores are waiving the purchase fee on $200 Visa gift cards during a short holiday window.",
-  "take_kind": null,
-  "take": null,
-  "why": "Staples stores are waiving the purchase fee on $200 Visa gift cards during a short holiday window.",
-  "partner": null,
-  "benefit_move": false,
-  "benefit_type": null,
-  "issuer": null,
-  "nyc": null,
-  "data_points": [
-   "$200 Visa gift cards",
-   "11/15/26 to 1/2/27"
-  ],
   "low_confidence": null,
   "enrich_v": 3
  },
@@ -275133,37 +275108,6 @@
   "take_kind": null,
   "take": null,
   "why": "A job posting for a Chanel client care program manager based in Hong Kong.",
-  "partner": null,
-  "benefit_move": false,
-  "benefit_type": null,
-  "issuer": null,
-  "nyc": null,
-  "data_points": [],
-  "low_confidence": null,
-  "enrich_v": 3
- },
- {
-  "id": "5757fec2708f",
-  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pNktuQlgwVHhZeDU2dy1rU1VSOVhXNzlOZlJlbmxhTHJISGc4bW44c3p5elhUaG1iRnlMTFE1VXgtRmtGM0JlTA?oc=5",
-  "title": "Markets",
-  "source": "Bloomberg.com",
-  "via": "Google News: site:bloomberg.com luxury OR \"credit card\"",
-  "source_type": "gnews",
-  "published": "2026-12-06T00:19:39Z",
-  "fetched": "2026-12-06T18:47:23Z",
-  "summary": "",
-  "hint": null,
-  "also": [],
-  "enriched": true,
-  "sections": [],
-  "subcategory": null,
-  "companies": [],
-  "relevance": 1,
-  "breaking": false,
-  "summary_ai": "A generic Bloomberg markets headline with no details, so the underlying story cannot be determined.",
-  "take_kind": null,
-  "take": null,
-  "why": "A generic Bloomberg markets headline with no details, so the underlying story cannot be determined.",
   "partner": null,
   "benefit_move": false,
   "benefit_type": null,
