@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T10:51:25Z",
+ "checked": "2026-12-21T12:41:41Z",
  "sources": [
   {
    "name": "WSJ Markets",
@@ -8,7 +8,7 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -18,7 +18,7 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -28,7 +28,7 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -38,7 +38,7 @@
    "ok": true,
    "count": 4,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -46,9 +46,9 @@
    "url": "https://www.cnbc.com/id/10000116/device/rss/rss.html",
    "type": "rss",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -58,7 +58,7 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -68,7 +68,7 @@
    "ok": true,
    "count": 2,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -78,7 +78,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -86,9 +86,9 @@
    "url": "https://www.finextra.com/rss/headlines.aspx",
    "type": "rss",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -99,7 +99,7 @@
    "count": 0,
    "error": "ValueError: unparseable feed: <unknown>:12:41: not well-formed (invalid token)",
    "last_ok": null,
-   "fail_streak": 76
+   "fail_streak": 77
   },
   {
    "name": "Retail Dive",
@@ -108,7 +108,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -118,7 +118,7 @@
    "ok": true,
    "count": 2,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -128,7 +128,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -136,9 +136,9 @@
    "url": "https://skift.com/feed/",
    "type": "rss",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -149,7 +149,7 @@
    "count": 0,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://jingdaily.com/feed",
    "last_ok": null,
-   "fail_streak": 76
+   "fail_streak": 77
   },
   {
    "name": "Eater NY",
@@ -158,7 +158,7 @@
    "ok": true,
    "count": 5,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -168,7 +168,7 @@
    "ok": true,
    "count": 15,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -176,9 +176,9 @@
    "url": "https://frequentmiler.com/feed/",
    "type": "rss",
    "ok": true,
-   "count": 19,
+   "count": 18,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -186,9 +186,9 @@
    "url": "https://thepointsguy.com/feed/",
    "type": "rss",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -198,7 +198,7 @@
    "ok": true,
    "count": 25,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -209,16 +209,16 @@
    "count": 0,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/CreditCards/top/.rss?t=day",
    "last_ok": null,
-   "fail_streak": 76
+   "fail_streak": 77
   },
   {
    "name": "Google News: \"credit card\" (Amex OR \"American Express\") (Platinum OR Cent",
    "url": "https://news.google.com/rss/search?q=%22credit+card%22+%28Amex+OR+%22American+Express%22%29+%28Platinum+OR+Centurion+OR+benefits%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 39,
+   "count": 42,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -228,7 +228,7 @@
    "ok": true,
    "count": 9,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -236,9 +236,9 @@
    "url": "https://news.google.com/rss/search?q=%22Venture+X%22+OR+%22Capital+One%22+premium+card+lounge+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 13,
+   "count": 14,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -246,9 +246,9 @@
    "url": "https://news.google.com/rss/search?q=Citi+Strata+OR+%22Citi+card%22+premium+benefits+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -256,9 +256,9 @@
    "url": "https://news.google.com/rss/search?q=Bilt+card+OR+%22Bilt+Rewards%22+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 10,
+   "count": 11,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -268,7 +268,7 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -278,7 +278,7 @@
    "ok": true,
    "count": 6,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -288,7 +288,7 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -296,9 +296,9 @@
    "url": "https://news.google.com/rss/search?q=unveil+OR+launches+new+%22credit+card%22+rewards+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 12,
+   "count": 13,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -306,9 +306,9 @@
    "url": "https://news.google.com/rss/search?q=%22Bread+Financial%22+OR+Synchrony+OR+Barclays+card+partner+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -318,7 +318,7 @@
    "ok": true,
    "count": 2,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -326,9 +326,9 @@
    "url": "https://news.google.com/rss/search?q=site%3Aglobenewswire.com+credit+card+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 8,
+   "count": 10,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -338,7 +338,7 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -348,7 +348,7 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -356,9 +356,9 @@
    "url": "https://news.google.com/rss/search?q=site%3Anerdwallet.com+new+credit+card+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 11,
+   "count": 10,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -368,7 +368,7 @@
    "ok": true,
    "count": 4,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -376,9 +376,9 @@
    "url": "https://news.google.com/rss/search?q=credit+card+%22annual+fee%22+increase+OR+refresh+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 9,
+   "count": 10,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -386,9 +386,9 @@
    "url": "https://news.google.com/rss/search?q=airport+lounge+credit+card+new+opening+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 39,
+   "count": 41,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -398,7 +398,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -408,7 +408,7 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -418,7 +418,7 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -428,7 +428,7 @@
    "ok": true,
    "count": 5,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -438,7 +438,7 @@
    "ok": true,
    "count": 47,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -446,9 +446,9 @@
    "url": "https://news.google.com/rss/search?q=site%3Abusinessoffashion.com+luxury+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 39,
+   "count": 38,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -456,9 +456,9 @@
    "url": "https://news.google.com/rss/search?q=site%3Avoguebusiness.com+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 16,
+   "count": 17,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -468,7 +468,7 @@
    "ok": true,
    "count": 58,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -476,9 +476,9 @@
    "url": "https://news.google.com/rss/search?q=Sotheby%27s+OR+Christie%27s+auction+results+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 52,
+   "count": 18,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -488,7 +488,7 @@
    "ok": true,
    "count": 2,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -496,9 +496,9 @@
    "url": "https://news.google.com/rss/search?q=New+York+restaurant+opening+chef+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 56,
+   "count": 58,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -506,9 +506,9 @@
    "url": "https://news.google.com/rss/search?q=credit+card+delinquencies+OR+charge-offs+consumer+credit+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 22,
+   "count": 23,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -518,18 +518,18 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
    "name": "Google News: Olshan luxury contracts Manhattan",
    "url": "https://news.google.com/rss/search?q=Olshan+luxury+contracts+Manhattan+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": null,
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Olshan+luxury+contracts+Manhattan+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "last_ok": "2026-12-21T10:51:25Z",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   {
    "name": "Google News: personal loans lender partnership OR launch",
@@ -538,7 +538,7 @@
    "ok": true,
    "count": 17,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -548,7 +548,7 @@
    "ok": true,
    "count": 5,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -556,9 +556,9 @@
    "url": "https://news.google.com/rss/search?q=%22buy+now+pay+later%22+card+OR+bank+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -568,7 +568,7 @@
    "ok": true,
    "count": 9,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -578,7 +578,7 @@
    "ok": true,
    "count": 37,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -586,9 +586,9 @@
    "url": "https://news.google.com/rss/search?q=%22Wells+Fargo%22+Autograph+OR+%22Active+Cash%22+OR+%22Wells+Fargo+Rewards%22+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -598,7 +598,7 @@
    "ok": true,
    "count": 9,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -608,7 +608,7 @@
    "ok": true,
    "count": 60,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   },
   {
@@ -616,9 +616,9 @@
    "url": "https://news.google.com/rss/search?q=site%3Abloomberg.com+luxury+OR+%22credit+card%22+when%3A2d&hl=en-US&gl=US&ceid=US:en",
    "type": "gnews",
    "ok": true,
-   "count": 34,
+   "count": 42,
    "error": null,
-   "last_ok": "2026-12-21T10:51:25Z",
+   "last_ok": "2026-12-21T12:41:41Z",
    "fail_streak": 0
   }
  ]

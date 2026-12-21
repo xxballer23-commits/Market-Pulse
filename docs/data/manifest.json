@@ -4,7 +4,7 @@
   "2026-12"
  ],
  "feed_days": 45,
- "feed_count": 14866,
+ "feed_count": 15239,
  "sections": [
   {
    "id": "premium_cards",
@@ -51,21 +51,14 @@
   "curator_github": "xxballer23-commits",
   "url": "https://xxballer23-commits.github.io/Market-Pulse/"
  },
- "last_sweep": "2026-12-21T10:51:31Z",
+ "last_sweep": "2026-12-21T12:44:47Z",
  "last_sweep_stats": {
-  "new": 208,
-  "merged": 11,
-  "sources_ok": 59,
+  "new": 87,
+  "merged": 4,
+  "sources_ok": 58,
   "sources": 62
  },
  "last_digest": "2026-12-19T01:17:13Z",
- "llm_error": {
-  "task": "digest_monday",
-  "type": "AuthenticationError",
-  "status": 401,
-  "message": "401 invalid x-api-key (request_id: req_011CiEk6gXkmojNkXdvhWqMg, path: /v1/messages, type: authentication_error)",
-  "at": "2026-12-21T10:51:42Z"
- },
  "living_errors": {
   "refresh_watchlist": {
    "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiEk6XKrwRBvz8QjtFdn9, path: /v1/messages, type: authentication_error)",

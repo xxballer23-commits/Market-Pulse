@@ -1036,6 +1036,28 @@
      "model": "claude-haiku-5-5"
     }
    }
+  },
+  "2026-12-21": {
+   "input_tokens": 139279,
+   "output_tokens": 173501,
+   "web_searches": 0,
+   "calls": 39,
+   "by_task": {
+    "enrich": {
+     "calls": 38,
+     "input_tokens": 121727,
+     "output_tokens": 168457,
+     "web_searches": 0,
+     "model": "claude-haiku-5-5"
+    },
+    "cluster": {
+     "calls": 1,
+     "input_tokens": 17552,
+     "output_tokens": 5044,
+     "web_searches": 0,
+     "model": "claude-haiku-5-5"
+    }
+   }
   }
  }
 }
