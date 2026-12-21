@@ -1,6 +1,119 @@
 {
  "entries": [
   {
+   "digest_id": "2026-12-21-radar",
+   "kind": "weekly",
+   "date": "2026-12-21",
+   "generated": "2026-12-21T12:48:25Z",
+   "intro": "A mixed week: a few real openings (Uber's card search, DoorDash's airline earn tie-up, Resy's access gap) plus new-category signals (bill-pay rewards, padel, bar-association affinity), but several are unconfirmed and most big issuer moves are benchmarks rather than partner leads.",
+   "items": [
+    {
+     "company": "Uber (Uber One)",
+     "what": "Mobility and delivery platform with a large Uber One subscriber base.",
+     "signal": "Reported (WSJ via Doctor of Credit) to be in talks with banks on a new co-brand card for loyal members, after its earlier Barclays card ended in 2021. Unconfirmed, no issuer or terms named.",
+     "why_fit": "Frequent-spend, subscription-anchored base with rides and Eats data. Past card reportedly failed on weak uptake and riskier borrowers, so a premium or affluent-skewed design is the open question (my take).",
+     "angle": "Pitch a premium co-brand with Uber One status, ride credits and Eats credits before an issuer is chosen.",
+     "partner_type": "other",
+     "item_id": "b141aee36a28",
+     "url": "https://www.doctorofcredit.com/uber-planning-on-launching-new-credit-card/",
+     "source": "Doctor of Credit",
+     "published": "2026-12-16T23:06:28Z",
+     "relevance": 4
+    },
+    {
+     "company": "DoorDash",
+     "what": "Food delivery marketplace.",
+     "signal": "Launched an AAdvantage tie-up: 1 mile per $1 on orders of $20 or more, no earning limit. A travel site frames it as beating Delta's Uber Eats deal.",
+     "why_fit": "Delivery is high-frequency spend that loyalty programs now want to capture. DoorDash has shown it will plug into an airline currency (my take).",
+     "angle": "Card-linked DoorDash credit or boosted earn for premium cardholders, co-marketed with DoorDash.",
+     "partner_type": "dining",
+     "item_id": "9cdc2dcde2d0",
+     "url": "https://www.doctorofcredit.com/american-airlines-doordash-launch-partnership-earn-1x-aa-miles-on-20-orders/",
+     "source": "Doctor of Credit",
+     "published": "2026-12-15T17:23:40Z",
+     "relevance": 4
+    },
+    {
+     "company": "PayRewards",
+     "what": "Bill-pay rewards platform that lets businesses earn points on card payments for vendor bills.",
+     "signal": "Added JetBlue TrueBlue as a 1:1 transfer partner, with a 40% bonus and a 2.9% fee, per Frequent Miler.",
+     "why_fit": "Shows a new category of fee-based bridges between card spend and airline points, relevant to business and HNW owner segments (my take).",
+     "angle": "Explore a business-card rewards tie-in that lets cardholders convert rent or vendor payments into points or transfer value.",
+     "partner_type": "fintech",
+     "item_id": "fedf360677b2",
+     "url": "https://frequentmiler.com/payrewards-adds-jetblue-as-a-transfer-partner-with-a-40-transfer-bonus/",
+     "source": "Frequent Miler",
+     "published": "2026-12-17T20:45:50Z",
+     "relevance": 4
+    },
+    {
+     "company": "Resy",
+     "what": "Restaurant reservation platform owned by American Express.",
+     "signal": "Reportedly went dark at about 20,000 restaurant listings, leaving NYC diners scrambling for tables.",
+     "why_fit": "Amex's dining moat runs through Resy, and a gap in its inventory is a window for rival reservation and access partners (my take).",
+     "angle": "Priority dining access via an alternative booking platform or restaurant-group partnership aimed at affluent NYC diners.",
+     "partner_type": "dining",
+     "item_id": "de5df23574be",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHZ4ZlJMTF9jN2FTdUFSNHBJZmVSb18tbkNQN1otOFFGUlV1ZG45ZTVYeEtQVXJPajlTYVFQak1MMTJRN05tTGs0MEh3dGl3X0Z0UTU5TTVhUl9Vb1RYN1ZEY1dpVEVPakhGalpjclRjeVBUMFpUSzZtRGxDV1pfNnhTcC1ZSkpGWkJF?oc=5",
+     "source": "AOL.com",
+     "published": "2026-12-17T17:09:06Z",
+     "relevance": 4
+    },
+    {
+     "company": "Dragonpass",
+     "what": "Global lounge and lifestyle benefits network.",
+     "signal": "Launched a padel program with Visa across Asia-Pacific.",
+     "why_fit": "Padel is a fast-growing, affluent-skewing sport, and Dragonpass is already a card-benefit distributor (my take).",
+     "angle": "Bundled padel court access or club memberships as a lifestyle perk for premium cardholders.",
+     "partner_type": "sporting",
+     "item_id": "9fbc1444dceb",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wVFVqOW1lOFFGZnpBaE00M1lNUUJUdE5PSW9oSGdhSEdEWU5uUTdGbEx5LW5sbjBLRGoyLUR3eHV0MWJkd1daVXRmRnNMZEJYU3BVQWNCakg?oc=5",
+     "source": "Taiwan News",
+     "published": "2026-12-15T10:20:00Z",
+     "relevance": 4
+    },
+    {
+     "company": "Rove Dining",
+     "what": "Dining rewards program paying miles at restaurants.",
+     "signal": "Raised minimum earn to 5X miles, 10X at new restaurants, and is adding 20,000 new dining outlets.",
+     "why_fit": "A dining network with scale and rich earn that could plug into card rewards currencies (my take).",
+     "angle": "Dining-network partnership offering boosted card earn or statement credits at Rove outlets.",
+     "partner_type": "dining",
+     "item_id": "0fa11ee93d2b",
+     "url": "https://frequentmiler.com/rove-dining-offering-minimum-5x-miles-going-forward-10x-at-new-restaurants-20k-new-dining-outlets/",
+     "source": "Frequent Miler",
+     "published": "2026-12-16T13:45:39Z",
+     "relevance": 4
+    },
+    {
+     "company": "Southwest Airlines",
+     "what": "US carrier with a large co-brand card base.",
+     "signal": "Plans its first US airport lounges, per Travel And Tour World. Separate reporting says rewards changes from January 2027 could cut points value by about 43%.",
+     "why_fit": "A carrier building lounges and resetting rewards is in a deal-making posture, and lounge access is a classic premium card benefit (my take).",
+     "angle": "Lounge access or discounted passes as a cardholder benefit, plus a retention-focused offer for disrupted Southwest loyalists.",
+     "partner_type": "lounge",
+     "item_id": "679c05271005",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYlA0ei1vY0lRTUx6VUc3dE84MEJpX2hVd2JycWtuRjU1eFlmSUxSRlVXQ3dzYTl2c3QwOFR2Tkw3QjV5TnVBTEJtS1ZOT3RlWDdBQnpNQnZ3YVhtVFozZzJWdVJsQU9OODBrLXJTcTFtOEFSY2NhTjF5RU9MaDdRSEpsNDA0enVBN1FnNTQ5OGQ2U1dLeHFpRXNJSmdJVHUzZ3ctYWQ0WU9RcjV4VWJvTFRVMzRLQQ?oc=5",
+     "source": "Travel And Tour World",
+     "published": "2026-12-19T18:05:58Z",
+     "relevance": 4
+    },
+    {
+     "company": "Mercantile Partners / State Bar of Michigan",
+     "what": "Affinity card program manager working with professional associations.",
+     "signal": "Launched Amex small business cards with the State Bar of Michigan, and earlier with the National Society of Accountants.",
+     "why_fit": "Repeatable template for reaching professionals (lawyers, CPAs, doctors) with high incomes and business spend (my take).",
+     "angle": "Association-endorsed small business card with member-specific benefits, starting with bar, CPA or medical societies.",
+     "partner_type": "other",
+     "item_id": "de084e3ea228",
+     "url": "https://www.pymnts.com/credit-cards/2026/american-express-and-mercantile-launch-business-card-for-michigan-law-firms/",
+     "source": "PYMNTS",
+     "published": "2026-12-18T01:52:31Z",
+     "relevance": 4
+    }
+   ]
+  },
+  {
    "digest_id": "2026-12-18-radar_update",
    "kind": "update",
    "date": "2026-12-18",

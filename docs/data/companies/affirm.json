@@ -1,7 +1,24 @@
 {
  "name": "Affirm",
  "slug": "affirm",
- "watch": null,
+ "watch": {
+  "name": "Affirm",
+  "slug": "affirm",
+  "category": "fintech",
+  "what": "BNPL lender that just signed Farfetch for luxury checkout financing and received FDIC approval to establish its own bank.",
+  "why_fit": "Pay-over-time at luxury checkout competes for high-ticket affluent spend; an own-bank charter may change its funding and partner terms.",
+  "status": "signed",
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "status": "signed",
+    "note": "Signed Farfetch deal in the US, UK and Canada. FDIC bank approval could shift embedded lending terms.",
+    "url": "https://www.pymnts.com/bnpl/2026/affirm-partners-with-farfetch-to-bring-bnpl-to-luxury-shoppers/"
+   }
+  ]
+ },
  "vets": [],
  "items": [
   {

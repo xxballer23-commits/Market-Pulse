@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-14T10:54:45Z",
+ "updated": "2026-12-21T12:46:50Z",
  "entries": [
-  {
-   "date": "2026-11-30",
-   "title": "Miami Art Week begins (runs through Dec 6, anchored by Art Basel Miami Beach)",
-   "type": "event",
-   "company": null,
-   "url": "https://themiamiguide.com/art-basel-miami/",
-   "confirmed": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Art Basel Miami Beach VIP preview days begin (Dec 2-3). Global Lead Partner is UBS",
-   "type": "event",
-   "company": null,
-   "url": "https://www.artbasel.com/stories/art-basel-announces-exhibitors-and-a-reconfigured-showfloor-for-miami-beach-2026?lang=en",
-   "confirmed": true
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Art Basel Miami Beach public days (Dec 4-6), Miami Beach Convention Center",
-   "type": "event",
-   "company": null,
-   "url": "https://www.artbasel.com/miami-beach",
-   "confirmed": true
-  },
   {
    "date": "2026-12-08",
    "title": "Goldman Sachs US Financial Services Conference, New York (Dec 8-9 per company announcements). Goldman CFO speaks Dec 8 at about 10am ET; Fifth Third and Blackstone present Dec 9. Check for card issuer and network sessions",
@@ -106,28 +82,28 @@
    "confirmed": false
   },
   {
-   "date": "2027-01-19",
-   "title": "Capital One Q4 2026 earnings (one aggregator shows Jan 19 after market close; other sources say only 'late January'; company has not confirmed)",
-   "type": "earnings",
-   "company": "Capital One",
-   "url": "https://stockinvest.us/earnings-report/0HT4.L",
-   "confirmed": false
-  },
-  {
    "date": "2027-01-20",
-   "title": "Synchrony Q4 2026 earnings (estimated; last year's Q4 release was Jan 27, 2026, 2026 Q4 date not yet found)",
+   "title": "Synchrony Q4 2026 earnings (estimated; last year's Q4 release was Jan 27, 2026, 2026 Q4 date not yet announced)",
    "type": "earnings",
    "company": "Synchrony",
-   "url": "https://www.sec.gov/Archives/edgar/data/1601712/000160171226000003/syf-20260127.htm",
+   "url": "https://investors.synchrony.com/",
    "confirmed": false
   },
   {
-   "date": "2027-01-22",
-   "title": "American Express Q4 2026 earnings (estimated; company has announced call dates only through Q3 2026, and one aggregator lists Jan 29)",
+   "date": "2027-01-26",
+   "title": "Capital One Q4 2026 earnings (release about 4:05pm ET, call 5:00pm ET). Company-confirmed Dec 17",
    "type": "earnings",
-   "company": "American Express",
-   "url": "https://www.tipranks.com/stocks/axp/earnings",
-   "confirmed": false
+   "company": "Capital One",
+   "url": "https://investor.capitalone.com/news-releases/news-release-details/capital-one-financial-corporation-webcast-conference-call-86",
+   "confirmed": true
+  },
+  {
+   "date": "2027-01-26",
+   "title": "Visa 2027 annual meeting of shareholders (8:30am PT, virtual)",
+   "type": "event",
+   "company": "Visa",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001403161/000130817926000453/v_courtesy-pdf.pdf",
+   "confirmed": true
   },
   {
    "date": "2027-01-28",
@@ -139,7 +115,7 @@
   },
   {
    "date": "2027-01-28",
-   "title": "Mastercard Q4 2026 earnings (before the open; TipRanks lists as confirmed, MarketBeat lists as estimated)",
+   "title": "Mastercard Q4 2026 earnings (before the open; TipRanks lists as confirmed, MarketBeat lists as estimated, company announcement not found)",
    "type": "earnings",
    "company": "Mastercard",
    "url": "https://tipranks.com/stocks/ma/earnings?amp=",
@@ -147,11 +123,19 @@
   },
   {
    "date": "2027-01-28",
-   "title": "Visa fiscal Q1 2027 earnings (tentative, not company-confirmed)",
+   "title": "Visa fiscal Q1 2027 earnings (tentative; not company-confirmed, one aggregator shows Jan 27)",
    "type": "earnings",
    "company": "Visa",
-   "url": "https://www.investing.com/news/stock-market-news/visa-earnings-analysis-questions-answered-and-next-catalysts-93CH-4980277",
+   "url": "https://www.investing.com/equities/visa-inc-earnings",
    "confirmed": false
+  },
+  {
+   "date": "2027-01-29",
+   "title": "American Express Q4 and full-year 2026 earnings (release about 7:00am ET, call 8:30am ET). Company-confirmed Dec 17",
+   "type": "earnings",
+   "company": "American Express",
+   "url": "https://ir.americanexpress.com/events/default.aspx",
+   "confirmed": true
   },
   {
    "date": "2027-01-29",

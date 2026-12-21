@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-14T10:54:14Z",
+ "updated": "2026-12-21T12:46:11Z",
  "entries": [
   {
    "name": "Carbone",
    "type": "restaurant",
    "location": "New York, NY",
-   "window": "Tables release on Resy 30 days ahead at 10am ET. The venue also takes email requests and does not accept walk-ins. Prime slots go within minutes of the drop.",
+   "window": "Tables release on Resy 30 days ahead at 10am ET. The venue also takes email requests and does not accept walk-ins. Prime slots go within minutes of the drop. Resy had a platform-wide outage Dec 16 to 17 and restored service Dec 17 to 18, so check that your booking shows in the app.",
    "next_open": null,
    "event_date": null,
    "cadence": "30 days out at 10am ET (Resy)",
    "url": "https://happy-hour.nyc/deals/hardest-reservations-nyc",
-   "note": "Re-confirmed Dec 2026 by two trackers. Lunch is the easier slot. Release is daily, so a given date opens 30 days earlier."
+   "note": "Lunch is the easier slot. Release is daily, so a given date opens 30 days earlier. Confirm any existing Resy booking directly with the venue after the outage."
   },
   {
    "name": "Torrisi",
@@ -32,7 +32,7 @@
    "event_date": null,
    "cadence": "21 days out at 9am ET (Resy)",
    "url": "https://happy-hour.nyc/deals/hardest-reservations-nyc",
-   "note": "Re-confirmed Dec 2026. Monkey Bar, from the same group, drops on the same 21 day, 9am window. Verification is a relationship lever."
+   "note": "Monkey Bar, from the same group, drops on the same 21 day, 9am window. Verification is a relationship lever."
   },
   {
    "name": "Tatiana",
@@ -87,7 +87,7 @@
    "event_date": null,
    "cadence": "30 days out at 9am ET (OpenTable only)",
    "url": "https://happy-hour.nyc/deals/hardest-reservations-nyc",
-   "note": "From the Don Angie chefs. Not re-verified this run."
+   "note": "From the Don Angie chefs. Not re-verified this run. OpenTable was not affected by the Resy outage."
   },
   {
    "name": "Four Kings",
@@ -203,12 +203,12 @@
    "name": "Super Bowl LXI",
    "type": "event",
    "location": "SoFi Stadium, Inglewood, CA",
-   "window": "On Location, the NFL's official hospitality provider, is the only official source for ticket and hospitality packages. All its packages include hospitality. Packages went on general sale September 9 after a presale, and On The Fifty sold out in presales.",
+   "window": "On Location, the NFL's official hospitality provider, calls itself the only source for official tickets with premium seat locations, and all its packages include hospitality. Packages went on general sale September 9 after a presale, and On The Fifty sold out in presales. Studio 61 concerts run February 12 and 13 at the Hollywood Palladium.",
    "next_open": null,
    "event_date": "2027-02-14",
    "cadence": null,
    "url": "https://onlocationexp.com/nfl/super-bowl-tickets",
-   "note": "Studio 61 concerts run February 12 and 13 at the Hollywood Palladium. Price points were not re-checked, so verify live."
+   "note": "A separate On Location page lists Mumford & Sons and Foo Fighters for the Studio 61 weekend. Price points were not re-checked, so verify live."
   },
   {
    "name": "Omni Pontoque Resort at Punta de Mita",
@@ -236,7 +236,7 @@
    "name": "F1 Japanese Grand Prix 2027",
    "type": "event",
    "location": "Suzuka, Japan",
-   "window": "Four day tickets (Thursday to Sunday) are on sale at the promoter's site. Some grandstands show only a handful of seats left.",
+   "window": "Four day tickets (Thursday to Sunday) are on sale at the promoter's site. Some grandstands show only a handful of seats left. A tracker dates Suzuka's regular sale opening to November 15, 2026.",
    "next_open": null,
    "event_date": "2027-04-09",
    "cadence": null,
@@ -266,17 +266,6 @@
    "note": "Race weekend is June 4 to 6. Not re-verified this run, so confirm current availability."
   },
   {
-   "name": "Art Basel (Basel) 2027",
-   "type": "event",
-   "location": "Messe Basel, Basel, Switzerland",
-   "window": "Public days run June 17 to 20, 2027. As of this run, Art Basel's page still says ticket information will be shown soon and offers a sign up for on-sale alerts. Preview Days on June 15 and 16 are by named VIP card, issued by the fair and by galleries, and cannot be bought.",
-   "next_open": null,
-   "event_date": "2027-06-17",
-   "cadence": null,
-   "url": "https://www.artbasel.com/basel/buy-tickets?lang=en",
-   "note": "No on-sale date or 2027 pricing published yet. For reference, a 2026 day ticket was CHF 69 per a third-party guide. Buy only through Art Basel's own shop. VIP card access runs through gallery relationships, a possible partnership angle."
-  },
-  {
    "name": "Royal Ascot 2027",
    "type": "event",
    "location": "Ascot, UK",
@@ -286,6 +275,17 @@
    "cadence": null,
    "url": "https://www.sportonspec.co.uk/event/horse-racing-royal-ascot/",
    "note": "Confirm 2027 prices with Ascot. Not re-verified this run."
+  },
+  {
+   "name": "Art Basel (Basel) 2027",
+   "type": "event",
+   "location": "Messe Basel, Basel, Switzerland",
+   "window": "Public days run June 17 to 20, 2027. As of the last check, Art Basel's page still says ticket information will be shown soon and offers a sign up for on-sale alerts. Preview Days on June 15 and 16 are by named VIP card, issued by the fair and by galleries, and cannot be bought.",
+   "next_open": null,
+   "event_date": "2027-06-17",
+   "cadence": null,
+   "url": "https://www.artbasel.com/basel/buy-tickets?lang=en",
+   "note": "No on-sale date or 2027 pricing published yet (re-search found nothing new). For reference, a 2025 day ticket was CHF 69 per a third-party listing. Buy only through Art Basel's own shop. VIP card access runs through gallery relationships, a possible partnership angle."
   },
   {
    "name": "F1 British Grand Prix 2027",
@@ -324,12 +324,12 @@
    "name": "F1 Las Vegas Grand Prix 2027",
    "type": "event",
    "location": "Las Vegas, NV",
-   "window": "Primary sale details for 2027 were not confirmed this run. The official site was promoting 2027 Grand Prix Plaza attraction tickets, and resale sites list 2027 race day tickets and 2 and 3 day passes. In prior years the promoter ran an Amex member presale ahead of general sale.",
+   "window": "The official site says it is accepting deposits for 2027 to access the best available pricing, and it also promoted Grand Prix Plaza attraction tickets on Dec 9. One tracker reported no primary race ticket on-sale date as of late October, and says F1's ticket and hospitality stores run waitlists with pre-sale access. In 2026 the order was deposits, then a 48 hour Amex presale, then public sale, and the 2027 order has not been published.",
    "next_open": null,
    "event_date": "2027-11-18",
    "cadence": null,
    "url": "https://www.f1lasvegasgp.com/",
-   "note": "Race weekend is November 18 to 20. Resale prices seen from roughly 200 USD (Thursday) to 3,000 USD or more for grandstand seats. The earlier deposit offer was not re-confirmed. Buy primary where possible."
+   "note": "Race weekend is November 18 to 20. Resale listings show Thursday from roughly 200 USD, 3 day passes from roughly 870 to 960 USD, and a Saturday grandstand around 2,800 to 3,500 USD. Put down the deposit and join the waitlist for priority. Buy primary where possible."
   }
  ]
 }

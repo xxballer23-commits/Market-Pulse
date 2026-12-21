@@ -58,27 +58,6 @@
   "sources_ok": 58,
   "sources": 62
  },
- "last_digest": "2026-12-19T01:17:13Z",
- "living_errors": {
-  "refresh_watchlist": {
-   "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiEk6XKrwRBvz8QjtFdn9, path: /v1/messages, type: authentication_error)",
-   "at": "2026-12-21T10:51:40Z"
-  },
-  "refresh_benefits": {
-   "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiEk6ZA1Eb4D7E778NQTb, path: /v1/messages, type: authentication_error)",
-   "at": "2026-12-21T10:51:40Z"
-  },
-  "refresh_booking": {
-   "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiEk6arwtCrHA7x4Bpdu6, path: /v1/messages, type: authentication_error)",
-   "at": "2026-12-21T10:51:40Z"
-  },
-  "refresh_dashboard": {
-   "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiEk6cbsX28VGKin93QJM, path: /v1/messages, type: authentication_error)",
-   "at": "2026-12-21T10:51:41Z"
-  },
-  "refresh_calendar": {
-   "error": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CiEk6e2SJYCbFGzExVKzp, path: /v1/messages, type: authentication_error)",
-   "at": "2026-12-21T10:51:41Z"
-  }
- }
+ "last_digest": "2026-12-21T12:48:28Z",
+ "living_errors": {}
 }

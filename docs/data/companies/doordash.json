@@ -1,7 +1,24 @@
 {
  "name": "DoorDash",
  "slug": "doordash",
- "watch": null,
+ "watch": {
+  "name": "DoorDash",
+  "slug": "doordash",
+  "category": "dining",
+  "what": "Food delivery platform that launched an AAdvantage tie-up earning 1 mile per $1 on orders of $20 or more.",
+  "why_fit": "Delivery is becoming a miles-earning category and a possible card-linked dining spend and credit partner.",
+  "status": "signed",
+  "added": "2026-12-21",
+  "updated": "2026-12-21",
+  "history": [
+   {
+    "date": "2026-12-21",
+    "status": "signed",
+    "note": "Announced with American Airlines this week (airline loyalty deal, not a card issuer deal). Test whether DoorDash would co-market with an issuer.",
+    "url": "https://frequentmiler.com/american-airlines-doordash-launch-partnership-earn-1-mile-per-1-when-spending-20/"
+   }
+  ]
+ },
  "vets": [],
  "items": [
   {

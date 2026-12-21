@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:54:28Z",
+ "updated": "2026-12-21T12:46:29Z",
  "indicators": [
   {
    "id": "citi_luxury_spend",
@@ -85,6 +85,15 @@
      "note": "Week of Nov 30 to Dec 6. Up 10 from the prior week. 19 were trophy deals asking $10M+, the most since March 2013. Priciest was a 125 Perry Street penthouse asking $85M.",
      "url": "https://wisevoter.com/world/us/ny/new-york-city/2026/12/07/manhattan-trophy-property-contracts-week",
      "added": "2026-12-07"
+    },
+    {
+     "period": "2026-W50",
+     "date": "2026-12-13",
+     "value": 31.0,
+     "display": "31 contracts",
+     "note": "Week of Dec 7 to Dec 13. Down 7 from 38 the prior week, which had 19 trophy deals. Five deals asked $10M+. Priciest was 200 West 88th Street PHB, asking $18.3M.",
+     "url": "https://therealdeal.com/new-york/2026/12/14/nortcos-uws-penthouse-snags-manhattans-top-contract/",
+     "added": "2026-12-21"
     }
    ],
    "group": "real_estate"
@@ -165,6 +174,15 @@
      "note": "191 of 201 lots sold for $33.5M with fees, Sotheby's second-highest New York watch sale. Christie's (Dec 4) and Phillips (Dec 5-6) both sold 100%.",
      "url": "https://www.hautetime.com/sothebys-important-watches-new-york-results-2026/",
      "added": "2026-12-14"
+    },
+    {
+     "period": "Sotheby's December Design sales 2026",
+     "date": "2026-12-17",
+     "value": 96.0,
+     "display": "96% sell-through",
+     "note": "Five dedicated design sales totaled $73M versus a $56M high estimate. Sotheby's full-year auction sell-through was 89%. Period end date is approximate.",
+     "url": "https://www.artnews.com/art-news/market/sothebys-achieves-record-design-total-with-276-7-m-2026-1234810620/",
+     "added": "2026-12-21"
     }
    ],
    "group": "auction"
