@@ -1,6 +1,36 @@
 {
  "entries": [
   {
+   "id": "2026-12-22-update",
+   "type": "update",
+   "product": "briefing",
+   "date": "2026-12-22",
+   "title": "Briefing Update, Tue Dec 22",
+   "file": "digests/2026-12-22-update.md",
+   "generated": "2026-12-22T10:53:29Z",
+   "item_count": 12,
+   "high_signal": 12,
+   "item_ids": [
+    "c40356ae94c0",
+    "59f8c847c35c",
+    "8fdc25fda7c4",
+    "8809c3062d38",
+    "177c61d2919a",
+    "5029d2e38f7c",
+    "54e5234ea7ac",
+    "113068d6d357",
+    "4df674637b44",
+    "d77016535f18",
+    "aa93290dfa63",
+    "6149e2cd215a"
+   ],
+   "curator": "Jackson Cummiskey",
+   "status": "draft",
+   "cut": "internal",
+   "sources": 6,
+   "unverified_links_removed": 0
+  },
+  {
    "id": "2026-12-21-radar",
    "type": "radar",
    "product": "radar",
