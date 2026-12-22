@@ -1114,6 +1114,28 @@
      "model": "claude-sonnet-5-5"
     }
    }
+  },
+  "2026-12-22": {
+   "input_tokens": 91028,
+   "output_tokens": 94124,
+   "web_searches": 0,
+   "calls": 24,
+   "by_task": {
+    "enrich": {
+     "calls": 23,
+     "input_tokens": 72745,
+     "output_tokens": 90997,
+     "web_searches": 0,
+     "model": "claude-haiku-5-5"
+    },
+    "cluster": {
+     "calls": 1,
+     "input_tokens": 18283,
+     "output_tokens": 3127,
+     "web_searches": 0,
+     "model": "claude-haiku-5-5"
+    }
+   }
   }
  }
 }
