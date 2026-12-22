@@ -1,56 +1,35 @@
 {
- "name": "Air France KLM",
+ "name": "Air France/KLM",
  "slug": "air-france-klm",
  "watch": null,
  "vets": [],
  "items": [
   {
-   "id": "fd917074284b",
-   "title": "[Expired] New Air France KLM Credit Card Offer [Up to 100K Bonus Miles and 100 XP]",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWXRsdW9neTlKX3BlemYtQjZfWXJHSlloQ2VWa0c1cXFXS3RkdThQRzFEOG1sZWJNM2hyMUpHODI4ZDJUYWVwaDk4QjlQYVQ1UXJ0WEZDRFQ1TDVKeVVEQkFGMl81RlBiaXV6NU5JMXhOS3BYYUIwaGdiZHZYMDlILVVR?oc=5",
-   "source": "Upgraded Points",
-   "source_type": "gnews",
-   "published": "2026-12-14T14:39:22Z",
-   "relevance": 2,
-   "why": "An Air France KLM credit card offer of up to 100,000 bonus miles has expired.",
-   "summary_ai": "An Air France KLM credit card offer of up to 100,000 bonus miles has expired.",
-   "take": null,
-   "take_kind": null,
-   "partner": null,
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": null,
+   "id": "943bedd62d8f",
+   "title": "(Extended) Air France/KLM Amex Offer: Spend $1,500 & get $150 back",
+   "url": "https://frequentmiler.com/air-france-klm-amex-offer-spend-1500-get-150-back/",
+   "source": "Frequent Miler",
+   "source_type": "rss",
+   "published": "2026-12-19T13:45:44Z",
+   "relevance": 3,
+   "why": "Track whether targeted versions reach our cardholders; eligibility gaps complicate partner offer planning.",
+   "summary_ai": "The Air France/KLM Amex spend offer now runs through December 31, 2026, and a targeted version also appeared.",
+   "take": "Track whether targeted versions reach our cardholders; eligibility gaps complicate partner offer planning.",
+   "take_kind": "take",
+   "partner": "Air France/KLM",
+   "benefit_move": true,
+   "benefit_type": "offer",
+   "low_confidence": "Targeted offer, eligibility unknown",
    "sections": [
-    "premium_cards"
+    "premium_cards",
+    "community"
    ],
    "breaking": false,
    "data_points": [
-    "Up to 100K bonus miles",
-    "100 XP"
+    "$150 statement credit",
+    "$1,500 spend",
+    "Through Dec 31, 2026"
    ],
-   "also": []
-  },
-  {
-   "id": "ac5f4bd7ef58",
-   "title": "Current welcome offer on the Air France KLM Visa",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MTzVOb1FGU3lrSlA1aWV2MklJQ3FMWGFSZ2pxaWs2U1ZyZzBKVXY3RHlXZlBSeDVWeGlIaV9MempQdURPTG5wZXJuei1oVTRia2hBUTZpX2hGc2xEbUNpZHBQejlCUG5lOUMyOFhyV0d2RWNPd0JvRnlxYw?oc=5",
-   "source": "The Points Guy",
-   "source_type": "gnews",
-   "published": "2026-12-08T08:00:00Z",
-   "relevance": 3,
-   "why": "Map this offer against our airline co-brand welcome bonuses to see where our sign-up value trails the market.",
-   "summary_ai": "The Points Guy reports the current welcome offer on the Air France KLM Visa card.",
-   "take": "Map this offer against our airline co-brand welcome bonuses to see where our sign-up value trails the market.",
-   "take_kind": "take",
-   "partner": "Air France KLM",
-   "benefit_move": true,
-   "benefit_type": "offer",
-   "low_confidence": "Offer end date and eligibility not stated",
-   "sections": [
-    "premium_cards"
-   ],
-   "breaking": false,
-   "data_points": [],
    "also": []
   }
  ]
