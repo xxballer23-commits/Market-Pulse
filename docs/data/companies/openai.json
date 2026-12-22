@@ -5,6 +5,52 @@
  "vets": [],
  "items": [
   {
+   "id": "eb7b2eeb9f09",
+   "title": "Bah Humbug: Amex Just Made Its $300 ChatGPT Credit Harder to Use",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdFlieFZxZG01NHdTWlNFay1LR1VBTVdzLXhIeEh2b0lYb2NOV1FISzBsajUzbWFBVHdrb1pIMFNmekZUdmp3Q1dYNXNCaV9YT1BhQmhwT3BFMmpTT25lSy1HUUtxVkRjOVFYRVZscUd0YTQ0SWdvMHNPR2I2bE5XWkVQUW1KZXlLYXc?oc=5",
+   "source": "Thrifty Traveler",
+   "source_type": "gnews",
+   "published": "2026-12-22T17:11:57Z",
+   "relevance": 4,
+   "why": "Issuers are tightening credit mechanics, so vet redemption friction before building partner credits into our premium cards.",
+   "summary_ai": "American Express changed its $300 ChatGPT credit so it is harder to redeem.",
+   "take": "Issuers are tightening credit mechanics, so vet redemption friction before building partner credits into our premium cards.",
+   "take_kind": "take",
+   "partner": "OpenAI",
+   "benefit_move": true,
+   "benefit_type": "credit",
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$300 ChatGPT credit"
+   ],
+   "also": []
+  },
+  {
+   "id": "24dbc41af438",
+   "title": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVGVCV1VkS0hPcjBCa29CM21teHBIemdSQ3gxU01nWTI0ZnJ6bGdDMUtma09NYlp0eG1idTBkU0FidGhJbDhkWGlRcGZHMExyVzdPZ045dnhaLW5PdXl2ZF9PeTF5bkFMVmhvMnFqYmlLbHBJSVFjb05rOW5FSC10ZkMtS0E5WmpkRlVoTnRvQ1lPRHRFaGZ1bVZhM1M?oc=5",
+   "source": "WSJ",
+   "source_type": "gnews",
+   "published": "2026-12-22T10:30:00Z",
+   "relevance": 1,
+   "why": "WSJ reports Oracle says its AI buildout is fully funded and questions whether OpenAI can match that.",
+   "summary_ai": "WSJ reports Oracle says its AI buildout is fully funded and questions whether OpenAI can match that.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
    "id": "46b905ff089c",
    "title": "Paying a Monthly Fee Won't Get You the Best AI Anymore: Anthropic Blocks Research, OpenAI Goes Invite-Only",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdklGekxwMzE2NVJEd2hBQTRPNEtERUxDa1FhelV2WUwxNllfaHVmREZzME9NRXBBdndoMGpqdFF6WTc5WlhCSkpETWRmbXBrZFNXS2xTb01kQzUyTjJyN3BLSGQyVmxaUmlwY29KMnROVU9LV0pWeVVhdlFkZ19SdGVDTUg4Q1hzeDQxWnYyWUlqZ2xOcHJXWA?oc=5",
