@@ -5,6 +5,56 @@
  "vets": [],
  "items": [
   {
+   "id": "91c3169e89f1",
+   "title": "Amex Updates Terms on How You Can Use the ChatGPT Business Credit",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5eUs2bHc3MDMzXzd3OU9IdFRNb3Jmd240MjdqZGpnb25VLVhWRUJ3dkdfbWNDWmNJanZCMzhaYmZ1a1hULVVLMHd4NUNwSkgtVk9OUUd6d3JIS19mZkNfUkUxWDg5TXVNc1MxZUNmZ1pqYmNtSFFxZw?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-22T22:47:12Z",
+   "relevance": 3,
+   "why": "Track how AI subscription credits get restricted, a lesson for designing our own digital credits.",
+   "summary_ai": "American Express has changed how cardholders can use the ChatGPT Business credit on its cards.",
+   "take": "Track how AI subscription credits get restricted, a lesson for designing our own digital credits.",
+   "take_kind": "take",
+   "partner": "OpenAI",
+   "benefit_move": true,
+   "benefit_type": "credit",
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "5be056b3ac26",
+   "title": "Amex’s ChatGPT benefit now requires minimum of 2 seats",
+   "url": "https://frequentmiler.com/amexs-chatgpt-benefit-now-requires-minimum-of-2-seats/",
+   "source": "Frequent Miler",
+   "source_type": "rss",
+   "published": "2026-12-22T18:45:09Z",
+   "relevance": 4,
+   "why": "Seat minimums can turn a headline credit into a costly sign-up; if we build similar perks, we should check how usable the entry tier is for single users.",
+   "summary_ai": "Amex's up-to-$300 yearly ChatGPT credit on two Business cards now comes with a two-seat minimum for ChatGPT Business, which raises the cost for solo users.",
+   "take": "Seat minimums can turn a headline credit into a costly sign-up; if we build similar perks, we should check how usable the entry tier is for single users.",
+   "take_kind": "take",
+   "partner": "OpenAI",
+   "benefit_move": true,
+   "benefit_type": "credit",
+   "low_confidence": null,
+   "sections": [
+    "premium_cards",
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$300 annual statement credit",
+    "2 seat minimum"
+   ],
+   "also": []
+  },
+  {
    "id": "eb7b2eeb9f09",
    "title": "Bah Humbug: Amex Just Made Its $300 ChatGPT Credit Harder to Use",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdFlieFZxZG01NHdTWlNFay1LR1VBTVdzLXhIeEh2b0lYb2NOV1FISzBsajUzbWFBVHdrb1pIMFNmekZUdmp3Q1dYNXNCaV9YT1BhQmhwT3BFMmpTT25lSy1HUUtxVkRjOVFYRVZscUd0YTQ0SWdvMHNPR2I2bE5XWkVQUW1KZXlLYXc?oc=5",
@@ -27,6 +77,29 @@
    "data_points": [
     "$300 ChatGPT credit"
    ],
+   "also": []
+  },
+  {
+   "id": "224a5617ef48",
+   "title": "How To Use the Amex Offers Plugin in ChatGPT",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sQ1MxT1NtN29XODJqdzFFelFIcUp5cXY2Vmo3TXRNWGV2Y3ljOGJ2WWdkVE1qaWo0Nk40a3U4ZFhHeWhqRHdscEN0LUdZV0lPTXRBcE9ZQ2NrOHZHY2t4V3FBNl8zSk1YX1BfVzNsbTc0XzFSajRKbzZB?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-22T16:00:56Z",
+   "relevance": 4,
+   "why": "Card offers inside AI assistants could become a distribution channel worth testing against our own cardholder tools.",
+   "summary_ai": "A guide explains how cardholders can use the Amex Offers plugin inside ChatGPT to access card offers.",
+   "take": "Card offers inside AI assistants could become a distribution channel worth testing against our own cardholder tools.",
+   "take_kind": "take",
+   "partner": "OpenAI",
+   "benefit_move": true,
+   "benefit_type": "offer",
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [],
    "also": []
   },
   {
@@ -281,29 +354,6 @@
    "benefit_type": null,
    "low_confidence": null,
    "sections": [],
-   "breaking": false,
-   "data_points": [],
-   "also": []
-  },
-  {
-   "id": "224a5617ef48",
-   "title": "How To Use the Amex Offers Plugin in ChatGPT",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sQ1MxT1NtN29XODJqdzFFelFIcUp5cXY2Vmo3TXRNWGV2Y3ljOGJ2WWdkVE1qaWo0Nk40a3U4ZFhHeWhqRHdscEN0LUdZV0lPTXRBcE9ZQ2NrOHZHY2t4V3FBNl8zSk1YX1BfVzNsbTc0XzFSajRKbzZB?oc=5",
-   "source": "Upgraded Points",
-   "source_type": "gnews",
-   "published": "2026-12-15T21:42:57Z",
-   "relevance": 4,
-   "why": "Issuer offers inside an AI assistant is a distribution channel worth benchmarking for our own cardholder experience roadmap.",
-   "summary_ai": "Upgraded Points explains how cardholders can use American Express's Offers plugin inside ChatGPT to find and add card offers.",
-   "take": "Issuer offers inside an AI assistant is a distribution channel worth benchmarking for our own cardholder experience roadmap.",
-   "take_kind": "take",
-   "partner": "OpenAI",
-   "benefit_move": true,
-   "benefit_type": "offer",
-   "low_confidence": null,
-   "sections": [
-    "premium_cards"
-   ],
    "breaking": false,
    "data_points": [],
    "also": []

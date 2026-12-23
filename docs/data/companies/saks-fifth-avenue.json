@@ -1,0 +1,35 @@
+{
+ "name": "Saks Fifth Avenue",
+ "slug": "saks-fifth-avenue",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "a63d03efdc1e",
+   "title": "Capital One Shopping/Offers: Up to 40% Back at Ace Hardware",
+   "url": "https://www.doctorofcredit.com/capital-one-shopping-offers-up-to-40-back-at-ace-hardware/",
+   "source": "Doctor of Credit",
+   "source_type": "rss",
+   "published": "2026-12-22T17:58:53Z",
+   "relevance": 2,
+   "why": "Capital One Shopping is offering up to 40% back at Ace Hardware and up to 35% back at Saks Fifth Avenue, plus a stackable 10% coupon.",
+   "summary_ai": "Capital One Shopping is offering up to 40% back at Ace Hardware and up to 35% back at Saks Fifth Avenue, plus a stackable 10% coupon.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Offer end date unknown",
+   "sections": [
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Up to 40% back",
+    "Up to 35% back",
+    "10% off coupon"
+   ],
+   "also": []
+  }
+ ]
+}
