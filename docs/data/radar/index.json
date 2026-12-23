@@ -1,6 +1,41 @@
 {
  "entries": [
   {
+   "digest_id": "2026-12-23-radar_update",
+   "kind": "update",
+   "date": "2026-12-23",
+   "generated": "2026-12-23T10:53:16Z",
+   "intro": "Two moves stand out: IHG buying Plum Guide for luxury rentals, and Amex putting a seat minimum on its ChatGPT Business credit.",
+   "items": [
+    {
+     "company": "IHG / Plum Guide",
+     "what": "IHG is acquiring Plum Guide, adding a catalog of 35,000 luxury homes and villas to its portfolio.",
+     "signal": "A major hotel loyalty program is buying curated luxury rental inventory. Terms, timing and how Plum Guide will plug into IHG One Rewards were not in the source.",
+     "why_fit": "Curated luxury homes and villas fit affluent and HNW travelers who want space and privacy over a standard hotel room. It also adds a new type of inventory that card benefits do not cover well today.",
+     "angle": "Take: find out whether Plum Guide stays bookable outside IHG, and if so, pitch a card-linked credit or points-earn arrangement on villa stays before IHG locks it into its own program.",
+     "partner_type": "Luxury travel / rentals",
+     "item_id": "3dd7b91bc8dc",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNelFBMi14RDBuRXdfZEEwXzdHeklwdWVvVnRPQzI3V3ppMF96VUdXM082ZUpGZjFoM2FqdV9pcXUtb3F3ZmZHeldXbDNscHpOZzJTRkpaUjlLbUlLdnlOdlFFSzFISy1SbndKQ2Z4OEhnWnZ1ajVZUUVKT3RIcXVHUw?oc=5",
+     "source": "La Revue des Hôtels",
+     "published": "2026-12-23T10:16:23Z",
+     "relevance": 4
+    },
+    {
+     "company": "American Express / OpenAI",
+     "what": "Amex now requires two or more seats in one transaction to use its $300 annual ChatGPT Business credit on two Business cards. Solo users can no longer get it effectively for free.",
+     "signal": "Covered by about four outlets. It shows an AI software credit is live on a major issuer's business cards and is already being tightened on redemption terms.",
+     "why_fit": "AI tool subscriptions are a credit category that business cardholders will use. The seat minimum shows where the friction sits for single-user owners.",
+     "angle": "Take: if we build an AI software credit, set seat or spend minimums up front and make sure the entry tier works for one person, so the headline credit does not turn into a costly sign-up.",
+     "partner_type": "AI / software subscriptions",
+     "item_id": "edac9f18d968",
+     "url": "https://www.doctorofcredit.com/amex-chatgpt-business-credit-now-requires-2-seat-purchase-no-longer-free/",
+     "source": "Doctor of Credit",
+     "published": "2026-12-23T01:56:28Z",
+     "relevance": 4
+    }
+   ]
+  },
+  {
    "digest_id": "2026-12-21-radar",
    "kind": "weekly",
    "date": "2026-12-21",
