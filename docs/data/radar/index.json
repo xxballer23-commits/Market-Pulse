@@ -1,6 +1,41 @@
 {
  "entries": [
   {
+   "digest_id": "2026-12-24-radar_update",
+   "kind": "update",
+   "date": "2026-12-24",
+   "generated": "2026-12-24T10:53:22Z",
+   "intro": "Two moves stand out this week: IHG is buying Plum Guide to push its loyalty program into luxury rentals, and Amex is adding AI subscription credits to premium business cards.",
+   "items": [
+    {
+     "company": "IHG / Plum Guide",
+     "what": "IHG is acquiring Plum Guide, a luxury vacation rental platform with about 35,000 homes, to bring its loyalty program into high-end private rentals. Skift also reports the business has lost $82 million and frames the deal as a luxury bet that leans on IHG's 160 million members and its Chase relationship.",
+     "signal": "A major hotel loyalty program is moving into luxury home rentals, a category where affluent travelers already spend and where card benefits are still thin.",
+     "why_fit": "Plum Guide's curated luxury homes match what affluent and HNW cardholders book for family trips and group stays. IHG's Chase co-brand tie also shows where this category is likely to get linked to card benefits first.",
+     "angle": "Take: watch how IHG prices points for Plum stays and whether it opens a card-linked benefit such as credits or elevated earn. Wells Fargo could look at a direct luxury rental partnership with a competing curated-homes platform before similar deals get locked up. Unknown so far: deal terms, closing timeline and any card integration.",
+     "partner_type": "Luxury travel / vacation rentals",
+     "item_id": "36754dd365fe",
+     "url": "https://skift.com/2026/12/23/ihg-buys-plum-guide-to-take-its-loyalty-program-into-luxury-vacation-rentals/",
+     "source": "Skift",
+     "published": "2026-12-23T14:32:28Z",
+     "relevance": 4
+    },
+    {
+     "company": "American Express / OpenAI",
+     "what": "Amex added a $300 ChatGPT credit to its Business Gold and Platinum cards. Thrifty Traveler separately reports Amex is changing terms of that credit, so confirm current terms before relying on the details.",
+     "signal": "AI subscription credits are now showing up as premium card perks, and a top issuer has put a branded AI partner into its premium business benefits.",
+     "why_fit": "Affluent and business-owner cardholders are heavy users of AI tools, and a recurring subscription credit gives a reason to keep the card in the wallet.",
+     "angle": "Take: test AI tool credits as a partner benefit, either with OpenAI or with rival AI providers, for our premium and business tiers. Open question: how Amex's terms are changing and what the partner economics look like.",
+     "partner_type": "AI / software subscriptions",
+     "item_id": "5d7bf67b49e2",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLUdPekZCTm5vcmI4WHRFbzNHZkJibmtWbF9NWjRtS1lKVENET0tsTnd1ZWZWOUZQVk1sVUc4Tl9xS0pPd252YVFyQUx1WmRVWndiYVVRWFVXT3lfclVYT1RZWllXSmtfNlA2cDJLRFFmNUxsRkNkOW5zcVFLeWE4UFJUWk0ydw?oc=5",
+     "source": "Upgraded Points",
+     "published": "2026-12-22T16:17:15Z",
+     "relevance": 4
+    }
+   ]
+  },
+  {
    "digest_id": "2026-12-23-radar_update",
    "kind": "update",
    "date": "2026-12-23",
