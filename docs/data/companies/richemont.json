@@ -74,7 +74,12 @@
    "data_points": [
     "$375 billion"
    ],
-   "also": []
+   "also": [
+    {
+     "source": "CediRates",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYlhZOWNGQUp2VHhidkJwSGtBbmE1OWd6RFA2T2lMcml1SkJhNHkxT0VndXB1N05hbUl3dHMtakxNcnNUQVhYNnVxRVdJa0hUdDFKX21iS0VJZk9iTm9DVk4zdWlrbVhGV3RuaTlFWFhwTWQ3Y0Z3RXo3bUgwTHpnZFE0M0NSVXFLLWV6MTRLSjFPSnRlLXQxSlg3X1JJSlRXbG1KOXBwQjRyc29id21EQ0NPc3VOOGxzd3RZMjFZVENQREozLWV4emhyeDFLOUhXc3JRWWJwbw?oc=5"
+    }
+   ]
   },
   {
    "id": "d83decb4d070",
