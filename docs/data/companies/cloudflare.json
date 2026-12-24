@@ -5,6 +5,30 @@
  "vets": [],
  "items": [
   {
+   "id": "c3748b7d97e2",
+   "title": "Majority of Cloudflare connections are now post-quantum encrypted",
+   "url": "https://www.finextra.com/newsarticle/48926/majority-of-cloudflare-connections-are-now-post-quantum-encrypted?utm_medium=rssfinextra&utm_source=finextrafeed",
+   "source": "Finextra",
+   "source_type": "rss",
+   "published": "2026-12-24T16:08:00Z",
+   "relevance": 1,
+   "why": "Cloudflare says post-quantum encryption now protects about 73% of its connections, up from roughly 50%.",
+   "summary_ai": "Cloudflare says post-quantum encryption now protects about 73% of its connections, up from roughly 50%.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [
+    "73% of connections",
+    "Roughly 50% previously"
+   ],
+   "also": []
+  },
+  {
    "id": "eb3fa3962fbc",
    "title": "Cloudflare Reports 73% of Connections Are Post-Quantum Encrypted",
    "url": "https://www.pymnts.com/cybersecurity/2026/cloudflare-reports-73-percent-of-connections-are-post-quantum-encrypted/",
