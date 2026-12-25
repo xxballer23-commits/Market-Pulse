@@ -1,6 +1,63 @@
 {
  "entries": [
   {
+   "id": "2026-12-25-radar_update",
+   "type": "radar_update",
+   "product": "radar",
+   "date": "2026-12-25",
+   "title": "Radar Update, Fri Dec 25",
+   "file": "digests/2026-12-25-radar_update.md",
+   "generated": "2026-12-25T10:53:01Z",
+   "item_count": 9,
+   "high_signal": 9,
+   "item_ids": [
+    "db49db939725",
+    "a0b36972c7c3",
+    "8aa80f160377",
+    "53c4615745d2",
+    "ccf644c9f5ee",
+    "4530dbf4b145",
+    "96c4785325b6",
+    "a42cd6a95b70",
+    "24eea96ee937"
+   ],
+   "curator": "Jackson Cummiskey",
+   "status": "draft",
+   "cut": "internal",
+   "sources": 2,
+   "unverified_links_removed": 0,
+   "radar_count": 2
+  },
+  {
+   "id": "2026-12-25-update",
+   "type": "update",
+   "product": "briefing",
+   "date": "2026-12-25",
+   "title": "Briefing Update, Fri Dec 25",
+   "file": "digests/2026-12-25-update.md",
+   "generated": "2026-12-25T10:52:53Z",
+   "item_count": 11,
+   "high_signal": 11,
+   "item_ids": [
+    "db49db939725",
+    "a0b36972c7c3",
+    "8aa80f160377",
+    "53c4615745d2",
+    "50224fb498e9",
+    "ccf644c9f5ee",
+    "4530dbf4b145",
+    "96c4785325b6",
+    "b0504860bfa7",
+    "a42cd6a95b70",
+    "24eea96ee937"
+   ],
+   "curator": "Jackson Cummiskey",
+   "status": "draft",
+   "cut": "internal",
+   "sources": 6,
+   "unverified_links_removed": 0
+  },
+  {
    "id": "2026-12-24-radar_update",
    "type": "radar_update",
    "product": "radar",

@@ -1,6 +1,41 @@
 {
  "entries": [
   {
+   "digest_id": "2026-12-25-radar_update",
+   "kind": "update",
+   "date": "2026-12-25",
+   "generated": "2026-12-25T10:53:01Z",
+   "intro": "Two items clear the bar this week: IHG buying Plum Guide, and the Chase Aeroplan card refresh. Everything else is routine benefit housekeeping or commentary.",
+   "items": [
+    {
+     "company": "IHG / Plum Guide",
+     "what": "IHG is acquiring Plum Guide, a luxury vacation rental platform that curates vetted homes. Reported by about 4 outlets as of Dec 23. Deal terms and timing were not in the coverage provided.",
+     "signal": "A major hotel loyalty group is buying into curated luxury home rentals, which pulls a high-end alternative to hotel stays into a points ecosystem.",
+     "why_fit": "Curated luxury rentals suit affluent and HNW families and groups who often book homes over hotel rooms. It is a category most issuers cannot serve through hotel partners alone.",
+     "angle": "Take: watch whether Plum Guide stays become an IHG One Rewards earn or redemption option, and what that means for IHG co-brand cardholders. If the platform stays open to third parties, a rental-home credit or booking benefit on a premium card is worth scoping before competitors lock it up.",
+     "partner_type": "Luxury travel / vacation rentals",
+     "item_id": "a42cd6a95b70",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2S3NKT2t1Nm8yOTdsZUd6TFlMbHJxQ2ZSX2pSTjVJbTM0NVoxWkdacWN3RjA5VHVoTlJFbFUtVmxtdDFLMXMyRksweTFjeDdCa2pvZ0pVQi1jaVdUb1JwLXRjSWh0aUk?oc=5",
+     "source": "Upgraded Points",
+     "published": "2026-12-23T15:57:52Z",
+     "relevance": 4
+    },
+    {
+     "company": "Chase / Air Canada (Aeroplan card)",
+     "what": "Chase refreshed the Aeroplan card with a 115,000-point welcome bonus, a $195 annual fee and added Air Canada benefits. Pay Yourself Back is kept, but the 1.25% rate ends 12/31/26.",
+     "signal": "A top competitor is reworking a major airline co-brand with richer Air Canada perks and a large acquisition offer. This is a live benefit move from a direct rival.",
+     "why_fit": "Airline co-brands are a core battleground for premium cardholders. The refresh shows how a rival is pairing a headline bonus with partner-specific perks to hold and win customers.",
+     "angle": "Take: the 12/31/26 end of the Pay Yourself Back rate and transfer bonus creates a switching window. Rivals can target Aeroplan holders during the transition, and Wells Fargo should check whether its own airline and travel partner benefits compare well against the new Air Canada perks.",
+     "partner_type": "Airline co-brand",
+     "item_id": "8aa80f160377",
+     "url": "https://www.doctorofcredit.com/chase-aeroplan-card-refresh-115000-points-bonus-195-annual-fee-keeps-pyb-adds-air-canada-benefits/",
+     "source": "Doctor of Credit",
+     "published": "2026-12-24T19:20:15Z",
+     "relevance": 4
+    }
+   ]
+  },
+  {
    "digest_id": "2026-12-24-radar_update",
    "kind": "update",
    "date": "2026-12-24",
