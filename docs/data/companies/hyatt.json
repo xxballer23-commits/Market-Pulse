@@ -5,6 +5,80 @@
  "vets": [],
  "items": [
   {
+   "id": "e1cbcda5f11e",
+   "title": "A first look at Amare Cancun, a Hyatt-turned-Hilton all-inclusive resort",
+   "url": "https://thepointsguy.com/hotel/reviews/amare-cancun-adults-only-all-inclusive/",
+   "source": "The Points Guy",
+   "source_type": "rss",
+   "published": "2026-12-25T15:01:14Z",
+   "relevance": 2,
+   "why": "Hilton keeps widening its all-inclusive footprint, which matters for planning hotel-credit redemptions by destination.",
+   "summary_ai": "A former Hyatt property in Cancun is now a Hilton adults-only all-inclusive resort with a relaxed but upscale feel.",
+   "take": "Hilton keeps widening its all-inclusive footprint, which matters for planning hotel-credit redemptions by destination.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "luxury"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "acd1cd8fec64",
+   "title": "A two-Michelin-star restaurant hidden in a Madrid hotel: the Hyatt Regency Hesperia is moving to Accor",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMi1jdTV2a0V1eHBuWlJsb0xGb0hBeUhXZWhkb2tWYWs4aU9YX2VqWG1pZmhwM180X0xLaWJWaXlKSW1FYWV0SGlzYlhFUjFITThHaDFXZkVhVUJfemR5aW1PY1BwYlFFU2dBN2p3LVQzbkYydjRRc0JHOG1FZ1JqbVdR?oc=5",
+   "source": "La Revue des Hôtels",
+   "source_type": "gnews",
+   "published": "2026-12-25T14:55:14Z",
+   "relevance": 3,
+   "why": "Brand swaps can disrupt flagship dining and loyalty ties, so watch how Hyatt and Accor handle these properties.",
+   "summary_ai": "Madrid's Hyatt Regency Hesperia, which houses a two-Michelin-star restaurant, is moving to Accor management.",
+   "take": "Brand swaps can disrupt flagship dining and loyalty ties, so watch how Hyatt and Accor handle these properties.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "luxury"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Two Michelin stars"
+   ],
+   "also": []
+  },
+  {
+   "id": "4af93f6d37af",
+   "title": "From €147 a night by the sea in Turkey: four hotels in Kemer and Marmaris are lined up to join Hyatt",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52VHlCRDhiVzRLeVlUY1hlUVZmLVJVcklVTjhKdTJhNVhkNmVsQXNQY0lBVERMZnJ1NUhESVBiS3JwcnFlV0hhZGNzUFM3VzRaYlUxQ093SkxYU3BtRjdkUEFWVnJPRjB3c0c5cjVrWnp1M2kzTUpiVUZCWjA?oc=5",
+   "source": "La Revue des Hôtels",
+   "source_type": "gnews",
+   "published": "2026-12-25T14:42:23Z",
+   "relevance": 3,
+   "why": "Hyatt's Turkey growth adds resort stays that Hyatt co-brand cardholders can earn and redeem against.",
+   "summary_ai": "Four hotels in Kemer and Marmaris, Turkey, are set to join Hyatt, with rooms from €147 a night.",
+   "take": "Hyatt's Turkey growth adds resort stays that Hyatt co-brand cardholders can earn and redeem against.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "luxury"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Four hotels",
+    "From €147 a night"
+   ],
+   "also": []
+  },
+  {
    "id": "b3534488b4c9",
    "title": "Thompson Palm Springs (Hyatt, Fine Hotels + Resorts®): Bottom Line Review",
    "url": "https://frequentmiler.com/thompson-palm-springs-hyatt-fine-hotels-resorts-bottom-line-review/",
@@ -49,6 +123,31 @@
    ],
    "breaking": false,
    "data_points": [],
+   "also": []
+  },
+  {
+   "id": "eb9610d9013b",
+   "title": "[Expired] [Award Alert] Great Availability at Andaz Peninsula Papagayo in Costa Rica From 35K Points",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XanlNY25tcmwwdnlORjlWWGhTNU4zSEJDOHB4UjNodWhUZG9wT0JKSkY1VUtlY3M3bS1hYWEySjM5NWJ6dnc2bDVGWWRfS3Q0LV9NMlVPdUJkeTVWXzZ4YjhwR2hTTjF1Y2oyMDRLLU15Z1d6VlhOZEpR?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-24T13:36:30Z",
+   "relevance": 2,
+   "why": "An expired award alert flagged Andaz Peninsula Papagayo award availability in Costa Rica from 35K points.",
+   "summary_ai": "An expired award alert flagged Andaz Peninsula Papagayo award availability in Costa Rica from 35K points.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "luxury"
+   ],
+   "breaking": false,
+   "data_points": [
+    "35K points"
+   ],
    "also": []
   },
   {
@@ -669,31 +768,6 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
-  },
-  {
-   "id": "eb9610d9013b",
-   "title": "[Award Alert] Great Availability at Andaz Peninsula Papagayo in Costa Rica From 35K Points",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XanlNY25tcmwwdnlORjlWWGhTNU4zSEJDOHB4UjNodWhUZG9wT0JKSkY1VUtlY3M3bS1hYWEySjM5NWJ6dnc2bDVGWWRfS3Q0LV9NMlVPdUJkeTVWXzZ4YjhwR2hTTjF1Y2oyMDRLLU15Z1d6VlhOZEpR?oc=5",
-   "source": "Upgraded Points",
-   "source_type": "gnews",
-   "published": "2026-12-17T19:32:10Z",
-   "relevance": 2,
-   "why": "Points award space at Andaz Peninsula Papagayo in Costa Rica is open from 35,000 points.",
-   "summary_ai": "Points award space at Andaz Peninsula Papagayo in Costa Rica is open from 35,000 points.",
-   "take": null,
-   "take_kind": null,
-   "partner": null,
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": null,
-   "sections": [
-    "luxury"
-   ],
-   "breaking": false,
-   "data_points": [
-    "35K points"
-   ],
    "also": []
   },
   {

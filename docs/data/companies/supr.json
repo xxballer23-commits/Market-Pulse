@@ -1,0 +1,33 @@
+{
+ "name": "Supré",
+ "slug": "supr",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "46e08e51a574",
+   "title": "Supré data breach exposes credit card details of 32,462 online shoppers",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQckJQQWZGQm5Fc050cTBhQlE4QjhVWXAxQVhSbXUzZi11T3NjdlhULU1ZR3B6WHRicTdEaklwSHZnSk5scERtdnZmWmljOUNINE12SXYwZ0JkVWRoTHlyWGVEWUI2cGE4SWF0ZEsyZk9iZi1xeXUybkVHcWhGd2lBNWxWR3h2aEJmUDV5Q1BvUFZad1NvVEljUDhFazlTQQ?oc=5",
+   "source": "Beinsure",
+   "source_type": "gnews",
+   "published": "2026-12-25T13:58:16Z",
+   "relevance": 2,
+   "why": "Breaches like this can trigger card reissues and fraud alerts that affect issuer servicing costs.",
+   "summary_ai": "A data breach at the retailer Supré exposed card details of more than 32,000 online shoppers.",
+   "take": "Breaches like this can trigger card reissues and fraud alerts that affect issuer servicing costs.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "spending_data"
+   ],
+   "breaking": false,
+   "data_points": [
+    "32,462 shoppers"
+   ],
+   "also": []
+  }
+ ]
+}
