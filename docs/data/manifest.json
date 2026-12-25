@@ -58,6 +58,13 @@
   "sources_ok": 59,
   "sources": 62
  },
- "last_digest": "2026-12-25T10:53:04Z",
- "living_errors": {}
+ "last_digest": "2026-12-25T22:53:40Z",
+ "living_errors": {},
+ "llm_error": {
+  "task": "digest_friday",
+  "type": "RuntimeError",
+  "status": null,
+  "message": "Output hit the 6000 token limit and may be incomplete",
+  "at": "2026-12-25T22:53:38Z"
+ }
 }
