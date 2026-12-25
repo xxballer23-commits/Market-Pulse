@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T01:30:14Z",
+ "updated": "2026-12-25T10:52:36Z",
  "companies": [
   {
    "name": "American Express",
    "slug": "american-express",
    "count": 538,
-   "count_30d": 478,
+   "count_30d": 477,
    "first_seen": "2026-11-18T15:41:55Z",
    "last_seen": "2026-12-25T00:45:26Z",
    "sections": {
@@ -22,18 +22,18 @@
   {
    "name": "Wells Fargo",
    "slug": "wells-fargo",
-   "count": 439,
+   "count": 441,
    "count_30d": 398,
    "first_seen": "2026-11-19T02:03:45Z",
-   "last_seen": "2026-12-24T12:00:00Z",
+   "last_seen": "2026-12-25T02:18:00Z",
    "sections": {
-    "wells": 222,
+    "wells": 224,
+    "spending_data": 9,
     "premium_cards": 8,
-    "spending_data": 8,
     "lending": 7
    },
    "top_relevance": 5,
-   "latest_summary": "A review rates Wells Fargo Premier Checking as best for customers holding $250,000 in CDs or investments.",
+   "latest_summary": "An analysis asks whether Wells Fargo's expanding loan book could suffer if credit losses rise.",
    "watch_status": null,
    "has_vet": false
   },
@@ -41,7 +41,7 @@
    "name": "Chase",
    "slug": "chase",
    "count": 285,
-   "count_30d": 256,
+   "count_30d": 253,
    "first_seen": "2026-11-19T06:35:41Z",
    "last_seen": "2026-12-24T19:20:15Z",
    "sections": {
@@ -58,17 +58,17 @@
   {
    "name": "LVMH",
    "slug": "lvmh",
-   "count": 219,
-   "count_30d": 182,
+   "count": 221,
+   "count_30d": 184,
    "first_seen": "2026-11-19T05:21:12Z",
-   "last_seen": "2026-12-24T17:25:00Z",
+   "last_seen": "2026-12-25T04:11:21Z",
    "sections": {
-    "luxury": 205,
-    "spending_data": 15,
+    "luxury": 207,
+    "spending_data": 16,
     "nyc_dining": 1
    },
    "top_relevance": 3,
-   "latest_summary": "Commentary argues that China's pullback from luxury spending requires Louis Vuitton and Gucci to rethink their strategy.",
+   "latest_summary": "AD HOC NEWS says Louis Vuitton's outsized profit share leaves LVMH exposed as China demand weakens.",
    "watch_status": null,
    "has_vet": false
   },
@@ -76,7 +76,7 @@
    "name": "Nvidia",
    "slug": "nvidia",
    "count": 206,
-   "count_30d": 160,
+   "count_30d": 159,
    "first_seen": "2026-11-19T02:00:00Z",
    "last_seen": "2026-12-23T05:01:00Z",
    "sections": {
@@ -91,7 +91,7 @@
    "name": "Marriott",
    "slug": "marriott",
    "count": 174,
-   "count_30d": 160,
+   "count_30d": 159,
    "first_seen": "2026-11-19T16:43:08Z",
    "last_seen": "2026-12-24T22:45:59Z",
    "sections": {
@@ -109,7 +109,7 @@
    "name": "Capital One",
    "slug": "capital-one",
    "count": 191,
-   "count_30d": 158,
+   "count_30d": 157,
    "first_seen": "2026-11-19T13:49:58Z",
    "last_seen": "2026-12-24T20:45:52Z",
    "sections": {
@@ -126,12 +126,12 @@
   {
    "name": "Kering",
    "slug": "kering",
-   "count": 159,
-   "count_30d": 146,
+   "count": 160,
+   "count_30d": 147,
    "first_seen": "2026-11-19T05:30:00Z",
    "last_seen": "2026-12-24T17:25:00Z",
    "sections": {
-    "luxury": 130,
+    "luxury": 131,
     "spending_data": 22
    },
    "top_relevance": 3,
@@ -161,7 +161,7 @@
    "name": "Sotheby's",
    "slug": "sothebys",
    "count": 154,
-   "count_30d": 132,
+   "count_30d": 130,
    "first_seen": "2026-11-19T05:13:00Z",
    "last_seen": "2026-12-23T15:27:42Z",
    "sections": {
@@ -194,35 +194,35 @@
   {
    "name": "Hilton",
    "slug": "hilton",
-   "count": 137,
+   "count": 139,
    "count_30d": 119,
    "first_seen": "2026-11-19T16:29:14Z",
-   "last_seen": "2026-12-24T22:53:12Z",
+   "last_seen": "2026-12-25T02:03:12Z",
    "sections": {
-    "luxury": 87,
+    "luxury": 89,
     "premium_cards": 37,
     "community": 31,
     "partnerships": 16
    },
    "top_relevance": 4,
-   "latest_summary": "Signia by Hilton Jaipur is set to open in late 2027 with 289 rooms and a 9,700 square foot ballroom.",
+   "latest_summary": "Conrad Phu Quoc, a Hilton luxury hotel in Vietnam, is set to open in late 2027 with 208 rooms.",
    "watch_status": null,
    "has_vet": false
   },
   {
    "name": "Christie's",
    "slug": "christies",
-   "count": 144,
+   "count": 145,
    "count_30d": 117,
    "first_seen": "2026-11-19T01:00:00Z",
-   "last_seen": "2026-12-24T00:37:34Z",
+   "last_seen": "2026-12-25T03:08:15Z",
    "sections": {
-    "spending_data": 121,
-    "luxury": 107,
+    "spending_data": 122,
+    "luxury": 108,
     "nyc_dining": 1
    },
    "top_relevance": 4,
-   "latest_summary": "A preview of Christie's New York Important Watches sale lists each million-dollar lot in order.",
+   "latest_summary": "Christie's New York Luxury Week auctions brought in about $88.8 million, including a jewels sale and a record watch sale.",
    "watch_status": null,
    "has_vet": false
   },
@@ -247,18 +247,18 @@
   {
    "name": "Visa",
    "slug": "visa",
-   "count": 141,
-   "count_30d": 111,
+   "count": 143,
+   "count_30d": 112,
    "first_seen": "2026-11-19T14:59:48Z",
-   "last_seen": "2026-12-24T23:30:00Z",
+   "last_seen": "2026-12-25T05:01:21Z",
    "sections": {
     "partnerships": 50,
-    "premium_cards": 23,
+    "premium_cards": 24,
     "community": 22,
     "lending": 22
    },
    "top_relevance": 4,
-   "latest_summary": "Money Crashers reviews PNC's BusinessOptions Visa Signature card, which lets businesses choose between 1.5% back or a higher limit.",
+   "latest_summary": "Visa and Mastercard shares reached record highs as investors rotated into payment networks.",
    "watch_status": null,
    "has_vet": false
   },
@@ -284,7 +284,7 @@
    "name": "Amazon",
    "slug": "amazon",
    "count": 106,
-   "count_30d": 95,
+   "count_30d": 93,
    "first_seen": "2026-11-19T13:56:34Z",
    "last_seen": "2026-12-24T20:45:52Z",
    "sections": {
@@ -371,6 +371,24 @@
    "has_vet": false
   },
   {
+   "name": "Bank of America",
+   "slug": "bank-of-america",
+   "count": 87,
+   "count_30d": 76,
+   "first_seen": "2026-11-19T14:45:07Z",
+   "last_seen": "2026-12-25T05:14:00Z",
+   "sections": {
+    "premium_cards": 22,
+    "community": 17,
+    "wells": 11,
+    "spending_data": 8
+   },
+   "top_relevance": 4,
+   "latest_summary": "A Yahoo Finance stock piece looks at Bank of America and another bank amid expected Fed rate pressure.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "OpenAI",
    "slug": "openai",
    "count": 81,
@@ -391,36 +409,18 @@
   {
    "name": "Mastercard",
    "slug": "mastercard",
-   "count": 93,
-   "count_30d": 74,
+   "count": 94,
+   "count_30d": 75,
    "first_seen": "2026-11-19T14:59:48Z",
-   "last_seen": "2026-12-23T20:30:00Z",
+   "last_seen": "2026-12-25T05:01:21Z",
    "sections": {
     "premium_cards": 36,
     "partnerships": 24,
     "community": 21,
-    "spending_data": 6
+    "spending_data": 7
    },
    "top_relevance": 4,
-   "latest_summary": "A review of the Amazon Business World Elite Mastercard covers its rewards on Amazon and AWS purchases without Prime.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Bank of America",
-   "slug": "bank-of-america",
-   "count": 85,
-   "count_30d": 74,
-   "first_seen": "2026-11-19T14:45:07Z",
-   "last_seen": "2026-12-24T19:46:25Z",
-   "sections": {
-    "premium_cards": 22,
-    "community": 17,
-    "wells": 11,
-    "spending_data": 8
-   },
-   "top_relevance": 4,
-   "latest_summary": "Bank of America halved its valuation estimate for Oklo after a reactor delay.",
+   "latest_summary": "Visa and Mastercard shares reached record highs as investors rotated into payment networks.",
    "watch_status": null,
    "has_vet": false
   },
@@ -463,10 +463,10 @@
   {
    "name": "JPMorgan Chase",
    "slug": "jpmorgan-chase",
-   "count": 94,
-   "count_30d": 65,
+   "count": 95,
+   "count_30d": 66,
    "first_seen": "2026-11-19T02:03:45Z",
-   "last_seen": "2026-12-22T16:34:07Z",
+   "last_seen": "2026-12-25T01:17:00Z",
    "sections": {
     "premium_cards": 12,
     "spending_data": 12,
@@ -474,7 +474,7 @@
     "luxury": 9
    },
    "top_relevance": 5,
-   "latest_summary": "Revolut is pushing to build a large US consumer banking business to rival JPMorgan Chase.",
+   "latest_summary": "JPMorgan's Jamie Dimon says many cards would be canceled under a proposed 10% credit card rate cap, illustrated with a sample household.",
    "watch_status": null,
    "has_vet": false
   },
@@ -517,18 +517,18 @@
   {
    "name": "Apple",
    "slug": "apple",
-   "count": 59,
+   "count": 60,
    "count_30d": 55,
    "first_seen": "2026-11-19T15:24:00Z",
-   "last_seen": "2026-12-24T13:00:00Z",
+   "last_seen": "2026-12-24T21:20:02Z",
    "sections": {
-    "lending": 15,
+    "lending": 16,
     "community": 12,
     "partnerships": 12,
     "premium_cards": 6
    },
    "top_relevance": 4,
-   "latest_summary": "A blogger describes getting a free year of Apple TV through a Chase Sapphire Preferred card benefit.",
+   "latest_summary": "Apple is reportedly planning a new iPhone payment option aimed at keeping device upgrades steady into 2027.",
    "watch_status": null,
    "has_vet": false
   },
@@ -552,17 +552,33 @@
   {
    "name": "Hermes",
    "slug": "hermes",
-   "count": 53,
-   "count_30d": 47,
+   "count": 54,
+   "count_30d": 48,
    "first_seen": "2026-11-20T06:56:47Z",
-   "last_seen": "2026-12-23T16:05:00Z",
+   "last_seen": "2026-12-24T13:30:48Z",
    "sections": {
-    "luxury": 46,
+    "luxury": 47,
     "spending_data": 6,
     "community": 1
    },
    "top_relevance": 3,
-   "latest_summary": "Olympian Simone Biles travelled roughly 3,000 miles to acquire a rare Hermes Birkin bag.",
+   "latest_summary": "Europe's ten largest luxury groups have lost about $375 billion in market value this year, with LVMH leading the decline.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Richemont",
+   "slug": "richemont",
+   "count": 53,
+   "count_30d": 45,
+   "first_seen": "2026-11-20T06:00:00Z",
+   "last_seen": "2026-12-24T13:30:48Z",
+   "sections": {
+    "luxury": 47,
+    "spending_data": 8
+   },
+   "top_relevance": 3,
+   "latest_summary": "Europe's ten largest luxury groups have lost about $375 billion in market value this year, with LVMH leading the decline.",
    "watch_status": null,
    "has_vet": false
   },
@@ -570,7 +586,7 @@
    "name": "Google",
    "slug": "google",
    "count": 55,
-   "count_30d": 45,
+   "count_30d": 44,
    "first_seen": "2026-11-19T14:47:15Z",
    "last_seen": "2026-12-23T21:36:10Z",
    "sections": {
@@ -581,40 +597,6 @@
    },
    "top_relevance": 4,
    "latest_summary": "Several AI labs released new models in the past week, with cheaper agent-focused options pressuring premium pricing.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Walmart",
-   "slug": "walmart",
-   "count": 64,
-   "count_30d": 44,
-   "first_seen": "2026-11-19T05:30:00Z",
-   "last_seen": "2026-12-24T05:00:00Z",
-   "sections": {
-    "partnerships": 9,
-    "community": 7,
-    "spending_data": 5,
-    "premium_cards": 4
-   },
-   "top_relevance": 4,
-   "latest_summary": "Lowe's is launching its own venture investing program, targeting loyalty, e-commerce and customer experience among other areas.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Richemont",
-   "slug": "richemont",
-   "count": 52,
-   "count_30d": 44,
-   "first_seen": "2026-11-20T06:00:00Z",
-   "last_seen": "2026-12-23T08:00:00Z",
-   "sections": {
-    "luxury": 46,
-    "spending_data": 8
-   },
-   "top_relevance": 3,
-   "latest_summary": "An equity analysis weighs Richemont and Cartier's performance against a broader luxury sector slump.",
    "watch_status": null,
    "has_vet": false
   },
@@ -631,6 +613,24 @@
    },
    "top_relevance": 3,
    "latest_summary": "Inditex's market value has overtaken LVMH's despite the fast-fashion group generating roughly half the sales.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Walmart",
+   "slug": "walmart",
+   "count": 64,
+   "count_30d": 42,
+   "first_seen": "2026-11-19T05:30:00Z",
+   "last_seen": "2026-12-24T05:00:00Z",
+   "sections": {
+    "partnerships": 9,
+    "community": 7,
+    "spending_data": 5,
+    "premium_cards": 4
+   },
+   "top_relevance": 4,
+   "latest_summary": "Lowe's is launching its own venture investing program, targeting loyalty, e-commerce and customer experience among other areas.",
    "watch_status": null,
    "has_vet": false
   },
@@ -684,24 +684,6 @@
    "has_vet": false
   },
   {
-   "name": "Accor",
-   "slug": "accor",
-   "count": 48,
-   "count_30d": 38,
-   "first_seen": "2026-11-20T19:59:23Z",
-   "last_seen": "2026-12-24T00:31:17Z",
-   "sections": {
-    "luxury": 37,
-    "partnerships": 12,
-    "community": 8,
-    "premium_cards": 2
-   },
-   "top_relevance": 4,
-   "latest_summary": "Accor and Hard Rock have signed a hotel partnership that brings Promise Elite member perks into the deal.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Anthropic",
    "slug": "anthropic",
    "count": 73,
@@ -716,6 +698,24 @@
    },
    "top_relevance": 3,
    "latest_summary": "Several AI labs released new models in the past week, with cheaper agent-focused options pressuring premium pricing.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Accor",
+   "slug": "accor",
+   "count": 48,
+   "count_30d": 37,
+   "first_seen": "2026-11-20T19:59:23Z",
+   "last_seen": "2026-12-24T00:31:17Z",
+   "sections": {
+    "luxury": 37,
+    "partnerships": 12,
+    "community": 8,
+    "premium_cards": 2
+   },
+   "top_relevance": 4,
+   "latest_summary": "Accor and Hard Rock have signed a hotel partnership that brings Promise Elite member perks into the deal.",
    "watch_status": null,
    "has_vet": false
   },
@@ -994,24 +994,6 @@
    "has_vet": false
   },
   {
-   "name": "Air Canada",
-   "slug": "air-canada",
-   "count": 31,
-   "count_30d": 26,
-   "first_seen": "2026-11-19T15:17:19Z",
-   "last_seen": "2026-12-24T19:20:15Z",
-   "sections": {
-    "community": 16,
-    "partnerships": 9,
-    "premium_cards": 7,
-    "luxury": 4
-   },
-   "top_relevance": 4,
-   "latest_summary": "Chase refreshed the Aeroplan card with a 115,000-point bonus, $195 fee and Air Canada benefits, while the 1.25% Pay Yourself Back rate ends 12/31/26.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Christian Dior",
    "slug": "christian-dior",
    "count": 28,
@@ -1023,6 +1005,24 @@
    },
    "top_relevance": 3,
    "latest_summary": "The Arnault family proposed a cash offer of 426 euros per share as part of Christian Dior's restructuring.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Air Canada",
+   "slug": "air-canada",
+   "count": 31,
+   "count_30d": 25,
+   "first_seen": "2026-11-19T15:17:19Z",
+   "last_seen": "2026-12-24T19:20:15Z",
+   "sections": {
+    "community": 16,
+    "partnerships": 9,
+    "premium_cards": 7,
+    "luxury": 4
+   },
+   "top_relevance": 4,
+   "latest_summary": "Chase refreshed the Aeroplan card with a 115,000-point bonus, $195 fee and Air Canada benefits, while the 1.25% Pay Yourself Back rate ends 12/31/26.",
    "watch_status": null,
    "has_vet": false
   },
@@ -1098,21 +1098,6 @@
    "has_vet": false
   },
   {
-   "name": "Mandarin Oriental",
-   "slug": "mandarin-oriental",
-   "count": 25,
-   "count_30d": 24,
-   "first_seen": "2026-11-20T19:00:00Z",
-   "last_seen": "2026-12-23T15:29:46Z",
-   "sections": {
-    "luxury": 25
-   },
-   "top_relevance": 3,
-   "latest_summary": "A points blogger reviews Mandarin Oriental Lutetia in Paris and calls it an underrated Left Bank palace hotel.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Bread Financial",
    "slug": "bread-financial",
    "count": 26,
@@ -1143,6 +1128,21 @@
    },
    "top_relevance": 3,
    "latest_summary": "Tiffany & Co. has posted a team manager opening at its Topanga store in Los Angeles.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Mandarin Oriental",
+   "slug": "mandarin-oriental",
+   "count": 25,
+   "count_30d": 23,
+   "first_seen": "2026-11-20T19:00:00Z",
+   "last_seen": "2026-12-23T15:29:46Z",
+   "sections": {
+    "luxury": 25
+   },
+   "top_relevance": 3,
+   "latest_summary": "A points blogger reviews Mandarin Oriental Lutetia in Paris and calls it an underrated Left Bank palace hotel.",
    "watch_status": null,
    "has_vet": false
   },
@@ -1315,6 +1315,24 @@
    "has_vet": false
   },
   {
+   "name": "Air India",
+   "slug": "air-india",
+   "count": 20,
+   "count_30d": 20,
+   "first_seen": "2026-11-25T15:45:26Z",
+   "last_seen": "2026-12-24T11:34:00Z",
+   "sections": {
+    "premium_cards": 6,
+    "partnerships": 5,
+    "community": 4,
+    "luxury": 3
+   },
+   "top_relevance": 4,
+   "latest_summary": "Air India plans a major expansion of its international network departing from Mumbai.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "Armani",
    "slug": "armani",
    "count": 25,
@@ -1326,24 +1344,6 @@
    },
    "top_relevance": 3,
    "latest_summary": "Armani sold a 15% stake to L'Oréal, EssilorLuxottica and family heirs, aiming to secure its independence.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Air India",
-   "slug": "air-india",
-   "count": 19,
-   "count_30d": 19,
-   "first_seen": "2026-11-25T15:45:26Z",
-   "last_seen": "2026-12-24T10:35:55Z",
-   "sections": {
-    "premium_cards": 6,
-    "community": 4,
-    "partnerships": 4,
-    "luxury": 3
-   },
-   "top_relevance": 4,
-   "latest_summary": "Air India plans major long-haul growth from Mumbai, raising questions about what it means for Delhi.",
    "watch_status": null,
    "has_vet": false
   },
@@ -1362,6 +1362,23 @@
    "top_relevance": 3,
    "latest_summary": "Kering faces a reported 1.2 billion euro write-down on Valentino, raising questions about the brand's remaining stake value.",
    "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Rove",
+   "slug": "rove",
+   "count": 22,
+   "count_30d": 17,
+   "first_seen": "2026-11-20T11:00:30Z",
+   "last_seen": "2026-12-23T15:22:13Z",
+   "sections": {
+    "partnerships": 19,
+    "community": 11,
+    "premium_cards": 2
+   },
+   "top_relevance": 4,
+   "latest_summary": "A 2026 review of the Rove Rewards program covering earning, redemption and transfer partners.",
+   "watch_status": "emerging",
    "has_vet": false
   },
   {
@@ -1462,54 +1479,6 @@
    "has_vet": false
   },
   {
-   "name": "Best Buy",
-   "slug": "best-buy",
-   "count": 21,
-   "count_30d": 16,
-   "first_seen": "2026-11-20T19:00:16Z",
-   "last_seen": "2026-12-23T14:46:25Z",
-   "sections": {
-    "community": 11,
-    "partnerships": 3,
-    "spending_data": 3,
-    "luxury": 2
-   },
-   "top_relevance": 3,
-   "latest_summary": "Cashstar is discounting Best Buy e-gift cards by 5 percent, capped at a $500 purchase, for a short window.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Rove",
-   "slug": "rove",
-   "count": 21,
-   "count_30d": 16,
-   "first_seen": "2026-11-20T11:00:30Z",
-   "last_seen": "2026-12-21T16:47:40Z",
-   "sections": {
-    "partnerships": 19,
-    "community": 11,
-    "premium_cards": 1
-   },
-   "top_relevance": 4,
-   "latest_summary": "Rove's 12 Days of Rovemas promotion is boosting travel, dining and shopping offers, with transfer bonuses on day eight.",
-   "watch_status": "emerging",
-   "has_vet": false
-  },
-  {
-   "name": "Acne Studios",
-   "slug": "acne-studios",
-   "count": 18,
-   "count_30d": 16,
-   "first_seen": "2026-11-21T03:01:59Z",
-   "last_seen": "2026-12-23T03:07:28Z",
-   "sections": {},
-   "top_relevance": 1,
-   "latest_summary": "Acne Studios is hiring a production coordinator in Stockholm.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Plaza Premium",
    "slug": "plaza-premium",
    "count": 17,
@@ -1574,6 +1543,24 @@
    "has_vet": false
   },
   {
+   "name": "Best Buy",
+   "slug": "best-buy",
+   "count": 21,
+   "count_30d": 15,
+   "first_seen": "2026-11-20T19:00:16Z",
+   "last_seen": "2026-12-23T14:46:25Z",
+   "sections": {
+    "community": 11,
+    "partnerships": 3,
+    "spending_data": 3,
+    "luxury": 2
+   },
+   "top_relevance": 3,
+   "latest_summary": "Cashstar is discounting Best Buy e-gift cards by 5 percent, capped at a $500 purchase, for a short window.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "Moncler",
    "slug": "moncler",
    "count": 21,
@@ -1604,24 +1591,6 @@
    "top_relevance": 4,
    "latest_summary": "Food & Wine's 15 Best New Chefs are now cooking at several of Resy's top-ranked restaurants.",
    "watch_status": "emerging",
-   "has_vet": false
-  },
-  {
-   "name": "Disney",
-   "slug": "disney",
-   "count": 20,
-   "count_30d": 15,
-   "first_seen": "2026-11-21T06:09:11Z",
-   "last_seen": "2026-12-20T01:00:00Z",
-   "sections": {
-    "luxury": 6,
-    "partnerships": 4,
-    "community": 3,
-    "premium_cards": 2
-   },
-   "top_relevance": 4,
-   "latest_summary": "Marvel's film chief reportedly plans a drastic reset of the franchise to counter audience fatigue.",
-   "watch_status": null,
    "has_vet": false
   },
   {
@@ -1670,6 +1639,19 @@
    },
    "top_relevance": 3,
    "latest_summary": "A new lounge finder from Mainly Miles helps travelers check which Singapore Airlines lounge they can access.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Acne Studios",
+   "slug": "acne-studios",
+   "count": 18,
+   "count_30d": 15,
+   "first_seen": "2026-11-21T03:01:59Z",
+   "last_seen": "2026-12-23T03:07:28Z",
+   "sections": {},
+   "top_relevance": 1,
+   "latest_summary": "Acne Studios is hiring a production coordinator in Stockholm.",
    "watch_status": null,
    "has_vet": false
   },
@@ -1774,6 +1756,24 @@
    },
    "top_relevance": 3,
    "latest_summary": "Boeing's 777X certification slipped again after a GE9X engine issue, and Emirates and Lufthansa now expect deliveries in 2028.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Disney",
+   "slug": "disney",
+   "count": 20,
+   "count_30d": 14,
+   "first_seen": "2026-11-21T06:09:11Z",
+   "last_seen": "2026-12-20T01:00:00Z",
+   "sections": {
+    "luxury": 6,
+    "partnerships": 4,
+    "community": 3,
+    "premium_cards": 2
+   },
+   "top_relevance": 4,
+   "latest_summary": "Marvel's film chief reportedly plans a drastic reset of the franchise to counter audience fatigue.",
    "watch_status": null,
    "has_vet": false
   },
@@ -1897,24 +1897,6 @@
    "has_vet": false
   },
   {
-   "name": "Target",
-   "slug": "target",
-   "count": 24,
-   "count_30d": 13,
-   "first_seen": "2026-11-18T17:56:50Z",
-   "last_seen": "2026-12-18T04:24:23Z",
-   "sections": {
-    "community": 6,
-    "partnerships": 2,
-    "spending_data": 2,
-    "wells": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "A market commentary asks what a $48 Target share price signals beyond the day's trading.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "BYD",
    "slug": "byd",
    "count": 16,
@@ -1944,6 +1926,21 @@
    },
    "top_relevance": 4,
    "latest_summary": "A 24/7 Wall St. piece compares Toast and Block as stock picks, which is market content outside this site's scope.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "EssilorLuxottica",
+   "slug": "essilorluxottica",
+   "count": 16,
+   "count_30d": 13,
+   "first_seen": "2026-11-19T14:07:09Z",
+   "last_seen": "2026-12-24T08:22:00Z",
+   "sections": {
+    "luxury": 15
+   },
+   "top_relevance": 3,
+   "latest_summary": "EssilorLuxottica agreed to acquire Canadian optical chain New Look Vision and its 500 stores.",
    "watch_status": null,
    "has_vet": false
   },
@@ -2011,6 +2008,24 @@
    },
    "top_relevance": 2,
    "latest_summary": "Arajet has taken delivery of its 17th Boeing 737 MAX 8 and targets a 25-aircraft fleet by 2027.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Target",
+   "slug": "target",
+   "count": 24,
+   "count_30d": 12,
+   "first_seen": "2026-11-18T17:56:50Z",
+   "last_seen": "2026-12-18T04:24:23Z",
+   "sections": {
+    "community": 6,
+    "partnerships": 2,
+    "spending_data": 2,
+    "wells": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "A market commentary asks what a $48 Target share price signals beyond the day's trading.",
    "watch_status": null,
    "has_vet": false
   },
@@ -2084,6 +2099,23 @@
    "has_vet": false
   },
   {
+   "name": "Berkshire Hathaway",
+   "slug": "berkshire-hathaway",
+   "count": 13,
+   "count_30d": 12,
+   "first_seen": "2026-11-23T15:45:02Z",
+   "last_seen": "2026-12-23T15:23:35Z",
+   "sections": {
+    "partnerships": 1,
+    "luxury": 1,
+    "wells": 1
+   },
+   "top_relevance": 4,
+   "latest_summary": "Berkshire Hathaway's Delta stake reflects the airline's shift toward a premium and loyalty-driven business model.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "Atome",
    "slug": "atome",
    "count": 12,
@@ -2112,37 +2144,6 @@
    },
    "top_relevance": 3,
    "latest_summary": "Auction houses report a record year as collector confidence improves.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "EssilorLuxottica",
-   "slug": "essilorluxottica",
-   "count": 14,
-   "count_30d": 11,
-   "first_seen": "2026-11-19T14:07:09Z",
-   "last_seen": "2026-12-24T07:26:00Z",
-   "sections": {
-    "luxury": 13
-   },
-   "top_relevance": 3,
-   "latest_summary": "EssilorLuxottica has agreed to acquire Canadian eyewear retailer New Look Vision.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Berkshire Hathaway",
-   "slug": "berkshire-hathaway",
-   "count": 12,
-   "count_30d": 11,
-   "first_seen": "2026-11-23T15:45:02Z",
-   "last_seen": "2026-12-23T15:23:35Z",
-   "sections": {
-    "partnerships": 1,
-    "luxury": 1
-   },
-   "top_relevance": 4,
-   "latest_summary": "Berkshire Hathaway's Delta stake reflects the airline's shift toward a premium and loyalty-driven business model.",
    "watch_status": null,
    "has_vet": false
   },
@@ -2356,21 +2357,6 @@
    },
    "top_relevance": 3,
    "latest_summary": "T-Mobile's weekly Tuesday perks include free fuzzy socks and a Tropical Smoothie Cafe drink.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Sezzle",
-   "slug": "sezzle",
-   "count": 13,
-   "count_30d": 10,
-   "first_seen": "2026-11-19T04:06:39Z",
-   "last_seen": "2026-12-23T16:13:12Z",
-   "sections": {
-    "lending": 13
-   },
-   "top_relevance": 4,
-   "latest_summary": "Sezzle, a buy now, pay later provider, shares dropped about 5.4% in Wednesday morning trading.",
    "watch_status": null,
    "has_vet": false
   },
@@ -2639,23 +2625,6 @@
    "has_vet": false
   },
   {
-   "name": "Air France",
-   "slug": "air-france",
-   "count": 10,
-   "count_30d": 9,
-   "first_seen": "2026-11-19T17:39:23Z",
-   "last_seen": "2026-12-20T12:42:38Z",
-   "sections": {
-    "premium_cards": 4,
-    "community": 4,
-    "partnerships": 2
-   },
-   "top_relevance": 3,
-   "latest_summary": "SkyTeam Elite Plus members lost lounge access on some Air France and KLM flights within the Schengen zone, with no stated reason.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "KLM",
    "slug": "klm",
    "count": 10,
@@ -2820,6 +2789,21 @@
    "has_vet": false
   },
   {
+   "name": "Sezzle",
+   "slug": "sezzle",
+   "count": 13,
+   "count_30d": 8,
+   "first_seen": "2026-11-19T04:06:39Z",
+   "last_seen": "2026-12-23T16:13:12Z",
+   "sections": {
+    "lending": 13
+   },
+   "top_relevance": 4,
+   "latest_summary": "Sezzle, a buy now, pay later provider, shares dropped about 5.4% in Wednesday morning trading.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "Sam's Club",
    "slug": "sams-club",
    "count": 11,
@@ -2866,6 +2850,23 @@
    },
    "top_relevance": 3,
    "latest_summary": "An expired Costco membership promotion offered a gift card and up to 4,000 Wyndham Rewards points for new members.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Air France",
+   "slug": "air-france",
+   "count": 10,
+   "count_30d": 8,
+   "first_seen": "2026-11-19T17:39:23Z",
+   "last_seen": "2026-12-20T12:42:38Z",
+   "sections": {
+    "premium_cards": 4,
+    "community": 4,
+    "partnerships": 2
+   },
+   "top_relevance": 3,
+   "latest_summary": "SkyTeam Elite Plus members lost lounge access on some Air France and KLM flights within the Schengen zone, with no stated reason.",
    "watch_status": null,
    "has_vet": false
   },
@@ -3039,42 +3040,6 @@
    },
    "top_relevance": 1,
    "latest_summary": "A Wells Fargo analyst estimates Tesla earns about nine times Waymo's profit per robotaxi ride.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Adyen",
-   "slug": "adyen",
-   "count": 21,
-   "count_30d": 7,
-   "first_seen": "2026-11-20T15:02:00Z",
-   "last_seen": "2026-12-11T17:50:00Z",
-   "sections": {
-    "partnerships": 12,
-    "lending": 12,
-    "luxury": 1,
-    "spending_data": 1
-   },
-   "top_relevance": 4,
-   "latest_summary": "Samsung is consolidating its European eStore payments onto Adyen and adding Wero payments in Germany.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Kohl's",
-   "slug": "kohls",
-   "count": 9,
-   "count_30d": 7,
-   "first_seen": "2026-11-24T13:19:00Z",
-   "last_seen": "2026-12-21T21:34:00Z",
-   "sections": {
-    "community": 2,
-    "spending_data": 2,
-    "regulatory": 1,
-    "lending": 1
-   },
-   "top_relevance": 3,
-   "latest_summary": "A class action accuses Kohl's and Capital One of deceptive fees on a shared credit card.",
    "watch_status": null,
    "has_vet": false
   },
@@ -3534,6 +3499,24 @@
    "has_vet": false
   },
   {
+   "name": "Adyen",
+   "slug": "adyen",
+   "count": 21,
+   "count_30d": 6,
+   "first_seen": "2026-11-20T15:02:00Z",
+   "last_seen": "2026-12-11T17:50:00Z",
+   "sections": {
+    "partnerships": 12,
+    "lending": 12,
+    "luxury": 1,
+    "spending_data": 1
+   },
+   "top_relevance": 4,
+   "latest_summary": "Samsung is consolidating its European eStore payments onto Adyen and adding Wero payments in Germany.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "Dollar Tree",
    "slug": "dollar-tree",
    "count": 16,
@@ -3584,21 +3567,6 @@
    "has_vet": false
   },
   {
-   "name": "Jumeirah",
-   "slug": "jumeirah",
-   "count": 10,
-   "count_30d": 6,
-   "first_seen": "2026-11-23T09:26:56Z",
-   "last_seen": "2026-11-27T21:36:50Z",
-   "sections": {
-    "luxury": 10
-   },
-   "top_relevance": 3,
-   "latest_summary": "Jumeirah plans to open a hotel on Lake Como in Torno in 2027.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Equifax",
    "slug": "equifax",
    "count": 10,
@@ -3616,17 +3584,20 @@
    "has_vet": false
   },
   {
-   "name": "Miu Miu",
-   "slug": "miu-miu",
-   "count": 10,
+   "name": "Kohl's",
+   "slug": "kohls",
+   "count": 9,
    "count_30d": 6,
-   "first_seen": "2026-11-20T06:20:36Z",
-   "last_seen": "2026-12-24T06:31:00Z",
+   "first_seen": "2026-11-24T13:19:00Z",
+   "last_seen": "2026-12-21T21:34:00Z",
    "sections": {
-    "luxury": 1
+    "community": 2,
+    "spending_data": 2,
+    "regulatory": 1,
+    "lending": 1
    },
-   "top_relevance": 1,
-   "latest_summary": "Miu Miu posted a full-time shoe client advisor job at Harrods in London.",
+   "top_relevance": 3,
+   "latest_summary": "A class action accuses Kohl's and Capital One of deceptive fees on a shared credit card.",
    "watch_status": null,
    "has_vet": false
   },
@@ -4008,6 +3979,22 @@
    "has_vet": false
   },
   {
+   "name": "VPBank",
+   "slug": "vpbank",
+   "count": 6,
+   "count_30d": 6,
+   "first_seen": "2026-12-18T09:03:00Z",
+   "last_seen": "2026-12-25T09:20:34Z",
+   "sections": {
+    "premium_cards": 3,
+    "partnerships": 1
+   },
+   "top_relevance": 3,
+   "latest_summary": "VPBank and Central Retail have launched The 1 card, a Vietnamese co-brand card with a points model tied to everyday retail spend.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "CIBC",
    "slug": "cibc",
    "count": 6,
@@ -4159,6 +4146,21 @@
    "sections": {},
    "top_relevance": 1,
    "latest_summary": "Chainlink is making NYSE real-time quote and trading data available on more than 70 blockchains.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Miu Miu",
+   "slug": "miu-miu",
+   "count": 10,
+   "count_30d": 5,
+   "first_seen": "2026-11-20T06:20:36Z",
+   "last_seen": "2026-12-24T06:31:00Z",
+   "sections": {
+    "luxury": 1
+   },
+   "top_relevance": 1,
+   "latest_summary": "Miu Miu posted a full-time shoe client advisor job at Harrods in London.",
    "watch_status": null,
    "has_vet": false
   },
@@ -4372,23 +4374,6 @@
    "has_vet": false
   },
   {
-   "name": "Aeroplan",
-   "slug": "aeroplan",
-   "count": 5,
-   "count_30d": 5,
-   "first_seen": "2026-11-25T08:03:37Z",
-   "last_seen": "2026-12-24T19:20:15Z",
-   "sections": {
-    "premium_cards": 3,
-    "community": 2,
-    "partnerships": 2
-   },
-   "top_relevance": 4,
-   "latest_summary": "Chase refreshed the Aeroplan card with a 115,000-point bonus, $195 fee and Air Canada benefits, while the 1.25% Pay Yourself Back rate ends 12/31/26.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Deutsche Bank",
    "slug": "deutsche-bank",
    "count": 5,
@@ -4508,21 +4493,6 @@
    "has_vet": false
   },
   {
-   "name": "Giftcards.com",
-   "slug": "giftcards-com",
-   "count": 5,
-   "count_30d": 5,
-   "first_seen": "2026-11-25T01:45:30Z",
-   "last_seen": "2026-12-24T19:20:27Z",
-   "sections": {
-    "community": 5
-   },
-   "top_relevance": 2,
-   "latest_summary": "Giftcards.com is discounting select One4All gift cards by 5 percent with a code that runs through late December 2026.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "UniCredit",
    "slug": "unicredit",
    "count": 5,
@@ -4565,21 +4535,6 @@
    "has_vet": false
   },
   {
-   "name": "IndiGo",
-   "slug": "indigo",
-   "count": 5,
-   "count_30d": 5,
-   "first_seen": "2026-11-25T08:30:00Z",
-   "last_seen": "2026-12-16T07:39:03Z",
-   "sections": {
-    "luxury": 2
-   },
-   "top_relevance": 2,
-   "latest_summary": "Seychelles wants more visitors from India after Gulf airline disruption, but depends on airlines such as IndiGo adding flights.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Banco Safra",
    "slug": "banco-safra",
    "count": 5,
@@ -4589,21 +4544,6 @@
    "sections": {},
    "top_relevance": 1,
    "latest_summary": "Bloomberg has published a profile of Banco Safra executive Bruno Appelbaum.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "VPBank",
-   "slug": "vpbank",
-   "count": 5,
-   "count_30d": 5,
-   "first_seen": "2026-12-18T09:03:00Z",
-   "last_seen": "2026-12-24T10:06:37Z",
-   "sections": {
-    "premium_cards": 3
-   },
-   "top_relevance": 3,
-   "latest_summary": "VPBank promotes its Private card, presenting its privileges as part of a broader lifestyle offer.",
    "watch_status": null,
    "has_vet": false
   },
@@ -4887,6 +4827,21 @@
    "has_vet": false
   },
   {
+   "name": "Jumeirah",
+   "slug": "jumeirah",
+   "count": 10,
+   "count_30d": 4,
+   "first_seen": "2026-11-23T09:26:56Z",
+   "last_seen": "2026-11-27T21:36:50Z",
+   "sections": {
+    "luxury": 10
+   },
+   "top_relevance": 3,
+   "latest_summary": "Jumeirah plans to open a hotel on Lake Como in Torno in 2027.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "Aldi",
    "slug": "aldi",
    "count": 9,
@@ -5029,6 +4984,23 @@
    "has_vet": false
   },
   {
+   "name": "Aeroplan",
+   "slug": "aeroplan",
+   "count": 5,
+   "count_30d": 4,
+   "first_seen": "2026-11-25T08:03:37Z",
+   "last_seen": "2026-12-24T19:20:15Z",
+   "sections": {
+    "premium_cards": 3,
+    "community": 2,
+    "partnerships": 2
+   },
+   "top_relevance": 4,
+   "latest_summary": "Chase refreshed the Aeroplan card with a 115,000-point bonus, $195 fee and Air Canada benefits, while the 1.25% Pay Yourself Back rate ends 12/31/26.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "Breeze Airways",
    "slug": "breeze-airways",
    "count": 5,
@@ -5159,6 +5131,21 @@
    "has_vet": false
   },
   {
+   "name": "IndiGo",
+   "slug": "indigo",
+   "count": 5,
+   "count_30d": 4,
+   "first_seen": "2026-11-25T08:30:00Z",
+   "last_seen": "2026-12-16T07:39:03Z",
+   "sections": {
+    "luxury": 2
+   },
+   "top_relevance": 2,
+   "latest_summary": "Seychelles wants more visitors from India after Gulf airline disruption, but depends on airlines such as IndiGo adding flights.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "LATAM",
    "slug": "latam",
    "count": 5,
@@ -5171,39 +5158,6 @@
    },
    "top_relevance": 2,
    "latest_summary": "China Eastern will start twice-weekly Auckland to Santiago flights in May 2027, a route that challenges LATAM.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "nCino",
-   "slug": "ncino",
-   "count": 5,
-   "count_30d": 4,
-   "first_seen": "2026-11-24T07:16:00Z",
-   "last_seen": "2026-12-08T21:41:32Z",
-   "sections": {
-    "partnerships": 1,
-    "lending": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "Finastra and nCino are partnering to integrate Loan IQ and streamline commercial lending workflows.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Frasers Group",
-   "slug": "frasers-group",
-   "count": 5,
-   "count_30d": 4,
-   "first_seen": "2026-11-24T13:19:00Z",
-   "last_seen": "2026-12-16T21:45:51Z",
-   "sections": {
-    "spending_data": 2,
-    "partnerships": 2,
-    "luxury": 1
-   },
-   "top_relevance": 3,
-   "latest_summary": "Frasers' CEO says UK shoppers are holding out for discounts ahead of the Christmas season.",
    "watch_status": null,
    "has_vet": false
   },
@@ -5689,35 +5643,6 @@
    "has_vet": false
   },
   {
-   "name": "Rabobank",
-   "slug": "rabobank",
-   "count": 4,
-   "count_30d": 4,
-   "first_seen": "2026-11-25T10:31:00Z",
-   "last_seen": "2026-12-17T14:36:00Z",
-   "sections": {},
-   "top_relevance": 1,
-   "latest_summary": "Rabobank signed a 10-year deal with Cognizant to overhaul its mortgage operations and took a minority stake in Cognizant's new mortgage utility.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "OnePay",
-   "slug": "onepay",
-   "count": 4,
-   "count_30d": 4,
-   "first_seen": "2026-11-25T05:01:18Z",
-   "last_seen": "2026-12-23T05:01:18Z",
-   "sections": {
-    "community": 4,
-    "partnerships": 1
-   },
-   "top_relevance": 3,
-   "latest_summary": "OnePay's Wednesday gas cashback is extended through January 15, 2027, but now requires a OnePay debit or Builder card.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Bank of Montreal",
    "slug": "bank-of-montreal",
    "count": 4,
@@ -5772,6 +5697,22 @@
    },
    "top_relevance": 4,
    "latest_summary": "Skift argues IHG's Plum Guide deal is a luxury bet that leans on its 160 million members and its Chase relationship.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "ANA",
+   "slug": "ana",
+   "count": 4,
+   "count_30d": 4,
+   "first_seen": "2026-12-09T15:51:22Z",
+   "last_seen": "2026-12-23T16:04:15Z",
+   "sections": {
+    "premium_cards": 4,
+    "community": 1
+   },
+   "top_relevance": 3,
+   "latest_summary": "A guide listing fourteen ways to earn more ANA Mileage Club miles in 2026.",
    "watch_status": null,
    "has_vet": false
   },
@@ -6579,6 +6520,37 @@
    "has_vet": false
   },
   {
+   "name": "Giftcards.com",
+   "slug": "giftcards-com",
+   "count": 5,
+   "count_30d": 3,
+   "first_seen": "2026-11-25T01:45:30Z",
+   "last_seen": "2026-12-24T19:20:27Z",
+   "sections": {
+    "community": 5
+   },
+   "top_relevance": 2,
+   "latest_summary": "Giftcards.com is discounting select One4All gift cards by 5 percent with a code that runs through late December 2026.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Sephora",
+   "slug": "sephora",
+   "count": 5,
+   "count_30d": 3,
+   "first_seen": "2026-11-23T20:33:00Z",
+   "last_seen": "2026-12-25T06:01:27Z",
+   "sections": {
+    "luxury": 2,
+    "spending_data": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "Global Cosmetics News reviews Sephora's 2026 moves in global expansion, K-Beauty partnerships and AI-driven commerce.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "Clarins",
    "slug": "clarins",
    "count": 5,
@@ -6590,6 +6562,39 @@
    },
    "top_relevance": 3,
    "latest_summary": "Skincare group Clarins has acquired Evok Hotels, a move into the hospitality business.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "nCino",
+   "slug": "ncino",
+   "count": 5,
+   "count_30d": 3,
+   "first_seen": "2026-11-24T07:16:00Z",
+   "last_seen": "2026-12-08T21:41:32Z",
+   "sections": {
+    "partnerships": 1,
+    "lending": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "Finastra and nCino are partnering to integrate Loan IQ and streamline commercial lending workflows.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Frasers Group",
+   "slug": "frasers-group",
+   "count": 5,
+   "count_30d": 3,
+   "first_seen": "2026-11-24T13:19:00Z",
+   "last_seen": "2026-12-16T21:45:51Z",
+   "sections": {
+    "spending_data": 2,
+    "partnerships": 2,
+    "luxury": 1
+   },
+   "top_relevance": 3,
+   "latest_summary": "Frasers' CEO says UK shoppers are holding out for discounts ahead of the Christmas season.",
    "watch_status": null,
    "has_vet": false
   },
@@ -6749,6 +6754,23 @@
    "has_vet": false
   },
   {
+   "name": "Shein",
+   "slug": "shein",
+   "count": 4,
+   "count_30d": 3,
+   "first_seen": "2026-11-24T21:13:41Z",
+   "last_seen": "2026-12-24T15:06:37Z",
+   "sections": {
+    "regulatory": 1,
+    "spending_data": 1,
+    "luxury": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "Shein shares have fallen about 27 percent since the company's September IPO.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "Sabre",
    "slug": "sabre",
    "count": 4,
@@ -6803,6 +6825,35 @@
    "sections": {},
    "top_relevance": 1,
    "latest_summary": "SpaceX and Blue Origin are exploring supercooled liquefied natural gas as rocket propellant.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Rabobank",
+   "slug": "rabobank",
+   "count": 4,
+   "count_30d": 3,
+   "first_seen": "2026-11-25T10:31:00Z",
+   "last_seen": "2026-12-17T14:36:00Z",
+   "sections": {},
+   "top_relevance": 1,
+   "latest_summary": "Rabobank signed a 10-year deal with Cognizant to overhaul its mortgage operations and took a minority stake in Cognizant's new mortgage utility.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "OnePay",
+   "slug": "onepay",
+   "count": 4,
+   "count_30d": 3,
+   "first_seen": "2026-11-25T05:01:18Z",
+   "last_seen": "2026-12-23T05:01:18Z",
+   "sections": {
+    "community": 4,
+    "partnerships": 1
+   },
+   "top_relevance": 3,
+   "latest_summary": "OnePay's Wednesday gas cashback is extended through January 15, 2027, but now requires a OnePay debit or Builder card.",
    "watch_status": null,
    "has_vet": false
   },
@@ -7404,22 +7455,6 @@
    "has_vet": false
   },
   {
-   "name": "Dick's Sporting Goods",
-   "slug": "dicks-sporting-goods",
-   "count": 3,
-   "count_30d": 3,
-   "first_seen": "2026-11-25T02:30:13Z",
-   "last_seen": "2026-12-02T05:00:00Z",
-   "sections": {
-    "luxury": 1,
-    "partnerships": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "Dick's is leaning on its GameChanger youth sports platform to grow advertising, though scale may limit the push.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Offgrid",
    "slug": "offgrid",
    "count": 3,
@@ -7447,36 +7482,6 @@
    },
    "top_relevance": 1,
    "latest_summary": "GameStop offers a guaranteed $50 buyback on a $50 Pokemon pack when customers use promo code PPG26.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Ayala Land",
-   "slug": "ayala-land",
-   "count": 3,
-   "count_30d": 3,
-   "first_seen": "2026-11-25T10:39:39Z",
-   "last_seen": "2026-11-25T12:17:38Z",
-   "sections": {
-    "luxury": 3
-   },
-   "top_relevance": 2,
-   "latest_summary": "Mandarin Oriental is reopening a 275-room hotel in Manila's Ayala Triangle after the original property closed in 2014.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Unilever",
-   "slug": "unilever",
-   "count": 3,
-   "count_30d": 3,
-   "first_seen": "2026-11-25T08:30:00Z",
-   "last_seen": "2026-12-16T14:52:59Z",
-   "sections": {
-    "luxury": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "Wells Fargo analysts have initiated coverage of Unilever at Overweight with an $80 price target.",
    "watch_status": null,
    "has_vet": false
   },
@@ -8332,22 +8337,6 @@
    "has_vet": false
   },
   {
-   "name": "ANA",
-   "slug": "ana",
-   "count": 3,
-   "count_30d": 3,
-   "first_seen": "2026-12-09T15:51:22Z",
-   "last_seen": "2026-12-17T00:45:35Z",
-   "sections": {
-    "premium_cards": 3,
-    "community": 1
-   },
-   "top_relevance": 3,
-   "latest_summary": "Targeted ANA Amex offers were extended through December 22, 2026, requiring spend for bonus points or cash back.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Prism",
    "slug": "prism",
    "count": 3,
@@ -9117,22 +9106,6 @@
    "has_vet": false
   },
   {
-   "name": "Sephora",
-   "slug": "sephora",
-   "count": 4,
-   "count_30d": 2,
-   "first_seen": "2026-11-23T20:33:00Z",
-   "last_seen": "2026-12-11T15:53:00Z",
-   "sections": {
-    "luxury": 1,
-    "spending_data": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "Creators drove about $1B in TikTok Shop sales during Black Friday, with new brands including Sephora and Birkenstock joining the app.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Nestle",
    "slug": "nestle",
    "count": 4,
@@ -9412,19 +9385,33 @@
    "has_vet": false
   },
   {
-   "name": "Shein",
-   "slug": "shein",
+   "name": "Dick's Sporting Goods",
+   "slug": "dicks-sporting-goods",
    "count": 3,
    "count_30d": 2,
-   "first_seen": "2026-11-24T21:13:41Z",
-   "last_seen": "2026-11-25T16:25:00Z",
+   "first_seen": "2026-11-25T02:30:13Z",
+   "last_seen": "2026-12-02T05:00:00Z",
    "sections": {
-    "regulatory": 1,
-    "spending_data": 1,
-    "luxury": 1
+    "luxury": 1,
+    "partnerships": 1
    },
    "top_relevance": 2,
-   "latest_summary": "Shein agreed to pay $100M to settle FTC claims over shipping promises and product review practices.",
+   "latest_summary": "Dick's is leaning on its GameChanger youth sports platform to grow advertising, though scale may limit the push.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Ayala Land",
+   "slug": "ayala-land",
+   "count": 3,
+   "count_30d": 2,
+   "first_seen": "2026-11-25T10:39:39Z",
+   "last_seen": "2026-11-25T12:17:38Z",
+   "sections": {
+    "luxury": 3
+   },
+   "top_relevance": 2,
+   "latest_summary": "Mandarin Oriental is reopening a 275-room hotel in Manila's Ayala Triangle after the original property closed in 2014.",
    "watch_status": null,
    "has_vet": false
   },
@@ -9440,6 +9427,21 @@
    },
    "top_relevance": 2,
    "latest_summary": "On is hiring a senior lead for key account marketing in apparel, based in Zurich.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Unilever",
+   "slug": "unilever",
+   "count": 3,
+   "count_30d": 2,
+   "first_seen": "2026-11-25T08:30:00Z",
+   "last_seen": "2026-12-16T14:52:59Z",
+   "sections": {
+    "luxury": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "Wells Fargo analysts have initiated coverage of Unilever at Overweight with an $80 price target.",
    "watch_status": null,
    "has_vet": false
   },
@@ -10010,21 +10012,6 @@
    },
    "top_relevance": 1,
    "latest_summary": "A New York credit union is offering a $250 bonus for opening a checking account that meets listed requirements.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Airelles",
-   "slug": "airelles",
-   "count": 2,
-   "count_30d": 2,
-   "first_seen": "2026-11-25T10:23:27Z",
-   "last_seen": "2026-11-29T14:37:10Z",
-   "sections": {
-    "luxury": 2
-   },
-   "top_relevance": 3,
-   "latest_summary": "Airelles' Le Guanahani resort in St. Barths is now open to guests.",
    "watch_status": null,
    "has_vet": false
   },
@@ -10701,21 +10688,6 @@
    "has_vet": false
   },
   {
-   "name": "Roots",
-   "slug": "roots",
-   "count": 2,
-   "count_30d": 2,
-   "first_seen": "2026-11-25T06:36:09Z",
-   "last_seen": "2026-11-25T16:18:58Z",
-   "sections": {
-    "luxury": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "Roots selects Adyen to unify payment processing across its more than 130 stores.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "GE Aerospace",
    "slug": "ge-aerospace",
    "count": 2,
@@ -10725,62 +10697,6 @@
    "sections": {},
    "top_relevance": 1,
    "latest_summary": "BETA Technologies added a GE Aerospace executive to its board.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Pine Labs",
-   "slug": "pine-labs",
-   "count": 2,
-   "count_30d": 2,
-   "first_seen": "2026-11-25T10:41:00Z",
-   "last_seen": "2026-12-02T07:16:00Z",
-   "sections": {},
-   "top_relevance": 1,
-   "latest_summary": "Indian payments firm Pine Labs is shifting hiring toward younger staff as AI changes its work.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Prosus",
-   "slug": "prosus",
-   "count": 2,
-   "count_30d": 2,
-   "first_seen": "2026-11-25T10:31:33Z",
-   "last_seen": "2026-12-02T00:00:57Z",
-   "sections": {
-    "partnerships": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "Prosus co-led a $10 million Series A funding round for Vegapay.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Poonawalla Fincorp",
-   "slug": "poonawalla-fincorp",
-   "count": 2,
-   "count_30d": 2,
-   "first_seen": "2026-11-25T06:17:13Z",
-   "last_seen": "2026-12-01T07:09:09Z",
-   "sections": {},
-   "top_relevance": 1,
-   "latest_summary": "Poonawalla Fincorp promoted Hitesh Ruprela to senior vice president of information technology.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "GameChanger",
-   "slug": "gamechanger",
-   "count": 2,
-   "count_30d": 2,
-   "first_seen": "2026-11-25T02:30:13Z",
-   "last_seen": "2026-12-02T05:00:00Z",
-   "sections": {
-    "partnerships": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "Dick's is leaning on its GameChanger youth sports platform to grow advertising, though scale may limit the push.",
    "watch_status": null,
    "has_vet": false
   },
@@ -10978,21 +10894,6 @@
    },
    "top_relevance": 2,
    "latest_summary": "The Points Guy reviews Roki Collection in Queenstown, New Zealand, describing a quiet, understated luxury stay.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "All Nippon Airways",
-   "slug": "all-nippon-airways",
-   "count": 2,
-   "count_30d": 2,
-   "first_seen": "2026-12-12T16:28:19Z",
-   "last_seen": "2026-12-23T16:05:17Z",
-   "sections": {
-    "premium_cards": 2
-   },
-   "top_relevance": 2,
-   "latest_summary": "A guide lays out ways to get the most value from ANA Mileage Club miles.",
    "watch_status": null,
    "has_vet": false
   },
@@ -15630,6 +15531,21 @@
    "has_vet": false
   },
   {
+   "name": "Airelles",
+   "slug": "airelles",
+   "count": 2,
+   "count_30d": 1,
+   "first_seen": "2026-11-25T10:23:27Z",
+   "last_seen": "2026-11-29T14:37:10Z",
+   "sections": {
+    "luxury": 2
+   },
+   "top_relevance": 3,
+   "latest_summary": "Airelles' Le Guanahani resort in St. Barths is now open to guests.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "Beefbar",
    "slug": "beefbar",
    "count": 2,
@@ -15764,6 +15680,21 @@
    "has_vet": false
   },
   {
+   "name": "Roots",
+   "slug": "roots",
+   "count": 2,
+   "count_30d": 1,
+   "first_seen": "2026-11-25T06:36:09Z",
+   "last_seen": "2026-11-25T16:18:58Z",
+   "sections": {
+    "luxury": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "Roots selects Adyen to unify payment processing across its more than 130 stores.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "OpenPayd",
    "slug": "openpayd",
    "count": 2,
@@ -15790,6 +15721,62 @@
    },
    "top_relevance": 2,
    "latest_summary": "Scottish luxury hotel Douneside House plans a new spa opening in April 2027.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Pine Labs",
+   "slug": "pine-labs",
+   "count": 2,
+   "count_30d": 1,
+   "first_seen": "2026-11-25T10:41:00Z",
+   "last_seen": "2026-12-02T07:16:00Z",
+   "sections": {},
+   "top_relevance": 1,
+   "latest_summary": "Indian payments firm Pine Labs is shifting hiring toward younger staff as AI changes its work.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Prosus",
+   "slug": "prosus",
+   "count": 2,
+   "count_30d": 1,
+   "first_seen": "2026-11-25T10:31:33Z",
+   "last_seen": "2026-12-02T00:00:57Z",
+   "sections": {
+    "partnerships": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "Prosus co-led a $10 million Series A funding round for Vegapay.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Poonawalla Fincorp",
+   "slug": "poonawalla-fincorp",
+   "count": 2,
+   "count_30d": 1,
+   "first_seen": "2026-11-25T06:17:13Z",
+   "last_seen": "2026-12-01T07:09:09Z",
+   "sections": {},
+   "top_relevance": 1,
+   "latest_summary": "Poonawalla Fincorp promoted Hitesh Ruprela to senior vice president of information technology.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "GameChanger",
+   "slug": "gamechanger",
+   "count": 2,
+   "count_30d": 1,
+   "first_seen": "2026-11-25T02:30:13Z",
+   "last_seen": "2026-12-02T05:00:00Z",
+   "sections": {
+    "partnerships": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "Dick's is leaning on its GameChanger youth sports platform to grow advertising, though scale may limit the push.",
    "watch_status": null,
    "has_vet": false
   },
@@ -20844,288 +20831,47 @@
    "has_vet": false
   },
   {
-   "name": "Li Auto",
-   "slug": "li-auto",
+   "name": "Central Retail",
+   "slug": "central-retail",
    "count": 1,
    "count_30d": 1,
-   "first_seen": "2026-11-25T10:46:00Z",
-   "last_seen": "2026-11-25T10:46:00Z",
-   "sections": {},
-   "top_relevance": 1,
-   "latest_summary": "Li Auto remains unprofitable despite growing vehicle sales.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Napier AI",
-   "slug": "napier-ai",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T10:45:00Z",
-   "last_seen": "2026-11-25T10:45:00Z",
-   "sections": {},
-   "top_relevance": 1,
-   "latest_summary": "Stafford Building Society has gone live with an AI-powered financial crime compliance platform from Mutual Vision.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Mutual Vision",
-   "slug": "mutual-vision",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T10:45:00Z",
-   "last_seen": "2026-11-25T10:45:00Z",
-   "sections": {},
-   "top_relevance": 1,
-   "latest_summary": "Stafford Building Society has gone live with an AI-powered financial crime compliance platform from Mutual Vision.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "EFG",
-   "slug": "efg",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T10:41:32Z",
-   "last_seen": "2026-11-25T10:41:32Z",
-   "sections": {},
-   "top_relevance": 1,
-   "latest_summary": "EFG is expanding into debt advisory as Middle East IPO activity slumps.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Palazzo Monnalisa",
-   "slug": "palazzo-monnalisa",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T10:25:38Z",
-   "last_seen": "2026-11-25T10:25:38Z",
+   "first_seen": "2026-12-25T09:20:34Z",
+   "last_seen": "2026-12-25T09:20:34Z",
    "sections": {
-    "luxury": 1
+    "partnerships": 1
    },
    "top_relevance": 2,
-   "latest_summary": "The Palazzo Monnalisa in Florence has reopened as a five-star hotel with a garden near the Duomo.",
+   "latest_summary": "VPBank and Central Retail have launched The 1 card, a Vietnamese co-brand card with a points model tied to everyday retail spend.",
    "watch_status": null,
    "has_vet": false
   },
   {
-   "name": "LaListe",
-   "slug": "laliste",
+   "name": "Fundiin",
+   "slug": "fundiin",
    "count": 1,
    "count_30d": 1,
-   "first_seen": "2026-11-25T08:51:51Z",
-   "last_seen": "2026-11-25T08:51:51Z",
-   "sections": {
-    "luxury": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "LaListe has published its 2027 ranking of top restaurants, with seven of the thirteen honorees located in Europe.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Bengaluru Airport",
-   "slug": "bengaluru-airport",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T08:49:02Z",
-   "last_seen": "2026-11-25T08:49:02Z",
-   "sections": {
-    "premium_cards": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "A passenger reported maggots in food served at a Bengaluru airport lounge, and the airport has issued a response.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "McCormick",
-   "slug": "mccormick",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T08:30:00Z",
-   "last_seen": "2026-11-25T08:30:00Z",
-   "sections": {},
-   "top_relevance": 1,
-   "latest_summary": "A UK regulator says McCormick's sale of Colman's could resolve concerns over Unilever's foods merger.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Payfit",
-   "slug": "payfit",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T08:00:00Z",
-   "last_seen": "2026-11-25T08:00:00Z",
+   "first_seen": "2026-12-25T07:44:35Z",
+   "last_seen": "2026-12-25T07:44:35Z",
    "sections": {
     "lending": 1
    },
    "top_relevance": 2,
-   "latest_summary": "A Payfit survey finds half of UK workers struggle financially before payday.",
+   "latest_summary": "Vietnamese BNPL provider Fundiin is partnering with the Ho Chi Minh City branch of Bank SinoPac on personal financial products.",
    "watch_status": null,
    "has_vet": false
   },
   {
-   "name": "WHP Global",
-   "slug": "whp-global",
+   "name": "Bank SinoPac",
+   "slug": "bank-sinopac",
    "count": 1,
    "count_30d": 1,
-   "first_seen": "2026-11-25T07:03:00Z",
-   "last_seen": "2026-11-25T07:03:00Z",
+   "first_seen": "2026-12-25T07:44:35Z",
+   "last_seen": "2026-12-25T07:44:35Z",
    "sections": {
-    "luxury": 1
+    "lending": 1
    },
    "top_relevance": 2,
-   "latest_summary": "WHP Global and G-III are aiming to grow the Marc Jacobs brand into a $1 billion business.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "G-III",
-   "slug": "g-iii",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T07:03:00Z",
-   "last_seen": "2026-11-25T07:03:00Z",
-   "sections": {
-    "luxury": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "WHP Global and G-III are aiming to grow the Marc Jacobs brand into a $1 billion business.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Xiaomi",
-   "slug": "xiaomi",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T06:09:00Z",
-   "last_seen": "2026-11-25T06:09:00Z",
-   "sections": {},
-   "top_relevance": 1,
-   "latest_summary": "Xiaomi is signaling possible UK plans as its EV business prepares for a European entry.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Vogue Business",
-   "slug": "vogue-business",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T05:30:00Z",
-   "last_seen": "2026-11-25T05:30:00Z",
-   "sections": {
-    "luxury": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "Vogue Business has named the top performers in its 2026 Watch Index, a ranking of luxury brands.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "OneFlight",
-   "slug": "oneflight",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T04:35:43Z",
-   "last_seen": "2026-11-25T04:35:43Z",
-   "sections": {
-    "luxury": 1,
-    "partnerships": 1
-   },
-   "top_relevance": 3,
-   "latest_summary": "Five new lawsuits against OneFlight allege about $2.8 million in losses for jet card holders.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Urban Outfitters",
-   "slug": "urban-outfitters",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T04:32:29Z",
-   "last_seen": "2026-11-25T04:32:29Z",
-   "sections": {
-    "luxury": 1,
-    "spending_data": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "Urban Outfitters reported record quarterly growth, driven by its Free People brand.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Mrrebates",
-   "slug": "mrrebates",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T04:03:38Z",
-   "last_seen": "2026-11-25T04:03:38Z",
-   "sections": {
-    "community": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "Mrrebates is offering a targeted holiday bonus of $5 to new and existing users, with a $10 minimum before cashout.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Bloom",
-   "slug": "bloom",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T04:00:59Z",
-   "last_seen": "2026-11-25T04:00:59Z",
-   "sections": {
-    "luxury": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "Indian hotel group Bloom raised $75 million from Kedaara and plans to expand into Southeast Asia while doubling its room count.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Kedaara",
-   "slug": "kedaara",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T04:00:59Z",
-   "last_seen": "2026-11-25T04:00:59Z",
-   "sections": {
-    "luxury": 1
-   },
-   "top_relevance": 2,
-   "latest_summary": "Indian hotel group Bloom raised $75 million from Kedaara and plans to expand into Southeast Asia while doubling its room count.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Hard Rock Bet",
-   "slug": "hard-rock-bet",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T03:23:00Z",
-   "last_seen": "2026-11-25T03:23:00Z",
-   "sections": {},
-   "top_relevance": 1,
-   "latest_summary": "A promo code page advertises bonus spins and cash back for the Hard Rock Bet Casino.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
-   "name": "Korea Electric Power",
-   "slug": "korea-electric-power",
-   "count": 1,
-   "count_30d": 1,
-   "first_seen": "2026-11-25T03:05:00Z",
-   "last_seen": "2026-11-25T03:05:00Z",
-   "sections": {},
-   "top_relevance": 2,
-   "latest_summary": "Korea Electric Power will give customers affected by a data leak free insurance covering fraud losses of up to about $7,400.",
+   "latest_summary": "Vietnamese BNPL provider Fundiin is partnering with the Ho Chi Minh City branch of Bank SinoPac on personal financial products.",
    "watch_status": null,
    "has_vet": false
   },
@@ -21255,6 +21001,19 @@
    "sections": {},
    "top_relevance": 1,
    "latest_summary": "Bank of America halved its valuation estimate for Oklo after a reactor delay.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Quantinuum",
+   "slug": "quantinuum",
+   "count": 1,
+   "count_30d": 1,
+   "first_seen": "2026-12-24T19:40:25Z",
+   "last_seen": "2026-12-24T19:40:25Z",
+   "sections": {},
+   "top_relevance": 1,
+   "latest_summary": "Bank of America projects roughly $300 million in Quantinuum sales in 2028, a quantum computing story outside card coverage.",
    "watch_status": null,
    "has_vet": false
   },
@@ -21481,6 +21240,21 @@
    "has_vet": false
   },
   {
+   "name": "Fortnum & Mason",
+   "slug": "fortnum-and-mason",
+   "count": 1,
+   "count_30d": 1,
+   "first_seen": "2026-12-24T09:35:33Z",
+   "last_seen": "2026-12-24T09:35:33Z",
+   "sections": {
+    "luxury": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "Fortnum & Mason's CEO discusses festive sales performance and its biscuit and food lines in an interview.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "TruStage",
    "slug": "trustage",
    "count": 1,
@@ -21533,6 +21307,21 @@
    },
    "top_relevance": 2,
    "latest_summary": "Paysera launched Visa+ for eligible Visa cardholders, letting them receive money using a mobile number in its app.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "New Look Vision",
+   "slug": "new-look-vision",
+   "count": 1,
+   "count_30d": 1,
+   "first_seen": "2026-12-24T08:22:00Z",
+   "last_seen": "2026-12-24T08:22:00Z",
+   "sections": {
+    "luxury": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "EssilorLuxottica agreed to acquire Canadian optical chain New Look Vision and its 500 stores.",
    "watch_status": null,
    "has_vet": false
   },
@@ -21803,6 +21592,19 @@
    "has_vet": false
   },
   {
+   "name": "Pepper International",
+   "slug": "pepper-international",
+   "count": 1,
+   "count_30d": 1,
+   "first_seen": "2026-12-23T17:59:52Z",
+   "last_seen": "2026-12-23T17:59:52Z",
+   "sections": {},
+   "top_relevance": 1,
+   "latest_summary": "A video interview in which Pepper International's CEO expects a bumpy stretch for markets.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "BOXABL",
    "slug": "boxabl",
    "count": 1,
@@ -22003,6 +21805,21 @@
    "has_vet": false
   },
   {
+   "name": "All Nippon Airways",
+   "slug": "all-nippon-airways",
+   "count": 1,
+   "count_30d": 1,
+   "first_seen": "2026-12-23T16:05:17Z",
+   "last_seen": "2026-12-23T16:05:17Z",
+   "sections": {
+    "premium_cards": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "A guide lays out ways to get the most value from ANA Mileage Club miles.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
    "name": "Guitar Center",
    "slug": "guitar-center",
    "count": 1,
@@ -22012,6 +21829,21 @@
    "sections": {},
    "top_relevance": 1,
    "latest_summary": "A law firm is investigating possible damages for Guitar Center customers affected by a data breach.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Extell",
+   "slug": "extell",
+   "count": 1,
+   "count_30d": 1,
+   "first_seen": "2026-12-23T15:40:20Z",
+   "last_seen": "2026-12-23T15:40:20Z",
+   "sections": {
+    "spending_data": 1
+   },
+   "top_relevance": 3,
+   "latest_summary": "A luxury condo in Extell's Upper West Side tower sold for about $73 million.",
    "watch_status": null,
    "has_vet": false
   },
@@ -48416,6 +48248,292 @@
    "sections": {},
    "top_relevance": 1,
    "latest_summary": "Three public sector bank unions in India threaten a nationwide strike over the proposed sale of IDBI Bank.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Li Auto",
+   "slug": "li-auto",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T10:46:00Z",
+   "last_seen": "2026-11-25T10:46:00Z",
+   "sections": {},
+   "top_relevance": 1,
+   "latest_summary": "Li Auto remains unprofitable despite growing vehicle sales.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Napier AI",
+   "slug": "napier-ai",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T10:45:00Z",
+   "last_seen": "2026-11-25T10:45:00Z",
+   "sections": {},
+   "top_relevance": 1,
+   "latest_summary": "Stafford Building Society has gone live with an AI-powered financial crime compliance platform from Mutual Vision.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Mutual Vision",
+   "slug": "mutual-vision",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T10:45:00Z",
+   "last_seen": "2026-11-25T10:45:00Z",
+   "sections": {},
+   "top_relevance": 1,
+   "latest_summary": "Stafford Building Society has gone live with an AI-powered financial crime compliance platform from Mutual Vision.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "EFG",
+   "slug": "efg",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T10:41:32Z",
+   "last_seen": "2026-11-25T10:41:32Z",
+   "sections": {},
+   "top_relevance": 1,
+   "latest_summary": "EFG is expanding into debt advisory as Middle East IPO activity slumps.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Palazzo Monnalisa",
+   "slug": "palazzo-monnalisa",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T10:25:38Z",
+   "last_seen": "2026-11-25T10:25:38Z",
+   "sections": {
+    "luxury": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "The Palazzo Monnalisa in Florence has reopened as a five-star hotel with a garden near the Duomo.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "LaListe",
+   "slug": "laliste",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T08:51:51Z",
+   "last_seen": "2026-11-25T08:51:51Z",
+   "sections": {
+    "luxury": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "LaListe has published its 2027 ranking of top restaurants, with seven of the thirteen honorees located in Europe.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Bengaluru Airport",
+   "slug": "bengaluru-airport",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T08:49:02Z",
+   "last_seen": "2026-11-25T08:49:02Z",
+   "sections": {
+    "premium_cards": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "A passenger reported maggots in food served at a Bengaluru airport lounge, and the airport has issued a response.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "McCormick",
+   "slug": "mccormick",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T08:30:00Z",
+   "last_seen": "2026-11-25T08:30:00Z",
+   "sections": {},
+   "top_relevance": 1,
+   "latest_summary": "A UK regulator says McCormick's sale of Colman's could resolve concerns over Unilever's foods merger.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Payfit",
+   "slug": "payfit",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T08:00:00Z",
+   "last_seen": "2026-11-25T08:00:00Z",
+   "sections": {
+    "lending": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "A Payfit survey finds half of UK workers struggle financially before payday.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "WHP Global",
+   "slug": "whp-global",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T07:03:00Z",
+   "last_seen": "2026-11-25T07:03:00Z",
+   "sections": {
+    "luxury": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "WHP Global and G-III are aiming to grow the Marc Jacobs brand into a $1 billion business.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "G-III",
+   "slug": "g-iii",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T07:03:00Z",
+   "last_seen": "2026-11-25T07:03:00Z",
+   "sections": {
+    "luxury": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "WHP Global and G-III are aiming to grow the Marc Jacobs brand into a $1 billion business.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Xiaomi",
+   "slug": "xiaomi",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T06:09:00Z",
+   "last_seen": "2026-11-25T06:09:00Z",
+   "sections": {},
+   "top_relevance": 1,
+   "latest_summary": "Xiaomi is signaling possible UK plans as its EV business prepares for a European entry.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Vogue Business",
+   "slug": "vogue-business",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T05:30:00Z",
+   "last_seen": "2026-11-25T05:30:00Z",
+   "sections": {
+    "luxury": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "Vogue Business has named the top performers in its 2026 Watch Index, a ranking of luxury brands.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "OneFlight",
+   "slug": "oneflight",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T04:35:43Z",
+   "last_seen": "2026-11-25T04:35:43Z",
+   "sections": {
+    "luxury": 1,
+    "partnerships": 1
+   },
+   "top_relevance": 3,
+   "latest_summary": "Five new lawsuits against OneFlight allege about $2.8 million in losses for jet card holders.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Urban Outfitters",
+   "slug": "urban-outfitters",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T04:32:29Z",
+   "last_seen": "2026-11-25T04:32:29Z",
+   "sections": {
+    "luxury": 1,
+    "spending_data": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "Urban Outfitters reported record quarterly growth, driven by its Free People brand.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Mrrebates",
+   "slug": "mrrebates",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T04:03:38Z",
+   "last_seen": "2026-11-25T04:03:38Z",
+   "sections": {
+    "community": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "Mrrebates is offering a targeted holiday bonus of $5 to new and existing users, with a $10 minimum before cashout.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Bloom",
+   "slug": "bloom",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T04:00:59Z",
+   "last_seen": "2026-11-25T04:00:59Z",
+   "sections": {
+    "luxury": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "Indian hotel group Bloom raised $75 million from Kedaara and plans to expand into Southeast Asia while doubling its room count.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Kedaara",
+   "slug": "kedaara",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T04:00:59Z",
+   "last_seen": "2026-11-25T04:00:59Z",
+   "sections": {
+    "luxury": 1
+   },
+   "top_relevance": 2,
+   "latest_summary": "Indian hotel group Bloom raised $75 million from Kedaara and plans to expand into Southeast Asia while doubling its room count.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Hard Rock Bet",
+   "slug": "hard-rock-bet",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T03:23:00Z",
+   "last_seen": "2026-11-25T03:23:00Z",
+   "sections": {},
+   "top_relevance": 1,
+   "latest_summary": "A promo code page advertises bonus spins and cash back for the Hard Rock Bet Casino.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Korea Electric Power",
+   "slug": "korea-electric-power",
+   "count": 1,
+   "count_30d": 0,
+   "first_seen": "2026-11-25T03:05:00Z",
+   "last_seen": "2026-11-25T03:05:00Z",
+   "sections": {},
+   "top_relevance": 2,
+   "latest_summary": "Korea Electric Power will give customers affected by a data leak free insurance covering fraud losses of up to about $7,400.",
    "watch_status": null,
    "has_vet": false
   },
