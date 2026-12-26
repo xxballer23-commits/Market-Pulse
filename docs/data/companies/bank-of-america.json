@@ -456,7 +456,12 @@
    "data_points": [
     "$1,000 monthly dividends"
    ],
-   "also": []
+   "also": [
+    {
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNVFWdm1jbk14Z2haZEJ4X216T0JJOEtEVmY5eHNub3ZkenduTVBLZS11TFcwSmQ2ampFVVZlMmsyME12STUtWmlENUtnRHpfY1dqTl9jRDJFNk1LbFY1Qm9CaktXaUlGOUUyZjkxcHV1Rks2QXBta2lEM2tJRmQ0MHhzWXU3aUhtZHJCNGpOckktUE0ta0J1NGhBVQ?oc=5"
+    }
+   ]
   },
   {
    "id": "e3414825ded3",
