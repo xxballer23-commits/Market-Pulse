@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T01:24:31Z",
+ "updated": "2026-12-26T02:20:25Z",
  "companies": [
   {
    "name": "American Express",
    "slug": "american-express",
    "count": 545,
-   "count_30d": 470,
+   "count_30d": 469,
    "first_seen": "2026-11-18T15:41:55Z",
    "last_seen": "2026-12-25T15:19:00Z",
    "sections": {
@@ -91,21 +91,6 @@
    "has_vet": false
   },
   {
-   "name": "Nvidia",
-   "slug": "nvidia",
-   "count": 207,
-   "count_30d": 153,
-   "first_seen": "2026-11-19T02:00:00Z",
-   "last_seen": "2026-12-25T18:17:00Z",
-   "sections": {
-    "lending": 4
-   },
-   "top_relevance": 3,
-   "latest_summary": "A prominent Nvidia analyst has revised his stock price target for 2027.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Capital One",
    "slug": "capital-one",
    "count": 192,
@@ -120,6 +105,21 @@
    },
    "top_relevance": 5,
    "latest_summary": "Capital One is running targeted card-linked merchant offers that return miles or cash on modest purchases at major retailers.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Nvidia",
+   "slug": "nvidia",
+   "count": 207,
+   "count_30d": 152,
+   "first_seen": "2026-11-19T02:00:00Z",
+   "last_seen": "2026-12-25T18:17:00Z",
+   "sections": {
+    "lending": 4
+   },
+   "top_relevance": 3,
+   "latest_summary": "A prominent Nvidia analyst has revised his stock price target for 2027.",
    "watch_status": null,
    "has_vet": false
   },
@@ -410,7 +410,7 @@
    "name": "OpenAI",
    "slug": "openai",
    "count": 81,
-   "count_30d": 72,
+   "count_30d": 71,
    "first_seen": "2026-11-21T12:52:09Z",
    "last_seen": "2026-12-24T19:56:51Z",
    "sections": {
@@ -684,24 +684,6 @@
    "has_vet": false
   },
   {
-   "name": "Accor",
-   "slug": "accor",
-   "count": 49,
-   "count_30d": 36,
-   "first_seen": "2026-11-20T19:59:23Z",
-   "last_seen": "2026-12-25T14:55:14Z",
-   "sections": {
-    "luxury": 38,
-    "partnerships": 12,
-    "community": 8,
-    "premium_cards": 2
-   },
-   "top_relevance": 4,
-   "latest_summary": "Madrid's Hyatt Regency Hesperia, which houses a two-Michelin-star restaurant, is moving to Accor management.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Tesla",
    "slug": "tesla",
    "count": 41,
@@ -713,6 +695,24 @@
    },
    "top_relevance": 1,
    "latest_summary": "Tesla is advertising a vehicle lease at $500 per month.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Accor",
+   "slug": "accor",
+   "count": 49,
+   "count_30d": 35,
+   "first_seen": "2026-11-20T19:59:23Z",
+   "last_seen": "2026-12-25T14:55:14Z",
+   "sections": {
+    "luxury": 38,
+    "partnerships": 12,
+    "community": 8,
+    "premium_cards": 2
+   },
+   "top_relevance": 4,
+   "latest_summary": "Madrid's Hyatt Regency Hesperia, which houses a two-Michelin-star restaurant, is moving to Accor management.",
    "watch_status": null,
    "has_vet": false
   },
@@ -1594,24 +1594,6 @@
    "has_vet": false
   },
   {
-   "name": "Singapore Airlines",
-   "slug": "singapore-airlines",
-   "count": 18,
-   "count_30d": 15,
-   "first_seen": "2026-11-19T16:45:26Z",
-   "last_seen": "2026-12-22T10:00:05Z",
-   "sections": {
-    "premium_cards": 10,
-    "community": 6,
-    "luxury": 2,
-    "partnerships": 2
-   },
-   "top_relevance": 3,
-   "latest_summary": "A new lounge finder from Mainly Miles helps travelers check which Singapore Airlines lounge they can access.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Acne Studios",
    "slug": "acne-studios",
    "count": 18,
@@ -1724,6 +1706,24 @@
    },
    "top_relevance": 4,
    "latest_summary": "Marvel's film chief reportedly plans a drastic reset of the franchise to counter audience fatigue.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Singapore Airlines",
+   "slug": "singapore-airlines",
+   "count": 18,
+   "count_30d": 14,
+   "first_seen": "2026-11-19T16:45:26Z",
+   "last_seen": "2026-12-22T10:00:05Z",
+   "sections": {
+    "premium_cards": 10,
+    "community": 6,
+    "luxury": 2,
+    "partnerships": 2
+   },
+   "top_relevance": 3,
+   "latest_summary": "A new lounge finder from Mainly Miles helps travelers check which Singapore Airlines lounge they can access.",
    "watch_status": null,
    "has_vet": false
   },
@@ -3590,22 +3590,6 @@
    "has_vet": false
   },
   {
-   "name": "Bloomingdale's",
-   "slug": "bloomingdales",
-   "count": 7,
-   "count_30d": 6,
-   "first_seen": "2026-11-23T01:12:10Z",
-   "last_seen": "2026-12-19T01:15:40Z",
-   "sections": {
-    "luxury": 5,
-    "spending_data": 1
-   },
-   "top_relevance": 3,
-   "latest_summary": "Bloomingdale's is recruiting a Senior Art Director for its Long Island City location.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Circle",
    "slug": "circle",
    "count": 7,
@@ -4134,6 +4118,22 @@
    },
    "top_relevance": 3,
    "latest_summary": "Palladium Hotel Group added three executives to its US commercial team.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "Bloomingdale's",
+   "slug": "bloomingdales",
+   "count": 7,
+   "count_30d": 5,
+   "first_seen": "2026-11-23T01:12:10Z",
+   "last_seen": "2026-12-19T01:15:40Z",
+   "sections": {
+    "luxury": 5,
+    "spending_data": 1
+   },
+   "top_relevance": 3,
+   "latest_summary": "Bloomingdale's is recruiting a Senior Art Director for its Long Island City location.",
    "watch_status": null,
    "has_vet": false
   },
@@ -10469,21 +10469,6 @@
    "has_vet": false
   },
   {
-   "name": "FinVolution",
-   "slug": "finvolution",
-   "count": 2,
-   "count_30d": 2,
-   "first_seen": "2026-11-26T01:36:15Z",
-   "last_seen": "2026-11-26T05:08:43Z",
-   "sections": {
-    "lending": 2
-   },
-   "top_relevance": 2,
-   "latest_summary": "FinVolution published a transcript of its Q3 2026 earnings call discussing its lending results.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Navient",
    "slug": "navient",
    "count": 2,
@@ -15532,6 +15517,21 @@
    },
    "top_relevance": 3,
    "latest_summary": "Silversea has opened a hotel at the southernmost point on Earth as a luxury base for Antarctic trips.",
+   "watch_status": null,
+   "has_vet": false
+  },
+  {
+   "name": "FinVolution",
+   "slug": "finvolution",
+   "count": 2,
+   "count_30d": 1,
+   "first_seen": "2026-11-26T01:36:15Z",
+   "last_seen": "2026-11-26T05:08:43Z",
+   "sections": {
+    "lending": 2
+   },
+   "top_relevance": 2,
+   "latest_summary": "FinVolution published a transcript of its Q3 2026 earnings call discussing its lending results.",
    "watch_status": null,
    "has_vet": false
   },
