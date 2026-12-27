@@ -5,6 +5,33 @@
  "vets": [],
  "items": [
   {
+   "id": "7c36a4561897",
+   "title": "Amazon: Get 50% Off When Using Membership Rewards Points (Up To $80 In Discounts)",
+   "url": "https://www.doctorofcredit.com/amazon-get-20-40-off-on-amazon-when-using-1-membership-rewards-point-max-30-40-discount/",
+   "source": "Doctor of Credit",
+   "source_type": "rss",
+   "published": "2026-12-26T16:30:32Z",
+   "relevance": 3,
+   "why": "Variable point-redemption results suggest targeted eligibility, so track how Amex merchant offers actually perform before relying on them.",
+   "summary_ai": "Doctor of Credit reports a refreshed Amazon checkout offer for Membership Rewards points, with reported discounts varying by user.",
+   "take": "Variable point-redemption results suggest targeted eligibility, so track how Amex merchant offers actually perform before relying on them.",
+   "take_kind": "take",
+   "partner": "Amazon",
+   "benefit_move": true,
+   "benefit_type": "offer",
+   "low_confidence": "Forum post, reported discounts vary",
+   "sections": [
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "50% off",
+    "Up to $80 in discounts",
+    "15% to 40% reported"
+   ],
+   "also": []
+  },
+  {
    "id": "bfa94c3a4fd8",
    "title": "Hilton Credit Card Spending Sweet Spot: Are The Free Night Awards Worth It?",
    "url": "https://onemileatatime.com/reviews/credit-cards/hilton-credit-card-spending-sweet-spot/",
@@ -259,6 +286,29 @@
    "summary_ai": "Credit Karma reviews the Blue Cash Everyday card, finding it suited to grocery shoppers and budget-minded drivers.",
    "take": null,
    "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "5f5be57f91d9",
+   "title": "The best time to apply for these popular American Express cards based on offer history",
+   "url": "https://thepointsguy.com/credit-cards/american-express-best-welcome-offers/",
+   "source": "The Points Guy",
+   "source_type": "rss",
+   "published": "2026-12-24T19:00:55Z",
+   "relevance": 3,
+   "why": "Map Amex welcome offer cadence against our own acquisition timing and promo calendar.",
+   "summary_ai": "A TPG guide reviews past welcome offers on popular Amex cards to help readers choose when to apply.",
+   "take": "Map Amex welcome offer cadence against our own acquisition timing and promo calendar.",
+   "take_kind": "take",
    "partner": null,
    "benefit_move": false,
    "benefit_type": null,
@@ -7314,55 +7364,6 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
-  },
-  {
-   "id": "9049ffd952bc",
-   "title": "It’s the best time of the year to get these 7 cards",
-   "url": "https://thepointsguy.com/credit-cards/best-credit-cards-to-open-before-new-year/",
-   "source": "The Points Guy",
-   "source_type": "rss",
-   "published": "2026-12-09T16:00:40Z",
-   "relevance": 2,
-   "why": "Year-end card opening pushes are a recurring acquisition pattern, useful context for Q4 campaign timing.",
-   "summary_ai": "TPG argues opening premium cards such as the Amex Platinum and Chase Sapphire Reserve before year end can unlock more value.",
-   "take": "Year-end card opening pushes are a recurring acquisition pattern, useful context for Q4 campaign timing.",
-   "take_kind": "read",
-   "partner": null,
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": null,
-   "sections": [
-    "community",
-    "premium_cards"
-   ],
-   "breaking": false,
-   "data_points": [],
-   "also": []
-  },
-  {
-   "id": "83a5c53b74f0",
-   "title": "New Amex Offer: Earn up to 3,600 Bonus Points From Amazon Purchases [Targeted]",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VX1FYSHQxRHNFTkJjaC1xQ21lS2RyV2VXaHpMa2hwWTdjSnZkblZTN3h6VGNvSUVrSzlwZ2RnQTdzdDhWeDRoRGluUTdfMkVRN1BXQmpLOGFTWld0SWtN?oc=5",
-   "source": "Upgraded Points",
-   "source_type": "gnews",
-   "published": "2026-12-09T15:32:32Z",
-   "relevance": 3,
-   "why": "Targeted Amazon spend offers signal Amex testing merchant-linked incentives; check whether we can match or counter them.",
-   "summary_ai": "American Express is offering targeted cardholders up to 3,600 bonus points on Amazon purchases.",
-   "take": "Targeted Amazon spend offers signal Amex testing merchant-linked incentives; check whether we can match or counter them.",
-   "take_kind": "take",
-   "partner": "Amazon",
-   "benefit_move": true,
-   "benefit_type": "offer",
-   "low_confidence": "Targeted offer, eligibility unknown",
-   "sections": [
-    "premium_cards"
-   ],
-   "breaking": false,
-   "data_points": [
-    "Up to 3,600 bonus points"
-   ],
    "also": []
   }
  ]

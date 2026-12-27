@@ -1267,22 +1267,22 @@
    }
   },
   "2026-12-26": {
-   "input_tokens": 76180,
-   "output_tokens": 85424,
+   "input_tokens": 117842,
+   "output_tokens": 124538,
    "web_searches": 0,
-   "calls": 20,
+   "calls": 30,
    "by_task": {
     "enrich": {
-     "calls": 19,
-     "input_tokens": 60327,
-     "output_tokens": 82262,
+     "calls": 28,
+     "input_tokens": 89028,
+     "output_tokens": 118901,
      "web_searches": 0,
      "model": "claude-haiku-5-5"
     },
     "cluster": {
-     "calls": 1,
-     "input_tokens": 15853,
-     "output_tokens": 3162,
+     "calls": 2,
+     "input_tokens": 28814,
+     "output_tokens": 5637,
      "web_searches": 0,
      "model": "claude-haiku-5-5"
     }
