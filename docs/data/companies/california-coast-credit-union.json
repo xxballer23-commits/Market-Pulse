@@ -1,0 +1,34 @@
+{
+ "name": "California Coast Credit Union",
+ "slug": "california-coast-credit-union",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "74bab0a7a2c1",
+   "title": "[CA] California Coast Credit Union $250 Checking Bonus, Direct Deposit Required",
+   "url": "https://www.doctorofcredit.com/ca-california-coast-credit-union-150-checking-bonus-direct-deposit-required/",
+   "source": "Doctor of Credit",
+   "source_type": "rss",
+   "published": "2026-12-27T19:30:23Z",
+   "relevance": 1,
+   "why": "California Coast Credit Union advertises a checking bonus, but the headline and summary list different amounts.",
+   "summary_ai": "California Coast Credit Union advertises a checking bonus, but the headline and summary list different amounts.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Bonus amount conflicts between headline and summary",
+   "sections": [
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$250 bonus (headline)",
+    "$150 bonus (summary)"
+   ],
+   "also": []
+  }
+ ]
+}
