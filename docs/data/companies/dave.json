@@ -1,0 +1,34 @@
+{
+ "name": "Dave",
+ "slug": "dave",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "bad6b21bff79",
+   "title": "Dave’s Banking Plans Face Pushback From State AGs",
+   "url": "https://www.pymnts.com/legal/bank-regulation/2026/daves-banking-plans-face-pushback-from-state-ags/",
+   "source": "PYMNTS",
+   "source_type": "rss",
+   "published": "2026-12-28T20:37:40Z",
+   "relevance": 2,
+   "why": "Charter pushback signals tougher scrutiny for fintechs seeking bank status, which matters for partner risk reviews.",
+   "summary_ai": "Sixteen state attorneys general urge federal regulators to reject fintech Dave's national bank application, calling it a predatory lender.",
+   "take": "Charter pushback signals tougher scrutiny for fintechs seeking bank status, which matters for partner risk reviews.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "regulatory",
+    "lending"
+   ],
+   "breaking": false,
+   "data_points": [
+    "16 state AGs"
+   ],
+   "also": []
+  }
+ ]
+}

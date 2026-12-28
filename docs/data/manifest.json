@@ -4,7 +4,7 @@
   "2026-12"
  ],
  "feed_days": 45,
- "feed_count": 18279,
+ "feed_count": 18571,
  "sections": [
   {
    "id": "premium_cards",
@@ -51,11 +51,11 @@
   "curator_github": "xxballer23-commits",
   "url": "https://xxballer23-commits.github.io/Market-Pulse/"
  },
- "last_sweep": "2026-12-28T10:52:34Z",
+ "last_sweep": "2026-12-28T21:01:32Z",
  "last_sweep_stats": {
-  "new": 124,
-  "merged": 5,
-  "sources_ok": 57,
+  "new": 296,
+  "merged": 6,
+  "sources_ok": 59,
   "sources": 62
  },
  "last_digest": "2026-12-28T10:56:15Z",
