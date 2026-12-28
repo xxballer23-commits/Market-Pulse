@@ -1311,10 +1311,10 @@
    }
   },
   "2026-12-28": {
-   "input_tokens": 51643,
-   "output_tokens": 54414,
-   "web_searches": 0,
-   "calls": 14,
+   "input_tokens": 745251,
+   "output_tokens": 86189,
+   "web_searches": 18,
+   "calls": 23,
    "by_task": {
     "enrich": {
      "calls": 13,
@@ -1329,6 +1329,62 @@
      "output_tokens": 2785,
      "web_searches": 0,
      "model": "claude-haiku-5-5"
+    },
+    "living_watchlist": {
+     "calls": 1,
+     "input_tokens": 49032,
+     "output_tokens": 1945,
+     "web_searches": 0,
+     "model": "claude-sonnet-5-5"
+    },
+    "living_benefits": {
+     "calls": 2,
+     "input_tokens": 97019,
+     "output_tokens": 6000,
+     "web_searches": 0,
+     "model": "claude-sonnet-5-5"
+    },
+    "living_booking": {
+     "calls": 1,
+     "input_tokens": 175833,
+     "output_tokens": 7644,
+     "web_searches": 5,
+     "model": "claude-sonnet-5-5"
+    },
+    "living_dashboard": {
+     "calls": 1,
+     "input_tokens": 160171,
+     "output_tokens": 1689,
+     "web_searches": 5,
+     "model": "claude-sonnet-5-5"
+    },
+    "living_calendar": {
+     "calls": 1,
+     "input_tokens": 66895,
+     "output_tokens": 3662,
+     "web_searches": 4,
+     "model": "claude-sonnet-5-5"
+    },
+    "digest_monday_research": {
+     "calls": 1,
+     "input_tokens": 50036,
+     "output_tokens": 1838,
+     "web_searches": 4,
+     "model": "claude-sonnet-5-5"
+    },
+    "digest_monday": {
+     "calls": 1,
+     "input_tokens": 46559,
+     "output_tokens": 6688,
+     "web_searches": 0,
+     "model": "claude-sonnet-5-5"
+    },
+    "radar_radar": {
+     "calls": 1,
+     "input_tokens": 48063,
+     "output_tokens": 2309,
+     "web_searches": 0,
+     "model": "claude-sonnet-5-5"
     }
    }
   }

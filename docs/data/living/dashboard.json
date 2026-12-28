@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:46:29Z",
+ "updated": "2026-12-28T10:54:31Z",
  "indicators": [
   {
    "id": "citi_luxury_spend",
@@ -94,6 +94,15 @@
      "note": "Week of Dec 7 to Dec 13. Down 7 from 38 the prior week, which had 19 trophy deals. Five deals asked $10M+. Priciest was 200 West 88th Street PHB, asking $18.3M.",
      "url": "https://therealdeal.com/new-york/2026/12/14/nortcos-uws-penthouse-snags-manhattans-top-contract/",
      "added": "2026-12-21"
+    },
+    {
+     "period": "2026-W51",
+     "date": "2026-12-20",
+     "value": 30.0,
+     "display": "30 contracts",
+     "note": "Week of Dec 14 to Dec 20. One fewer than the prior week (31). Combined asking volume was $353.6M. Priciest contract was 50 West 66th Street Residence 62, which traded at $73M versus an $85M ask.",
+     "url": "https://olshan.com/",
+     "added": "2026-12-28"
     }
    ],
    "group": "real_estate"
@@ -257,6 +266,15 @@
      "added": "2026-11-20"
     },
     {
+     "period": "Christie's Important Watches New York, Dec 4 2026",
+     "date": "2026-12-04",
+     "value": null,
+     "display": "Patek Philippe Dual Time ref. 3452/1 (Louis Cottier, c.1961), $5.18M, Christie's",
+     "note": "Unique piece sold at more than 3x its $1.6M high estimate. Sale totaled $29.4M with every lot sold, Christie's biggest New York watch auction.",
+     "url": "https://stupiddope.com/2026/12/new-york-watch-week-totals-173-million-as-sothebys-closes-at-33-5-million/",
+     "added": "2026-12-28"
+    },
+    {
      "period": "Phillips New York Watch Auction, Dec 5-6 2026",
      "date": "2026-12-06",
      "value": null,
@@ -264,6 +282,15 @@
      "note": "Top lot of a record $110.1M two-day watch sale. Sold to an anonymous phone bidder after about ten minutes of bidding.",
      "url": "https://www.phillips.com/auction/NY080226",
      "added": "2026-12-07"
+    },
+    {
+     "period": "Phillips New York Watch Auction XV, Dec 5-6 2026",
+     "date": "2026-12-06",
+     "value": null,
+     "display": "F.P. Journe Tourbillon Souverain Souscription, $8.83M, Phillips",
+     "note": "Sale totaled $110.1M, a US record for a watch auction. Top lot price per secondary reporting (stupidDOPE via Archynewsy).",
+     "url": "https://www.archynewsy.com/new-york-watch-week-totals-173m-as-phillips-leads-with-110-1m-u-s-auction-record/",
+     "added": "2026-12-28"
     },
     {
      "period": "Sotheby's Important Watches New York, Dec 7 2026",

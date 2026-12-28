@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-21T12:46:11Z",
+ "updated": "2026-12-28T10:54:19Z",
  "entries": [
   {
    "name": "Carbone",
    "type": "restaurant",
    "location": "New York, NY",
-   "window": "Tables release on Resy 30 days ahead at 10am ET. The venue also takes email requests and does not accept walk-ins. Prime slots go within minutes of the drop. Resy had a platform-wide outage Dec 16 to 17 and restored service Dec 17 to 18, so check that your booking shows in the app.",
+   "window": "Tables release on Resy 30 days ahead at 10am ET. The venue also takes email requests and does not accept walk-ins. Prime slots go within minutes of the drop. Resy restored service after its Dec 16 outage, but a live tracker still showed no tables open for two or four as of Dec 25.",
    "next_open": null,
    "event_date": null,
    "cadence": "30 days out at 10am ET (Resy)",
-   "url": "https://happy-hour.nyc/deals/hardest-reservations-nyc",
+   "url": "https://snagres.com/hardest-tables",
    "note": "Lunch is the easier slot. Release is daily, so a given date opens 30 days earlier. Confirm any existing Resy booking directly with the venue after the outage."
   },
   {
@@ -20,19 +20,19 @@
    "next_open": null,
    "event_date": null,
    "cadence": "30 days out at 10am ET (Resy)",
-   "url": "https://snagres.com/guides/hardest-reservations-nyc",
-   "note": "A live tracker showed no tables open for two or four on its last read. Try the bar if the dining room is gone."
+   "url": "https://snagres.com/hardest-tables",
+   "note": "A live tracker showed 0% of dates open for two or four. Try the bar if the dining room is gone."
   },
   {
    "name": "4 Charles Prime Rib",
    "type": "restaurant",
    "location": "New York, NY",
-   "window": "Tables release on Resy 21 days ahead at 9am ET. Diners already verified in the restaurant's system get priority, and the walk-up line at 3pm is the usual way in for first timers.",
+   "window": "Tables release on Resy 21 days ahead at 9am ET, with regulars first. Diners already verified in the restaurant's system get priority, and the walk-up line at 3pm is the usual way in for first timers.",
    "next_open": null,
    "event_date": null,
    "cadence": "21 days out at 9am ET (Resy)",
    "url": "https://happy-hour.nyc/deals/hardest-reservations-nyc",
-   "note": "Monkey Bar, from the same group, drops on the same 21 day, 9am window. Verification is a relationship lever."
+   "note": "Monkey Bar, from the same group, drops on the same 21 day, 9am window. One tracker lists 20 days, unverified, so 21 remains the better supported figure. Verification is a relationship lever."
   },
   {
    "name": "Tatiana",
@@ -43,7 +43,7 @@
    "event_date": null,
    "cadence": "28 days out at 12pm ET (Resy)",
    "url": "https://happy-hour.nyc/deals/hardest-reservations-nyc",
-   "note": "Re-confirmed Dec 2026 by two trackers."
+   "note": "Release rule re-confirmed Dec 2026 by multiple trackers."
   },
   {
    "name": "The Four Horsemen",
@@ -53,8 +53,8 @@
    "next_open": null,
    "event_date": null,
    "cadence": "About 29 to 30 days out (Resy), release time unconfirmed",
-   "url": "https://snagres.com/guides/hardest-american-reservations-nyc",
-   "note": "Conflicting sources on the exact day count. No table for two was open on the Dec 9 tracker reading. Confirm the time with the venue."
+   "url": "https://snagres.com/guides/hardest-reservations-nyc",
+   "note": "Conflicting sources on the day count, and the latest tracker lists no release rule. Availability was 0% for two as of Dec 4. Confirm the time with the venue."
   },
   {
    "name": "The Polo Bar",
@@ -64,19 +64,19 @@
    "next_open": null,
    "event_date": null,
    "cadence": "1 month out at 10am ET (phone only)",
-   "url": "https://snagres.com/guides/hardest-american-reservations-nyc",
-   "note": "Secondary sources only, so confirm with the venue."
+   "url": "https://snagres.com/guides/hardest-reservations-nyc",
+   "note": "Secondary sources only, so confirm with the venue. Press noted it as one of the spots diners hoped to sneak into after the Resy outage."
   },
   {
    "name": "Rao's",
    "type": "restaurant",
    "location": "New York, NY",
-   "window": "No public booking. The ten tables belong to regulars.",
+   "window": "No public booking. Tables belong to regulars, with no app and no release time.",
    "next_open": null,
    "event_date": null,
    "cadence": null,
    "url": "https://happy-hour.nyc/deals/hardest-reservations-nyc",
-   "note": "Access depends on a regular or a concierge relationship. Possible partnership angle. Not re-verified this run."
+   "note": "Re-confirmed Dec 2026. Access depends on a regular or a concierge relationship. Possible partnership angle."
   },
   {
    "name": "San Sabino",
@@ -145,26 +145,59 @@
    "note": "Exact opening day not found. Check Melia's own site for live dates."
   },
   {
+   "name": "ÀNI Shoal Bay",
+   "type": "hotel",
+   "location": "Shoal Bay, Anguilla",
+   "window": "Exclusive-use beachfront estate with 15 suites sleeping up to 30 guests, opening January 2027. One tracker says it is taking reservations.",
+   "next_open": null,
+   "event_date": null,
+   "cadence": null,
+   "url": "https://jameshenri.com/hotels/openings/",
+   "note": "Exact opening day not published in sources found. Ultra high end, buyout style stay. Confirm with ÀNI."
+  },
+  {
+   "name": "Park Hyatt Riviera Maya (all-inclusive)",
+   "type": "hotel",
+   "location": "Riviera Maya, Mexico",
+   "window": "Reservations are open, with the opening expected January 2027. Park Hyatt's first all-inclusive, with plunge-pool penthouses about 20 minutes south of Cancun airport.",
+   "next_open": null,
+   "event_date": null,
+   "cadence": null,
+   "url": "https://fat.voyage/openings/2027",
+   "note": "Opening listed as expected January 2027, no confirmed day. Relevant to World of Hyatt card benefits. Earlier note put bookable stays from February 2027, so confirm with Hyatt."
+  },
+  {
    "name": "The Knox, Auberge Collection",
    "type": "hotel",
    "location": "Dallas, TX",
-   "window": "One source says stays are bookable from January 29, 2027, with bookings opening in January 2027. A separate listing in the same article puts the opening at 29 January with 140 keys.",
+   "window": "Opens January 29, 2027. One source says bookings open in January 2027, while another says some stays are already bookable. Key count conflicts (93 vs 140).",
    "next_open": null,
    "event_date": "2027-01-29",
    "cadence": null,
    "url": "https://larevuedeshotels.com/en/luxury-hotel-openings-2026-2027",
-   "note": "The source gives conflicting key counts (93 vs 140), so confirm on Auberge's site. Auberge also opens Cambridge House in London days later."
+   "note": "A newer source lists 140 rooms and suites by Martin Brudnizki on the Katy Trail. Confirm keys and live dates on Auberge's site."
+  },
+  {
+   "name": "The Ritz-Carlton Bal Harbour, Miami",
+   "type": "hotel",
+   "location": "Bal Harbour, FL",
+   "window": "Reopens January 29, 2027 after a 2026 remodel, with 124 rooms. One tracker says it is taking reservations.",
+   "next_open": null,
+   "event_date": "2027-01-29",
+   "cadence": null,
+   "url": "https://jameshenri.com/hotels/openings/",
+   "note": "Secondary source citing The Points Guy. Confirm booking status with Ritz-Carlton."
   },
   {
    "name": "Elysee New York (reopening)",
    "type": "hotel",
    "location": "New York, NY",
-   "window": "Reopens January 29, 2027 after an 18 month renovation as the first Wunderkind hotel, with 83 rooms. The Monkey Bar stays.",
+   "window": "Listed to reopen February 1, 2027 after an 18 month renovation as the first Wunderkind hotel, with 83 rooms. The Monkey Bar stays.",
    "next_open": null,
-   "event_date": "2027-01-29",
+   "event_date": "2027-02-01",
    "cadence": null,
    "url": "https://jameshenri.com/hotels/openings/",
-   "note": "Secondary source. Booking status not confirmed, so check the hotel directly."
+   "note": "Corrected from Jan 29 after the latest tracker listed Feb 1. Secondary source, so check the hotel directly for booking status."
   },
   {
    "name": "Cambridge House, Auberge Collection",
@@ -181,34 +214,45 @@
    "name": "Viceroy Park Avenue",
    "type": "hotel",
    "location": "New York, NY",
-   "window": "Listed for a February 1, 2027 opening with 252 keys and already taking reservations, per a NYC new hotels tracker.",
+   "window": "Listed for a February 1, 2027 opening with 252 keys and already taking reservations.",
    "next_open": null,
    "event_date": "2027-02-01",
    "cadence": null,
    "url": "https://www.stayinthenew.com/new-hotels-new-york",
-   "note": "Opening date comes from a separate calendar at larevuedeshotels.com. Confirm dates with the hotel."
+   "note": "A separate 2027 hotel list also names it as taking reservations. Confirm dates with the hotel."
   },
   {
-   "name": "Park Hyatt Riviera Maya (all-inclusive)",
+   "name": "Waldorf Astoria London, Admiralty Arch",
    "type": "hotel",
-   "location": "Riviera Maya, Mexico",
-   "window": "Reservations are open, bookable for stays from February 2027. Park Hyatt's first all-inclusive, with plunge-pool penthouses about 20 minutes south of Cancun airport.",
+   "location": "London, UK",
+   "window": "Reservations are open for stays from February 2027, per Euronews as cited by a hotel openings roundup. The restored landmark on The Mall has 114 rooms, suites and residences.",
+   "next_open": null,
+   "event_date": "2027-02-01",
+   "cadence": null,
+   "url": "https://jimbyerstravel.com/2026/12/14/new-hotel-openings-in-canada-usa-mexico-australia-china-and-around-the-world/",
+   "note": "Event date is the start of the bookable window (February 2027), not a confirmed opening day. Hilton Honors relevance. Confirm with Hilton."
+  },
+  {
+   "name": "Capella Nanjing",
+   "type": "hotel",
+   "location": "Nanjing, China",
+   "window": "Taking reservations for stays from February 1, 2027. Capella's third mainland China hotel, designed by David Chipperfield, with heritage suites and villas.",
    "next_open": null,
    "event_date": "2027-02-01",
    "cadence": null,
    "url": "https://fat.voyage/openings",
-   "note": "Event date is the start of the bookable window (February 2027), not a confirmed opening day. Relevant to World of Hyatt card benefits."
+   "note": "Single tracker source. Confirm with Capella."
   },
   {
    "name": "Super Bowl LXI",
    "type": "event",
    "location": "SoFi Stadium, Inglewood, CA",
-   "window": "On Location, the NFL's official hospitality provider, calls itself the only source for official tickets with premium seat locations, and all its packages include hospitality. Packages went on general sale September 9 after a presale, and On The Fifty sold out in presales. Studio 61 concerts run February 12 and 13 at the Hollywood Palladium.",
+   "window": "No general public ticket sale. On Location, the NFL's official hospitality provider, sells official packages that all include hospitality. Packages were released September 9, 2026, and the premium On The Fifty package sold out in presale. Studio 61 concerts run February 12 and 13 at the Hollywood Palladium.",
    "next_open": null,
    "event_date": "2027-02-14",
    "cadence": null,
    "url": "https://onlocationexp.com/nfl/super-bowl-tickets",
-   "note": "A separate On Location page lists Mumford & Sons and Foo Fighters for the Studio 61 weekend. Price points were not re-checked, so verify live."
+   "note": "On Location's concert page lists Mumford & Sons and Foo Fighters for the weekend. Verified single-game resale had not been released through the NFL Ticket Exchange at last report. Price points not re-checked, so verify live."
   },
   {
    "name": "Omni Pontoque Resort at Punta de Mita",
@@ -225,7 +269,7 @@
    "name": "Park Hyatt Mexico City Polanco",
    "type": "hotel",
    "location": "Mexico City, Mexico",
-   "window": "Reservations are open from April 1, 2027, per a new openings tracker that lists it among hotels already taking bookings.",
+   "window": "Reservations are open from April 1, 2027, per two openings trackers that list it among hotels already taking bookings.",
    "next_open": null,
    "event_date": "2027-04-01",
    "cadence": null,
@@ -280,56 +324,12 @@
    "name": "Art Basel (Basel) 2027",
    "type": "event",
    "location": "Messe Basel, Basel, Switzerland",
-   "window": "Public days run June 17 to 20, 2027. As of the last check, Art Basel's page still says ticket information will be shown soon and offers a sign up for on-sale alerts. Preview Days on June 15 and 16 are by named VIP card, issued by the fair and by galleries, and cannot be bought.",
+   "window": "Public days run June 17 to 20, 2027. As of a December 16 check, Art Basel's ticket page only offers a sign up to be first in line, with no on-sale date or 2027 prices published. Preview Days on June 15 and 16 are by named VIP card, issued by Art Basel and by galleries, and cannot be bought.",
    "next_open": null,
    "event_date": "2027-06-17",
    "cadence": null,
-   "url": "https://www.artbasel.com/basel/buy-tickets?lang=en",
-   "note": "No on-sale date or 2027 pricing published yet (re-search found nothing new). For reference, a 2025 day ticket was CHF 69 per a third-party listing. Buy only through Art Basel's own shop. VIP card access runs through gallery relationships, a possible partnership angle."
-  },
-  {
-   "name": "F1 British Grand Prix 2027",
-   "type": "event",
-   "location": "Silverstone, UK",
-   "window": "Tickets are on sale through the official F1 store. Options include grandstands, VIP hospitality and Paddock Club.",
-   "next_open": null,
-   "event_date": "2027-07-02",
-   "cadence": null,
-   "url": "https://ticketing.formula1.com/great-britain/",
-   "note": "Race weekend is July 2 to 4. General sale opened September 24. Not re-verified this run."
-  },
-  {
-   "name": "Art Basel Paris 2027",
-   "type": "event",
-   "location": "Grand Palais, Paris, France",
-   "window": "Runs October 22 to 24, 2027. Art Basel invites visitors to sign up to be first in line for tickets, and no official on-sale date has been published. One tracker estimates January 7, 2027 from prior editions, but that is a guess.",
-   "next_open": null,
-   "event_date": "2027-10-22",
-   "cadence": null,
-   "url": "https://www.artbasel.com/paris?lang=en",
-   "note": "For reference, the 2026 edition listed an opening reception ticket at 120 EUR and a day ticket at 47 EUR (per a Paris tourism listing). Treat 2027 pricing as unknown."
-  },
-  {
-   "name": "F1 United States Grand Prix 2027",
-   "type": "event",
-   "location": "Austin, TX",
-   "window": "Tickets are listed on the Circuit of the Americas site.",
-   "next_open": null,
-   "event_date": "2027-10-22",
-   "cadence": null,
-   "url": "https://circuitoftheamericas.com/event/f1/tickets/",
-   "note": "Race weekend is October 22 to 24. Not re-verified this run."
-  },
-  {
-   "name": "F1 Las Vegas Grand Prix 2027",
-   "type": "event",
-   "location": "Las Vegas, NV",
-   "window": "The official site says it is accepting deposits for 2027 to access the best available pricing, and it also promoted Grand Prix Plaza attraction tickets on Dec 9. One tracker reported no primary race ticket on-sale date as of late October, and says F1's ticket and hospitality stores run waitlists with pre-sale access. In 2026 the order was deposits, then a 48 hour Amex presale, then public sale, and the 2027 order has not been published.",
-   "next_open": null,
-   "event_date": "2027-11-18",
-   "cadence": null,
-   "url": "https://www.f1lasvegasgp.com/",
-   "note": "Race weekend is November 18 to 20. Resale listings show Thursday from roughly 200 USD, 3 day passes from roughly 870 to 960 USD, and a Saturday grandstand around 2,800 to 3,500 USD. Put down the deposit and join the waitlist for priority. Buy primary where possible."
+   "url": "https://travel.art/art-basel-2027/",
+   "note": "A 2026 day ticket was about CHF 69 to 70 per third-party listings. Buy only through Art Basel's own shop. VIP card access runs through gallery relationships, a possible partnership angle."
   }
  ]
 }

@@ -1,7 +1,24 @@
 {
  "name": "Shell",
  "slug": "shell",
- "watch": null,
+ "watch": {
+  "name": "Shell",
+  "slug": "shell",
+  "category": "retail",
+  "what": "Global fuel retailer with a tiered Fuel Rewards status program.",
+  "why_fit": "Fuel status perks are a low-cost, everyday-use benefit template that a rewards program can layer on without heavy issuer funding.",
+  "status": "signed",
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "history": [
+   {
+    "date": "2026-12-28",
+    "status": "signed",
+    "note": "Bank of America rewards members now get Shell Gold status, which includes 10 cents off per gallon.",
+    "url": "https://www.doctorofcredit.com/bank-of-america-partners-with-shell-to-offer-gold-status-10%c2%a2-off-per-gallon/"
+   }
+  ]
+ },
  "vets": [],
  "items": [
   {

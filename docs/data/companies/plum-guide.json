@@ -1,7 +1,24 @@
 {
  "name": "Plum Guide",
  "slug": "plum-guide",
- "watch": null,
+ "watch": {
+  "name": "Plum Guide",
+  "slug": "plum-guide",
+  "category": "travel",
+  "what": "Curated luxury vacation rental platform with about 35,000 homes and villas, being acquired by IHG.",
+  "why_fit": "High-end private-home stays are a gap in most premium card hotel benefits, and IHG's loyalty tie-in creates a path for card-linked earn, credits or perks.",
+  "status": "acquired",
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "history": [
+   {
+    "date": "2026-12-28",
+    "status": "acquired",
+    "note": "IHG announced it is buying Plum Guide to bring its loyalty program into luxury rentals. Skift notes the deal leans on IHG's Chase relationship and cites $82 million in losses.",
+    "url": "https://skift.com/2026/12/23/ihg-buys-plum-guide-to-take-its-loyalty-program-into-luxury-vacation-rentals/"
+   }
+  ]
+ },
  "vets": [],
  "items": [
   {

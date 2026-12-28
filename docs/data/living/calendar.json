@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-21T12:46:50Z",
+ "updated": "2026-12-28T10:54:54Z",
  "entries": [
-  {
-   "date": "2026-12-08",
-   "title": "Goldman Sachs US Financial Services Conference, New York (Dec 8-9 per company announcements). Goldman CFO speaks Dec 8 at about 10am ET; Fifth Third and Blackstone present Dec 9. Check for card issuer and network sessions",
-   "type": "event",
-   "company": "Goldman Sachs",
-   "url": "https://www.goldmansachs.com/pressroom/press-releases/2026/denis-coleman-to-speak-at-goldman-sachs-us-financial-services-conference",
-   "confirmed": true
-  },
-  {
-   "date": "2026-12-09",
-   "title": "FOMC rate decision, projections and dot plot (meeting Dec 8-9). Statement 2:00pm ET, press conference 2:30pm ET",
-   "type": "regulatory",
-   "company": "Federal Reserve",
-   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-   "confirmed": true
-  },
   {
    "date": "2026-12-30",
    "title": "FOMC minutes for the Dec 8-9 meeting (2:00pm ET)",
@@ -39,6 +23,14 @@
    "type": "event",
    "company": "Chase",
    "url": "https://thepointsguy.com/credit-cards/sapphire-referral-rules-2027/",
+   "confirmed": true
+  },
+  {
+   "date": "2027-01-13",
+   "title": "Hilton card welcome offer expires (deadline flagged in weekly bonus roundup); useful benchmark for co-brand offer timing",
+   "type": "event",
+   "company": "Hilton",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdkI2MzZEeDlqNklSNXhLNW5INkhjQ2plWjJaT0Z4aVlDOXk3U2UtZl91S1hKZ3htREFnajEtU3ZTTGlGcDdZbEV4LXQ4bDJMYVdfNi10V3oyYzNIclZ4SUN3dWFYZnlLVGIycXBfTXdLSG5QUFFpT0hQcFYwdUtsRmtFY3p0TGpPRDBmMmdlZ25QLWgybXhwVFpiOEs?oc=5",
    "confirmed": true
   },
   {
@@ -83,10 +75,10 @@
   },
   {
    "date": "2027-01-20",
-   "title": "Synchrony Q4 2026 earnings (estimated; last year's Q4 release was Jan 27, 2026, 2026 Q4 date not yet announced)",
+   "title": "Synchrony Q4 2026 earnings (estimated; Q4 2025 was reported Jan 26 with a call Jan 27, 2026, and the 2026 Q4 date is not yet announced)",
    "type": "earnings",
    "company": "Synchrony",
-   "url": "https://investors.synchrony.com/",
+   "url": "https://fortune.com/company-assets/769/quartr/earnings-release-8-k-2072f-2026-01-27-11-35-53.pdf",
    "confirmed": false
   },
   {
@@ -115,18 +107,18 @@
   },
   {
    "date": "2027-01-28",
-   "title": "Mastercard Q4 2026 earnings (before the open; TipRanks lists as confirmed, MarketBeat lists as estimated, company announcement not found)",
+   "title": "Mastercard Q4 2026 earnings (estimated; Mastercard's usual pattern is a late-January Thursday with a 9:00am ET call, but no 2027 announcement found yet. Last year's date was announced Jan 13)",
    "type": "earnings",
    "company": "Mastercard",
-   "url": "https://tipranks.com/stocks/ma/earnings?amp=",
+   "url": "https://investor.mastercard.com/events-and-presentations/default.aspx",
    "confirmed": false
   },
   {
    "date": "2027-01-28",
-   "title": "Visa fiscal Q1 2027 earnings (tentative; not company-confirmed, one aggregator shows Jan 27)",
+   "title": "Visa fiscal Q1 2027 earnings (tentative; date not yet announced, aggregators split between Jan 27 and Jan 28, Visa typically announces 2 to 3 weeks ahead)",
    "type": "earnings",
    "company": "Visa",
-   "url": "https://www.investing.com/equities/visa-inc-earnings",
+   "url": "https://www.cmelitegroup.com/knowledge-hub/visa-earnings-date/",
    "confirmed": false
   },
   {
@@ -168,14 +160,6 @@
    "company": "Affirm",
    "url": "https://finance.yahoo.com/quote/AFRM/",
    "confirmed": false
-  },
-  {
-   "date": "2027-02-12",
-   "title": "Hermes 2026 annual results (8:00am CET, per company calendar)",
-   "type": "earnings",
-   "company": "Hermes",
-   "url": "https://finance.hermes.com/en/calendar/",
-   "confirmed": true
   }
  ]
 }

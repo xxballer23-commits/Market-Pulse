@@ -1,6 +1,106 @@
 {
  "entries": [
   {
+   "digest_id": "2026-12-28-radar",
+   "kind": "weekly",
+   "date": "2026-12-28",
+   "generated": "2026-12-28T10:56:12Z",
+   "intro": "A thin but usable sourcing week: one real acquisition in luxury stays (IHG/Plum Guide), a clutch of AI and ride-category perk experiments worth watching, and a lounge access squeeze that leaves room for new supply. Most other items are issuer benchmarking, not partner leads.",
+   "items": [
+    {
+     "company": "Plum Guide (IHG)",
+     "what": "Curated luxury vacation rental platform with about 35,000 homes, being acquired by IHG.",
+     "signal": "IHG is buying Plum Guide to take its loyalty program into luxury private-home rentals, and Skift ties the bet to IHG's Chase relationship.",
+     "why_fit": "Affluent travelers who want villas rather than hotel rooms are a gap in most card travel portfolios, and a points-linked luxury rental inventory is now being built.",
+     "angle": "Bundled Plum Guide stay credit or elevated points earn on villa bookings, pitched through IHG or directly.",
+     "partner_type": "hotel",
+     "item_id": "36754dd365fe",
+     "url": "https://skift.com/2026/12/23/ihg-buys-plum-guide-to-take-its-loyalty-program-into-luxury-vacation-rentals/",
+     "source": "Skift",
+     "published": "2026-12-23T14:32:28Z",
+     "relevance": 4
+    },
+    {
+     "company": "Robinhood (robotaxi rides perk)",
+     "what": "Fintech whose credit card perks already include lounges, hotel stays and dining credits.",
+     "signal": "Robinhood added robotaxi rides to its card perks.",
+     "why_fit": "Shows AV ride operators are willing to sit in card benefit stacks, and a new perk category that rivals will copy.",
+     "angle": "Ride credit with an autonomous ride-hail operator as a differentiated mobility benefit on premium cards.",
+     "partner_type": "fintech",
+     "item_id": "cecc0b49b998",
+     "url": "https://www.pymnts.com/news/loyalty-and-rewards-news/2026/robinhood-adds-robotaxi-rides-to-credit-card-perks/",
+     "source": "PYMNTS",
+     "published": "2026-12-22T21:07:45Z",
+     "relevance": 4
+    },
+    {
+     "company": "OpenAI (ChatGPT Business)",
+     "what": "AI software vendor whose ChatGPT Business subscription is now an Amex business card credit.",
+     "signal": "Amex added an up to $300 ChatGPT credit to Business Gold and Platinum, then added a two-seat minimum that raises the cost for solo users.",
+     "why_fit": "AI tools are a benefit category that resonates with business owners, and Amex's redemption friction creates an opening for a cleaner version.",
+     "angle": "A business card software credit with simple redemption, possibly spanning several AI or productivity vendors.",
+     "partner_type": "other",
+     "item_id": "5be056b3ac26",
+     "url": "https://frequentmiler.com/amexs-chatgpt-benefit-now-requires-minimum-of-2-seats/",
+     "source": "Frequent Miler",
+     "published": "2026-12-22T18:45:09Z",
+     "relevance": 4
+    },
+    {
+     "company": "Southwest Airlines (new flagship lounge)",
+     "what": "Airline opening what it calls the largest airline lounge in the Americas.",
+     "signal": "Time Out reports the lounge is opening, adding premium lounge supply beyond the incumbent networks.",
+     "why_fit": "Lounge access is the benefit affluent cardholders value most, and Priority Pass is raising fees and capping Prestige visits, so alternative access is in demand.",
+     "angle": "Card-linked access to the Southwest lounge, subject to Southwest's access terms, as a differentiated lounge benefit.",
+     "partner_type": "lounge",
+     "item_id": "19c9e7aae433",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbkZVYTNHVU1BQ0xmN2MwYWtUODRkWERWZnBJeGdzM1VmdjQwVVZ1ZUE5M2hfX3BpYmcyQ3I3RGE0NEZQeDFWcms1TEVvU0NxR2dnTHFNOF9uT01FclpTWnZGckVqVmE1UFRDNkxIUTV1SEpXdmJYSVE4WVd2TmpXZkg4UVJuOVU1VmI5UDZWSDZ2ZHgxdG1VVnBwUjJuN2FkRGwzRVFYMFpJX3BCc05STi0tLVRtNXdFMnNQYnh5WnVfb2FEZ1NlZWYzZ1ZqRUV6Znlv?oc=5",
+     "source": "Time Out Worldwide",
+     "published": "2026-12-28T09:02:37Z",
+     "relevance": 4
+    },
+    {
+     "company": "Airbnb",
+     "what": "Lodging marketplace exploring partnerships beyond stays.",
+     "signal": "Skift reports Airbnb is seeking deals with ticket marketplaces to reach travelers before they search for lodging. Separately, Airbnb stays already earn airline miles via partner links.",
+     "why_fit": "Airbnb is actively open to partnerships, and its affluent traveler base overlaps with event and experience spend.",
+     "angle": "A stays plus event access bundle, or card-linked Airbnb credits paired with ticketing perks.",
+     "partner_type": "travel",
+     "item_id": "177c61d2919a",
+     "url": "https://skift.com/2026/12/21/airbnb-is-looking-to-strike-deals-with-ticket-marketplaces/",
+     "source": "Skift",
+     "published": "2026-12-21T17:47:19Z",
+     "relevance": 4
+    },
+    {
+     "company": "Turo",
+     "what": "Peer-to-peer car rental marketplace.",
+     "signal": "Turo rentals earn up to 40X Avios via Qatar Airways, with the rate tied to elite status, for bookings through January 31, 2027.",
+     "why_fit": "Shows Turo is willing to run loyalty-linked earn, and it serves affluent travelers who want specific vehicles.",
+     "angle": "Premium car rental credit or elevated earn on Turo, positioned as an alternative to traditional rental perks.",
+     "partner_type": "travel",
+     "item_id": "30cc3649dd3b",
+     "url": "https://frequentmiler.com/earn-up-to-40x-avios-per-1-when-renting-with-turo/",
+     "source": "Frequent Miler",
+     "published": "2026-12-22T16:45:18Z",
+     "relevance": 4
+    },
+    {
+     "company": "Shell",
+     "what": "Fuel brand with a Shell Gold status tier.",
+     "signal": "Bank of America rewards members now get Shell Gold status, including 10 cents off per gallon.",
+     "why_fit": "A rival issuer is using a low-cost status partnership as a rewards add-on, which is easy to replicate or counter, though fuel skews mass affluent rather than HNW.",
+     "angle": "A fuel status tier as an everyday-value benefit on mid-tier cards, with premium tiers getting richer terms.",
+     "partner_type": "retail",
+     "item_id": "ab9c580b6f7f",
+     "url": "https://www.doctorofcredit.com/bank-of-america-partners-with-shell-to-offer-gold-status-10%c2%a2-off-per-gallon/",
+     "source": "Doctor of Credit",
+     "published": "2026-12-22T17:00:58Z",
+     "relevance": 4
+    }
+   ]
+  },
+  {
    "digest_id": "2026-12-25-radar_update",
    "kind": "update",
    "date": "2026-12-25",

@@ -1,7 +1,24 @@
 {
  "name": "Turo",
  "slug": "turo",
- "watch": null,
+ "watch": {
+  "name": "Turo",
+  "slug": "turo",
+  "category": "travel",
+  "what": "Peer-to-peer car rental marketplace.",
+  "why_fit": "A credible earn partner for travel cards that complements the Hertz relationship, with an elite-tier multiplier structure worth testing.",
+  "status": "signed",
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "history": [
+   {
+    "date": "2026-12-28",
+    "status": "signed",
+    "note": "Turo rentals now earn up to 40X Avios via Qatar Airways, with the rate set by elite status, for bookings through Jan 31, 2027.",
+    "url": "https://frequentmiler.com/earn-up-to-40x-avios-per-1-when-renting-with-turo/"
+   }
+  ]
+ },
  "vets": [],
  "items": [
   {

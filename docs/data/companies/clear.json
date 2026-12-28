@@ -1,7 +1,24 @@
 {
  "name": "CLEAR",
  "slug": "clear",
- "watch": null,
+ "watch": {
+  "name": "CLEAR",
+  "slug": "clear",
+  "category": "travel",
+  "what": "Biometric identity verification for airport security and venue entry.",
+  "why_fit": "A core premium travel perk that affluent cardholders already expect. Amex offers a CLEAR+ credit on four cards, so parity matters.",
+  "status": "signed",
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "history": [
+   {
+    "date": "2026-12-28",
+    "status": "signed",
+    "note": "Four Amex cards carry an up to $219 annual CLEAR+ credit, per a new guide on enrollment and maximizing value.",
+    "url": "https://onemileatatime.com/reviews/credit-cards/american-express/amex-clear-credits/"
+   }
+  ]
+ },
  "vets": [],
  "items": [
   {

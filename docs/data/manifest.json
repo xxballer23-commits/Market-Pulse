@@ -58,6 +58,11 @@
   "sources_ok": 57,
   "sources": 62
  },
- "last_digest": "2026-12-26T02:20:25Z",
- "living_errors": {}
+ "last_digest": "2026-12-28T10:56:15Z",
+ "living_errors": {
+  "refresh_benefits": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 5826 (char 5825)",
+   "at": "2026-12-28T10:53:33Z"
+  }
+ }
 }
