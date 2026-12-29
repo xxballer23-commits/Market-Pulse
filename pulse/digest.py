@@ -312,7 +312,7 @@ def friday(force: bool = False) -> dict:
         model=s["models"]["writer"], system=system_with_context(config.prompt("friday")),
         user=(f"{today_line()}\n\nLiving pages snapshot:\n{_living_snapshot()}\n\n"
               f"This week's items ({len(items)}):\n{items_block(items, 140)}"),
-        task="digest_friday", max_tokens=6000, mock=mock)
+        task="digest_friday", max_tokens=12000, mock=mock)
     return _save("friday", body, items, cites, living=True)
 
 
