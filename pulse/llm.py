@@ -14,6 +14,8 @@ from typing import Any, Callable
 from . import config, store
 
 MOCK = os.environ.get("PULSE_MOCK") == "1"
+# Ceiling for the one automatic retry after a reply is cut off at max_tokens.
+MAX_RETRY_TOKENS = 32000
 
 _client = None
 
@@ -73,8 +75,13 @@ def complete(
     max_tokens: int = 4000,
     web_search_uses: int = 0,
     mock: Callable[[], str] | None = None,
+    retry_cut_off: bool = True,
 ) -> tuple[str, list[dict]]:
-    """Return (text, sources). sources = every URL web search returned or cited this call."""
+    """Return (text, sources). sources = every URL web search returned or cited this call.
+
+    If a call without web search stops at max_tokens, it is run once more with twice the
+    budget, so a long week (many long links) publishes in full instead of mid-sentence.
+    """
     if MOCK:
         return (mock() if mock else "Mock output."), []
 
@@ -143,6 +150,12 @@ def complete(
             messages = [messages[0], {"role": "assistant", "content": resp.content}]
             continue
         break
+    if resp.stop_reason == "max_tokens" and retry_cut_off and not tools:
+        bigger = min(max_tokens * 2, MAX_RETRY_TOKENS)
+        if bigger > max_tokens:
+            print(f"[llm] {task}: retrying with max_tokens={bigger}")
+            return complete(model=model, system=system, user=user, task=task, max_tokens=bigger,
+                            web_search_uses=0, mock=mock, retry_cut_off=False)
     return "".join(texts).strip(), list(cited.values())
 
 

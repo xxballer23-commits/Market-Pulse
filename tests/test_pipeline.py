@@ -139,3 +139,40 @@ if __name__ == "__main__":
     test_source_verification()
     test_end_to_end()
     print("OK")
+
+
+def test_cut_off_reply_retries_with_bigger_budget():
+    """A reply that stops at max_tokens is run once more with twice the budget."""
+    from types import SimpleNamespace
+    from pulse import llm
+
+    calls = []
+
+    class FakeStream:
+        def __init__(self, kw):
+            self.kw = kw
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def get_final_message(self):
+            calls.append(self.kw["max_tokens"])
+            cut = len(calls) == 1
+            return SimpleNamespace(
+                stop_reason="max_tokens" if cut else "end_turn",
+                content=[SimpleNamespace(type="text", text="half" if cut else "full review", citations=None)],
+                usage=SimpleNamespace(input_tokens=1, output_tokens=self.kw["max_tokens"] if cut else 10),
+            )
+
+    fake = SimpleNamespace(messages=SimpleNamespace(stream=lambda **kw: FakeStream(kw)))
+    old_mock, old_client = llm.MOCK, llm._client
+    llm.MOCK, llm._client = False, fake
+    try:
+        text, _ = llm.complete(model="m", system="s", user="u", task="digest_friday", max_tokens=6000)
+    finally:
+        llm.MOCK, llm._client = old_mock, old_client
+    assert calls == [6000, 12000]
+    assert text == "full review"
