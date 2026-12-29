@@ -5,6 +5,31 @@
  "vets": [],
  "items": [
   {
+   "id": "cd6074c45c62",
+   "title": "Adyen Contends With Chase Payout Returns and Intersolve Outage",
+   "url": "https://www.pymnts.com/digital-payments/2026/adyen-contends-with-chase-payout-returns-and-intersolve-outage/",
+   "source": "PYMNTS",
+   "source_type": "rss",
+   "published": "2026-12-29T17:18:58Z",
+   "relevance": 2,
+   "why": "Processor-side payout failures on Chase rails are worth watching for any embedded payments flows.",
+   "summary_ai": "Adyen is investigating an external issue that has caused some USD ACH payouts to Chase accounts to be returned.",
+   "take": "Processor-side payout failures on Chase rails are worth watching for any embedded payments flows.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Monday, Dec. 28 status update"
+   ],
+   "also": []
+  },
+  {
    "id": "ecaf0557daf6",
    "title": "Samsung Unifies European eStore Payments on Adyen and Adds Wero in Germany",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZU95M2pjVGdxbzEzVmh0ejBNT20zMEVIMU9QWWVBelNYRnlnWFNWeE5qMWZnU1lEdEhlYTBhOV9kdlBtdl9BT2NIZ05wYVVnSHFaVWpULXIxYmRDcFU4LXlvTDZpSEs1V0cyMGZCS0VaLUR4X0hZemJybklUTlFVbk1CVk5VbUI2c3c?oc=5",

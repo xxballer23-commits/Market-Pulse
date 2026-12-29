@@ -5,6 +5,54 @@
  "vets": [],
  "items": [
   {
+   "id": "cd6074c45c62",
+   "title": "Adyen Contends With Chase Payout Returns and Intersolve Outage",
+   "url": "https://www.pymnts.com/digital-payments/2026/adyen-contends-with-chase-payout-returns-and-intersolve-outage/",
+   "source": "PYMNTS",
+   "source_type": "rss",
+   "published": "2026-12-29T17:18:58Z",
+   "relevance": 2,
+   "why": "Processor-side payout failures on Chase rails are worth watching for any embedded payments flows.",
+   "summary_ai": "Adyen is investigating an external issue that has caused some USD ACH payouts to Chase accounts to be returned.",
+   "take": "Processor-side payout failures on Chase rails are worth watching for any embedded payments flows.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Monday, Dec. 28 status update"
+   ],
+   "also": []
+  },
+  {
+   "id": "a8f4b918eae6",
+   "title": "How To Maximize The Chase Sapphire Reserve StubHub Credit (Whether You Can Attend Events Or Not)",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeXpnRjZrdW9CQlFKbnBLR2xVZmtMY0xNbHFfM2ZTd0R2cG12VEVORDd6cFlCd2pnWXBBeS1CS2Y5TkhFdG9HY0dhU0t4UGk0WmtmQkFVWTJqWUk0aUVqV3ItTFh6REVENjBQV252UC1XYU82Q3dqcURtWjhadmM5UzFTZzR3YkxiSVN6SExhem16bU1TellMUnM5S1BHR0w5TzBiU0U0SGwwNkR6TFNYN045OHA1XzlaUU5IYXZ2M2Izbkl3TXZHMEdnWE5BWktiUlN2NU9B?oc=5",
+   "source": "Forbes",
+   "source_type": "gnews",
+   "published": "2026-12-29T14:00:00Z",
+   "relevance": 3,
+   "why": "Credit value depends on resale and non-event use, a useful framing for partner benefit design.",
+   "summary_ai": "Forbes explains how Sapphire Reserve cardholders can get value from the StubHub credit even without attending events.",
+   "take": "Credit value depends on resale and non-event use, a useful framing for partner benefit design.",
+   "take_kind": "read",
+   "partner": "StubHub",
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
    "id": "2758cda45afa",
    "title": "Chase Sapphire Reserve for Business review: A record-high bonus worth $4,200 is ending soon",
    "url": "https://thepointsguy.com/credit-cards/reviews/chase-sapphire-reserve-for-business-review/",
