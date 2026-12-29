@@ -59,7 +59,7 @@ def refresh_watchlist() -> None:
     out, cites = llm.complete_json(
         model=s["models"]["writer"], system=system_with_context(config.prompt("living_watchlist")),
         user=f"{today_line()}\n\nCurrent watchlist:\n{json.dumps(current)}\n\nThis week's items:\n{items_block(items, 120)}",
-        task="living_watchlist", max_tokens=3000, mock=mock)
+        task="living_watchlist", max_tokens=6000, mock=mock)
     by_name = {e["name"].lower(): e for e in wl["entries"]}
     today = _today()
     ok = allowed_sources(items, web=cites)
@@ -114,7 +114,7 @@ def refresh_benefits() -> None:
     out, cites = llm.complete_json(
         model=s["models"]["writer"], system=system_with_context(config.prompt("living_benefits")),
         user=f"{today_line()}\n\nCurrent tracker:\n{json.dumps(current)}\n\nThis week's items:\n{items_block(items, 120)}",
-        task="living_benefits", max_tokens=3000, mock=mock)
+        task="living_benefits", max_tokens=8000, mock=mock)
     idx = {_bkey(e): e for e in bt["entries"]}
     today = _today()
     ok = allowed_sources(items, web=cites)

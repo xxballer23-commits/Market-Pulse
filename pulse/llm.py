@@ -119,7 +119,7 @@ def complete(
             searches = getattr(stu, "web_search_requests", 0) or 0
         _log_usage(model, resp.usage, searches, task)
         if not MOCK:
-            clear_error()
+            clear_error(task)
 
         for block in resp.content:
             if block.type == "web_search_tool_result":
@@ -158,10 +158,17 @@ def record_error(task: str, e: Exception) -> None:
                                          "message": msg[:400], "at": config.iso(config.now_utc())})
 
 
-def clear_error() -> None:
+def clear_error(task: str) -> None:
+    """Clear the saved error once the task that raised it (or client setup) succeeds.
+
+    Clearing on any task's success used to wipe a max_tokens error a few seconds after
+    it was recorded, so the Sources page and the morning check never saw it.
+    """
     with _lock:
         m = store.read_json("manifest.json", {})
-        if m.pop("llm_error", None) is not None:
+        err = m.get("llm_error")
+        if err is not None and err.get("task") in (task, "setup"):
+            m.pop("llm_error")
             store.write_json("manifest.json", m)
 
 
@@ -188,5 +195,7 @@ def complete_json(*, mock: Callable[[], Any] | None = None, **kw) -> tuple[Any, 
             raise
         kw = dict(kw)
         kw["user"] = kw["user"] + "\n\nYour last reply was not valid JSON. Reply with ONLY the JSON."
+        # The usual cause is a reply cut off at max_tokens, so give the retry more room.
+        kw["max_tokens"] = kw.get("max_tokens", 4000) * 2
         text, cites2 = complete(**kw)
         return _extract_json(text), cites + cites2
