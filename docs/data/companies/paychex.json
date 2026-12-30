@@ -1,0 +1,31 @@
+{
+ "name": "Paychex",
+ "slug": "paychex",
+ "watch": null,
+ "vets": [],
+ "items": [
+  {
+   "id": "88844afb3384",
+   "title": "Paychex’s AI Runs 150,000 Payrolls Without a Human",
+   "url": "https://www.pymnts.com/back-office/payroll/2026/paychexs-ai-runs-150000-payrolls-without-a-human/",
+   "source": "PYMNTS",
+   "source_type": "rss",
+   "published": "2026-12-29T23:53:39Z",
+   "relevance": 1,
+   "why": "Paychex says its AI agents ran over 150,000 payrolls without human intervention this fiscal year.",
+   "summary_ai": "Paychex says its AI agents ran over 150,000 payrolls without human intervention this fiscal year.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [],
+   "breaking": false,
+   "data_points": [
+    "150,000 payrolls run by AI agents"
+   ],
+   "also": []
+  }
+ ]
+}
