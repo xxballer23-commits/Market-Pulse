@@ -1,6 +1,34 @@
 {
  "entries": [
   {
+   "id": "2026-12-30-update",
+   "type": "update",
+   "product": "briefing",
+   "date": "2026-12-30",
+   "title": "Briefing Update, Wed Dec 30",
+   "file": "digests/2026-12-30-update.md",
+   "generated": "2026-12-30T10:53:20Z",
+   "item_count": 10,
+   "high_signal": 10,
+   "item_ids": [
+    "d59bdd0b16f1",
+    "8bdf54a6e1cc",
+    "7207ec591c35",
+    "cd3dba9c557f",
+    "5807c60840b0",
+    "eca47d53ad2a",
+    "76bf4e97dcfa",
+    "c3765b0669a9",
+    "55a2b624c000",
+    "f7229f90830a"
+   ],
+   "curator": "Jackson Cummiskey",
+   "status": "draft",
+   "cut": "internal",
+   "sources": 7,
+   "unverified_links_removed": 0
+  },
+  {
    "id": "2026-12-29-update",
    "type": "update",
    "product": "briefing",
