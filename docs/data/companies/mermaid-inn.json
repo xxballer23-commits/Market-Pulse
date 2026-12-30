@@ -25,7 +25,12 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZjJHRzBBZTQ2eFo1WVRuQ2h0U0NhWWo5b09neTAxMThmdmttS3lid0YxbG4tRDIwSHFzSTVmNkVKd0d6bENfWTRlVzRhZWhvckhxUEhDX3ZvOU1SRDNhNkdMR1hCeDJFb0IzYzQ4YVVmeHNyMkRxMTN4OWxmLWtPMTJtcXBiR0pFV1Q3MVZobURQbnVYRk5PbVpsdGpFVUtaNVk3bFZ0QTkzTVE0RWxVMGhFWnc5TS1DOEJJd2NyYUh3MHhhVmFLdXJwczRGV3ZMdkxqeHB2STlzdmkt?oc=5"
+    }
+   ]
   }
  ]
 }
