@@ -1,6 +1,41 @@
 {
  "entries": [
   {
+   "digest_id": "2026-12-31-radar_update",
+   "kind": "update",
+   "date": "2026-12-31",
+   "generated": "2026-12-31T10:53:33Z",
+   "intro": "Two moves worth a look: Emirates is bringing its first card to U.S. residents, and Amex is rolling all of Accor into its hotel benefits.",
+   "items": [
+    {
+     "company": "Emirates",
+     "what": "The Points Guy reports that Emirates' first credit card for U.S. residents is set to become available soon. Issuer and terms were not given in the summary, so both are unknown for now.",
+     "signal": "The Points Guy, Dec 30, 2026: first Emirates card aimed at U.S. residents, launching soon. Issuer, fee and earn details not yet confirmed.",
+     "why_fit": "Emirates is a premium long-haul carrier with a strong pull among affluent international travelers. A U.S. card puts it in direct contact with the cardholder segment we target.",
+     "angle": "Take: find out who the issuer is and what the terms look like. A foreign carrier entering the U.S. card market may be open to other airline-side partnership conversations, such as lounge, upgrade or status benefits on premium cards.",
+     "partner_type": "Airline co-brand",
+     "item_id": "7eaa486af4d6",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NZ0piS3BhZDJvdkk0NndTRGM3Y0dLQnp1ZFlqVHpXN0VicWZLRmFaM19vMTFMWHc5TTg1OXJDb0VKYW8xZmszUE8wVHBZZUtXYVB2SnhnVjRlakNiTDdocHBMYTlrcnNFRUJhNG5n?oc=5",
+     "source": "The Points Guy",
+     "published": "2026-12-30T18:47:22Z",
+     "relevance": 5
+    },
+    {
+     "company": "Accor (via American Express)",
+     "what": "American Express is adding ALL Accor to the hotel benefits available to its cardholders, according to TRAICY Global (Dec 31, 2026). Specific benefit terms were not given in the summary.",
+     "signal": "TRAICY Global, Dec 31, 2026: Amex widens its hotel membership benefits to cover Accor properties, extending its multi-brand hotel footprint.",
+     "why_fit": "Accor spans luxury and lifestyle brands that appeal to affluent and HNW travelers. Bundled hotel status and perks are a core premium card draw.",
+     "angle": "Take: Amex is setting the benchmark for multi-brand hotel access. Check what Accor tier or perks are included, then map which hotel groups are not yet locked into a comparable issuer program.",
+     "partner_type": "Hotel loyalty",
+     "item_id": "43c2ac6e34e2",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RZHppc3pfYks0cnB1N1ZSRkZueHBKck9kajI4R1VCSzB6R3JXb1VZaGdhdkFPWWhxV01sMXRKb1o4Zk1ialpIQ19oanR1d2lDeU9oYg?oc=5",
+     "source": "TRAICY Global",
+     "published": "2026-12-31T04:22:42Z",
+     "relevance": 4
+    }
+   ]
+  },
+  {
    "digest_id": "2026-12-28-radar",
    "kind": "weekly",
    "date": "2026-12-28",
