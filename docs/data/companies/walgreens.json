@@ -5,6 +5,31 @@
  "vets": [],
  "items": [
   {
+   "id": "ba5a70b67e6a",
+   "title": "Walgreens: Free 8×10 Photo Print With Promo Code CONFETTI",
+   "url": "https://www.doctorofcredit.com/walgreens-free-8x10-photo-print-with-promo-code-eightdec/",
+   "source": "Doctor of Credit",
+   "source_type": "rss",
+   "published": "2026-12-31T14:00:38Z",
+   "relevance": 1,
+   "why": "Walgreens is offering one free 8x10 photo print with a promo code, though the code and end date are unclear.",
+   "summary_ai": "Walgreens is offering one free 8x10 photo print with a promo code, though the code and end date are unclear.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Promo code conflicts across title and summary, end date unknown",
+   "sections": [
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "One free 8x10 print"
+   ],
+   "also": []
+  },
+  {
    "id": "5c461cf8365b",
    "title": "Walgreens: Two Free Mini Prints With Promo Code RAD2",
    "url": "https://www.doctorofcredit.com/walgreens-two-free-mini-prints-with-promo-code-2retro/",
@@ -26,32 +51,6 @@
    "breaking": false,
    "data_points": [
     "Two free mini prints"
-   ],
-   "also": []
-  },
-  {
-   "id": "ba5a70b67e6a",
-   "title": "Walgreens: Free 8×10 Photo Print With Promo Code 8FREE10",
-   "url": "https://www.doctorofcredit.com/walgreens-free-8x10-photo-print-with-promo-code-eightdec/",
-   "source": "Doctor of Credit",
-   "source_type": "rss",
-   "published": "2026-12-11T00:16:38Z",
-   "relevance": 1,
-   "why": "Doctor of Credit flags a free 8x10 photo print from Walgreens when a promo code is applied at checkout.",
-   "summary_ai": "Doctor of Credit flags a free 8x10 photo print from Walgreens when a promo code is applied at checkout.",
-   "take": null,
-   "take_kind": null,
-   "partner": null,
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": "Conflicting promo codes and no end date",
-   "sections": [
-    "community"
-   ],
-   "breaking": false,
-   "data_points": [
-    "Free 8x10 print",
-    "Code EIGHTDEC"
    ],
    "also": []
   },
