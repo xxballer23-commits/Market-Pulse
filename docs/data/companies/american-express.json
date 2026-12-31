@@ -5,6 +5,155 @@
  "vets": [],
  "items": [
   {
+   "id": "116cade93e87",
+   "title": "Current Amex Offers",
+   "url": "https://frequentmiler.com/current-amex-offers/",
+   "source": "Frequent Miler",
+   "source_type": "rss",
+   "published": "2026-12-31T00:45:57Z",
+   "relevance": 3,
+   "why": "Recurring Amex offers show which merchants issuers pay to reach card members, a useful benchmark for our own offer strategy.",
+   "summary_ai": "A blog post lists current American Express merchant offers available to cardholders who sign up in their account.",
+   "take": "Recurring Amex offers show which merchants issuers pay to reach card members, a useful benchmark for our own offer strategy.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Targeted offers, eligibility and end dates unknown",
+   "sections": [
+    "community",
+    "partnerships"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "edfb46299512",
+   "title": "[YMMV] American Express Delta Offers – Up To 90,000 Miles + $300 – No Lifetime Language",
+   "url": "https://www.doctorofcredit.com/ymmv-american-express-delta-offers-up-to-75000-miles-200-statement-credit-no-lifetime-language/",
+   "source": "Doctor of Credit",
+   "source_type": "rss",
+   "published": "2026-12-30T21:50:09Z",
+   "relevance": 3,
+   "why": "Targeted Delta Amex offers signal retention pricing; track whether the offer widens beyond current targets.",
+   "summary_ai": "Some American Express Delta cardholders are reportedly being targeted with up to 90,000 miles plus $300 in a no-lifetime-language offer.",
+   "take": "Targeted Delta Amex offers signal retention pricing; track whether the offer widens beyond current targets.",
+   "take_kind": "take",
+   "partner": "Delta",
+   "benefit_move": true,
+   "benefit_type": "offer",
+   "low_confidence": "Targeted offer, forum source",
+   "sections": [
+    "premium_cards",
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "90,000 miles",
+    "$300",
+    "$5,000 spend"
+   ],
+   "also": []
+  },
+  {
+   "id": "bc6cdcc46ccf",
+   "title": "Waived purchase fees back on cards from MastercardGiftCard, VanillaGift, TheGiftCardShop, & AmexGiftCard",
+   "url": "https://frequentmiler.com/waived-purchase-fees-back-on-cards-from-mastercardgiftcard-vanillagift-thegiftcardshop-amexgiftcard/",
+   "source": "Frequent Miler",
+   "source_type": "rss",
+   "published": "2026-12-30T20:45:24Z",
+   "relevance": 2,
+   "why": "Issuer gift card fee waivers show how gift spend gets pulled into seasonal card-linked promotions.",
+   "summary_ai": "Several gift card sites, including Amex and Mastercard outlets, are waiving purchase fees again through holiday promo codes.",
+   "take": "Issuer gift card fee waivers show how gift spend gets pulled into seasonal card-linked promotions.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Promo end date unknown",
+   "sections": [
+    "community"
+   ],
+   "breaking": false,
+   "data_points": [
+    "HOLIDAY2026 promo code",
+    "100% purchase fee waiver"
+   ],
+   "also": []
+  },
+  {
+   "id": "60fa6113bc8b",
+   "title": "Canadian Amex Platinum adds SIXT ride and rental perks",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb0YzaUxFVFM1WURHRFZBVzByVkJkSHZiNHFsYW0wNExmTmxNdTJwZWRJU014MmpWV0pLWWdYd29ZVUlabTZXOE0xWDQ4dnFDZ25LdGNRX3FiWXN3b3Jqd1V6ZThkbTY0NzFWQi1ZOWxrdkw1eWMxMzdwT0V5dF9qRHpZRkF6dDdrbjFjc2pENVhHNnM?oc=5",
+   "source": "www.insideflyer.com",
+   "source_type": "gnews",
+   "published": "2026-12-30T19:00:02Z",
+   "relevance": 4,
+   "why": "Low-cost ground transport perks are an easy add-on to test in US premium card benefit reviews.",
+   "summary_ai": "Canada's Amex Platinum now includes ride and rental perks through SIXT.",
+   "take": "Low-cost ground transport perks are an easy add-on to test in US premium card benefit reviews.",
+   "take_kind": "take",
+   "partner": "SIXT",
+   "benefit_move": true,
+   "benefit_type": "travel",
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "fd71256b4454",
+   "title": "Awasi Mendoza | Fine Hotels + Resorts | Amex Travel HK",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd3FXOWlUV25uVnVSd2pCZHZnZnZFenlXT1g5R2RSaXRNbDJ5dnl5bENMYnFTVVdPUFlFeGZJOVNfTEFnOGNMS2ktdkdBY3J5dm9XYUlHZkl4TkRQN05wMWg3ZXBXZVpyVkVkSTVNRS0zVjduNEFiWDJROXNsVm1NVEVn?oc=5",
+   "source": "American Express",
+   "source_type": "gnews",
+   "published": "2026-12-30T17:29:45Z",
+   "relevance": 2,
+   "why": "American Express Travel Hong Kong has published a feature on Awasi Mendoza tied to the Fine Hotels + Resorts program.",
+   "summary_ai": "American Express Travel Hong Kong has published a feature on Awasi Mendoza tied to the Fine Hotels + Resorts program.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "007a65c2221a",
+   "title": "Using the Up to $300 ChatGPT Business Credit on Amex Biz Cards",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSnUwa1FHanM2b3czbnJtRDdLYW91V1poZUtpSkxZT0VPbE9zOGNFQzUxbDFxRVZFT2QxeGhzS3BZcmw2TXhlanI2bWRCNHJuWDM0UnR1SS12eGtYMFJpZ1czelhzREoxdktMdExZMS14NHdFUFo2Rlg4Wm15LXlCMTEzNWZtZER3TVQ3bA?oc=5",
+   "source": "Upgraded Points",
+   "source_type": "gnews",
+   "published": "2026-12-30T14:57:43Z",
+   "relevance": 4,
+   "why": "AI software credits are becoming standard business card perks; use this as a template for pitching similar software-tied benefits.",
+   "summary_ai": "Guide explains how cardholders can use the up to $300 ChatGPT Business credit on American Express business cards.",
+   "take": "AI software credits are becoming standard business card perks; use this as a template for pitching similar software-tied benefits.",
+   "take_kind": "take",
+   "partner": "OpenAI",
+   "benefit_move": true,
+   "benefit_type": "credit",
+   "low_confidence": null,
+   "sections": [
+    "premium_cards"
+   ],
+   "breaking": false,
+   "data_points": [
+    "Up to $300 credit"
+   ],
+   "also": []
+  },
+  {
    "id": "014c5bb2df23",
    "title": "Hilton Honors Amex Card Bonus: Points + Free Night Award Welcome Offers",
    "url": "https://onemileatatime.com/reviews/credit-cards/american-express/hilton-amex-card-bonus/",
@@ -1255,29 +1404,6 @@
    "also": []
   },
   {
-   "id": "116cade93e87",
-   "title": "Current Amex Offers",
-   "url": "https://frequentmiler.com/current-amex-offers/",
-   "source": "Frequent Miler",
-   "source_type": "rss",
-   "published": "2026-12-23T21:45:15Z",
-   "relevance": 3,
-   "why": "Frequent Miler maintains a running list of current Amex Offers, open to any Amex cardholder including authorized users.",
-   "summary_ai": "Frequent Miler maintains a running list of current Amex Offers, open to any Amex cardholder including authorized users.",
-   "take": null,
-   "take_kind": null,
-   "partner": null,
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": null,
-   "sections": [
-    "community"
-   ],
-   "breaking": false,
-   "data_points": [],
-   "also": []
-  },
-  {
    "id": "e4392d933461",
    "title": "Hutton Hotel, Nashville, a Tribute Portfolio Hotel | The Hotel Collection | Amex Travel CA",
    "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOd0txYmgyVC14RXl2NWNxSXd3NTNPYUlrZWNXUjZENzBYTVhtZUVuOGpQTnl2eUlDdDJwZnl3WkduQWhST1FTYWxyYTVtcGFpbVBXaW5RMkdDd2ZZZGRIOXlkbmNXd09tOUJ5V2RXRGZXV1VUNnh4dk84S2lpVGtOYmpQd09TREVpd2NVRkIyelcyLXRrcFV4WWVha0RsYW5zLUVvSlBIak0xTHU2WXJWM3lUZ1ZNSkluN01HdU9ibGhZUFQ2dGlrUUVwSlB3d0xraDdJUjZncjhuZGZJTk9kcnZILURrSC11QkhHQjBHUnI2SGt3X2xFWFVGMU9Xa0FnQ0t6YVcyelNLT1YwRkpjRzBLUnFiUWxEWW9SYkoxdV9OSjlkNjhQQTdiUHpkcHNjYmNrZEROZWEzaFdrVXA5cnJWbzh2QUxLaWdtYXkzRjdsRW9SaWxHS2pMT0c?oc=5",
@@ -1863,31 +1989,6 @@
    "also": []
   },
   {
-   "id": "bc6cdcc46ccf",
-   "title": "Waived purchase fees back on cards from MastercardGiftCard, VanillaGift, TheGiftCardShop, & AmexGiftCard",
-   "url": "https://frequentmiler.com/waived-purchase-fees-back-on-cards-from-mastercardgiftcard-vanillagift-thegiftcardshop-amexgiftcard/",
-   "source": "Frequent Miler",
-   "source_type": "rss",
-   "published": "2026-12-22T22:45:53Z",
-   "relevance": 1,
-   "why": "Waived purchase fee promotions have returned at several Incomm-run gift card sites ahead of the holidays.",
-   "summary_ai": "Waived purchase fee promotions have returned at several Incomm-run gift card sites ahead of the holidays.",
-   "take": null,
-   "take_kind": null,
-   "partner": null,
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": null,
-   "sections": [
-    "community"
-   ],
-   "breaking": false,
-   "data_points": [
-    "100% off purchase fees"
-   ],
-   "also": []
-  },
-  {
    "id": "32acf20c3b37",
    "title": "Amex Gold eligibility: Can you earn the welcome offer?",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVc1NGQmFBbTNZd1Njd05hdV9ua0RheU1tZEVMUHgtSTJPN2I4MjE5RmhNcW1HaW02UEI4dEVPenBzR1NON3hoUjJYQkZDX2NkOTlRNHBMaUVZMW9HYWFHWldROUFpNU9sMTJXMVhFNUFyVEh1UU9FNng0aw?oc=5",
@@ -2058,31 +2159,6 @@
    ],
    "breaking": false,
    "data_points": [],
-   "also": []
-  },
-  {
-   "id": "007a65c2221a",
-   "title": "Using the Up to $300 ChatGPT Business Credit on Amex Biz Cards",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSnUwa1FHanM2b3czbnJtRDdLYW91V1poZUtpSkxZT0VPbE9zOGNFQzUxbDFxRVZFT2QxeGhzS3BZcmw2TXhlanI2bWRCNHJuWDM0UnR1SS12eGtYMFJpZ1czelhzREoxdktMdExZMS14NHdFUFo2Rlg4Wm15LXlCMTEzNWZtZER3TVQ3bA?oc=5",
-   "source": "Upgraded Points",
-   "source_type": "gnews",
-   "published": "2026-12-22T16:25:56Z",
-   "relevance": 4,
-   "why": "AI tool subscriptions are now a credit-eligible perk, so test AI software as a benefit category in business card pitches.",
-   "summary_ai": "Amex business cardholders can apply an up to $300 credit toward ChatGPT Business subscriptions.",
-   "take": "AI tool subscriptions are now a credit-eligible perk, so test AI software as a benefit category in business card pitches.",
-   "take_kind": "take",
-   "partner": "OpenAI",
-   "benefit_move": true,
-   "benefit_type": "credit",
-   "low_confidence": null,
-   "sections": [
-    "premium_cards"
-   ],
-   "breaking": false,
-   "data_points": [
-    "Up to $300 credit"
-   ],
    "also": []
   },
   {
@@ -7292,79 +7368,6 @@
    "data_points": [
     "$5 back on $25+",
     "Through 12/31/26"
-   ],
-   "also": []
-  },
-  {
-   "id": "bf9ce50cff1e",
-   "title": "Amex Platinum Travel Insurance Benefits: Full List [2026]",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmJhd01qN2lpblhmeEtrNFBHbURWcERKbHMyWlUwMmk4QW83Zk94LVh5YUlQUFFWanQtcEdod25mUGJWa1l1UHBzb2FtQmd3bGtZaHByeEFGSjUtdEJCY2lwOVRIbFJ1S05lUkFtR1BZU2V2MjVNNTBmMDJ4SmFvWGk5VFVJSmhIZ19GZXBEaVotcktORHFRRF9vYTFXVnRrSTFKYTlEN2s?oc=5",
-   "source": "Upgraded Points",
-   "source_type": "gnews",
-   "published": "2026-12-10T16:30:13Z",
-   "relevance": 3,
-   "why": "Use this coverage list as a baseline when benchmarking travel insurance against rival premium cards.",
-   "summary_ai": "A full guide lays out the travel insurance coverage included with the Amex Platinum card in 2026.",
-   "take": "Use this coverage list as a baseline when benchmarking travel insurance against rival premium cards.",
-   "take_kind": "take",
-   "partner": null,
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": null,
-   "sections": [
-    "premium_cards"
-   ],
-   "breaking": false,
-   "data_points": [],
-   "also": []
-  },
-  {
-   "id": "0c41918567e8",
-   "title": "Amex Platinum Card: How To Use the $400 Resy Credit [2026]",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHpTblozcy1nellvdmZLOV9FOV9FR1k5MDE2QVp0ZE8zY1hQTWhXa2x6RjNTRVNDeEZBcXF4c0kyYWJzXy1OMkJKNEJYemVKR2QyZmwzZDcxZjBmZHR3SnBTQ2ZPSWtxODFuU2NaMVBSTzZ2eWs3bnE1bW1NMEhNUHVpX1FibE1tYWlJemtmV1E1ZXN6NHBWWlJMRU54TEE?oc=5",
-   "source": "Upgraded Points",
-   "source_type": "gnews",
-   "published": "2026-12-10T16:25:39Z",
-   "relevance": 4,
-   "why": "Platinum's Resy dining credit sets the bar for dining-platform perks, so benchmark it in any restaurant partner pitch.",
-   "summary_ai": "A how-to explains how Amex Platinum cardholders can use the $400 Resy dining credit in 2026.",
-   "take": "Platinum's Resy dining credit sets the bar for dining-platform perks, so benchmark it in any restaurant partner pitch.",
-   "take_kind": "take",
-   "partner": "Resy",
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": null,
-   "sections": [
-    "premium_cards"
-   ],
-   "breaking": false,
-   "data_points": [
-    "$400 Resy credit"
-   ],
-   "also": []
-  },
-  {
-   "id": "9040053709c0",
-   "title": "Amex weighs in on rate cap",
-   "url": "https://www.paymentsdive.com/news/amex-weighs-in-on-rate-cap/876977/",
-   "source": "Payments Dive",
-   "source_type": "rss",
-   "published": "2026-12-10T16:21:00Z",
-   "relevance": 4,
-   "why": "Amex has publicly drawn a line at 10%, so model card economics against any cap proposal below that level.",
-   "summary_ai": "Amex's CEO says the rate cap debate will hinge on any proposal and calls a 10% cap a non-starter.",
-   "take": "Amex has publicly drawn a line at 10%, so model card economics against any cap proposal below that level.",
-   "take_kind": "take",
-   "partner": null,
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": null,
-   "sections": [
-    "regulatory"
-   ],
-   "breaking": false,
-   "data_points": [
-    "10% rate cap"
    ],
    "also": []
   }

@@ -5,6 +5,56 @@
  "vets": [],
  "items": [
   {
+   "id": "97b876a90f5c",
+   "title": "Lobbying Update: $60,000 of WELLS FARGO & COMPANY lobbying was just disclosed",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUUdMMHN2cXNxaXFnUE1lVXYwU2hNT2pESHBZUTN4M2paX1RBYm9IbEF0Z1A1bmxJSXJyMHpQVGpUb0FTdFM0dG81dG5Wakx0TS00d0FYT0ltQ0tOa3RQT1dpdEphamJ1bk5rb2pOT2RXNldTWmpaNlo0QUFVY3lwbkhzNmlMd09FeW96c0UzV3R1R1hVT1I2ZGIxbS1CYjNXNVdhbVA5U2ZUWnV3amlISm55RjhpeUs3V0E?oc=5",
+   "source": "Quiver Quantitative",
+   "source_type": "gnews",
+   "published": "2026-12-31T00:08:00Z",
+   "relevance": 2,
+   "why": "Wells Fargo disclosed a $60,000 lobbying expense in a recent federal filing.",
+   "summary_ai": "Wells Fargo disclosed a $60,000 lobbying expense in a recent federal filing.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "wells",
+    "regulatory"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$60,000"
+   ],
+   "also": []
+  },
+  {
+   "id": "4973feb4daad",
+   "title": "Bilt accelerator expires at year-end after activation",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUEQ1TzhMNEpGWWczejJQcFBCa0VxMVB4QnlRRm9Hd196NVp5ZTRCSjAzOUNSd0pNNW5BZmI5aHFnVGx3NUlCaUhfczd1X3pUTjY4QzZrTmVGQkxYcFhtaFJCN2pjckNOaVhwOVZEMFhRQURMVXJsUmxnT2lZcWVjNnFuQ0sybVBsYTc4RzBqSjdKQQ?oc=5",
+   "source": "www.insideflyer.com",
+   "source_type": "gnews",
+   "published": "2026-12-30T19:13:55Z",
+   "relevance": 3,
+   "why": "Activation-based earn boosts with year-end expiry create urgency; test a similar time-limited hook for premium cardholders.",
+   "summary_ai": "Bilt's accelerator, once activated, expires at the end of the year.",
+   "take": "Activation-based earn boosts with year-end expiry create urgency; test a similar time-limited hook for premium cardholders.",
+   "take_kind": "take",
+   "partner": null,
+   "benefit_move": true,
+   "benefit_type": "offer",
+   "low_confidence": null,
+   "sections": [
+    "premium_cards",
+    "wells"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
    "id": "41b3169c8e1f",
    "title": "Wells Fargo: The Turnaround Is Over, The Growth Story Is Just Beginning (Rating Upgrade)",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWEZPNFZyQlNlYm4zbW1ibmEzUmh3SFVnd0ZYSWN3a09XVU5BQnhvVEtzbUZCajBNN3FUaXZaejNBa2RSd0Fla2VJa1JZSm9fMEsxZDd3WmZreEVaRG9Rb1RzdmFqSHZPR0poTzZhd1R1V2Nhc3hEeDczeVIzckY0ZjduWVNGNjZjWThkQXFYNHpZM1lDOWktNGpsYURiUUx2dmh1VzF0OWFpR0xJSFpsS2xHXzZJTmdwNUE?oc=5",
@@ -189,6 +239,29 @@
    "benefit_type": null,
    "low_confidence": null,
    "sections": [],
+   "breaking": false,
+   "data_points": [],
+   "also": []
+  },
+  {
+   "id": "9280eeaa67d0",
+   "title": "‘You're Not Allowed!’: Black Customer Says Wells Fargo Denied Him Access to His Own Money Over One Unusual Bank Rule",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT1JqZDhZMEFFd3Y3X1dDMy0xYXBIN2ZJWUxwaDdNOTJ3NGRzUlU2YUFscDNSc3h2aUJDUzg3WHlyVXpTclpGZDRjam85M0xkMVMyZ3JTal9zUS1MaGJPZTBncXoyYWRBSkk4MjB5ZmFDME5vcjVJV1M4b0hoOUhYOGxwazBsTjRXMEN6RGlScEJVWVhGMkVmLQ?oc=5",
+   "source": "Atlanta Black Star",
+   "source_type": "gnews",
+   "published": "2026-12-29T15:39:21Z",
+   "relevance": 2,
+   "why": "Account-restriction complaints like this create reputational and fair-treatment exposure for consumer banking teams.",
+   "summary_ai": "A Black customer says Wells Fargo blocked his access to his own funds under an unusual bank rule.",
+   "take": "Account-restriction complaints like this create reputational and fair-treatment exposure for consumer banking teams.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "wells"
+   ],
    "breaking": false,
    "data_points": [],
    "also": []
@@ -7137,81 +7210,6 @@
    "data_points": [
     "$165 price target",
     "$185 prior target"
-   ],
-   "also": []
-  },
-  {
-   "id": "63e48d7d678d",
-   "title": "Wells Fargo maintains PulteGroup at Overweight, raises price target to $155 from $145",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX1NUS3FwMGFTNG04WHV0YVZRVHlCQS1zV0RHdXJHdWFIbU5LX3QyZnFfVmRHQ2VRbmlrbWZiQWlvN2tCM1BCcnZpTExFV1NueHh1ZUZPV3ZwVVpoZm9OTWU2MDVUQlA3S2FQWktJaTZXQ3lrVDdMQl9OaUJlTkRxVTNUWHJqVjQwSTJrakJoUXo3MHMwMmRtS1R4eFU2T2JQX0dEQW4zYnA0YUF0cFBfQ0h1WmlkWmVZejZvemJCbWREWkV5RnhqNzcxeUd3aDltY3UzR1VrdUY5VUZI?oc=5",
-   "source": "TradingView",
-   "source_type": "gnews",
-   "published": "2026-12-09T16:40:54Z",
-   "relevance": 1,
-   "why": "Wells Fargo kept an Overweight rating on PulteGroup and raised its price target to $155.",
-   "summary_ai": "Wells Fargo kept an Overweight rating on PulteGroup and raised its price target to $155.",
-   "take": null,
-   "take_kind": null,
-   "partner": null,
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": null,
-   "sections": [],
-   "breaking": false,
-   "data_points": [
-    "$155 price target",
-    "$145 prior target"
-   ],
-   "also": []
-  },
-  {
-   "id": "2e265312cc88",
-   "title": "Wells Fargo Expects Loan Growth to Cool as It Trims Buybacks Amid Rate Volatility",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWExybVQ4eXpsMG5aa0ItXzYyLWV4RFZ2cVBYSGV3ZHFIb193a3MyWWVlalVHbXhLSWRwNWc2TUpOdFNpVmMxLWJkS0ZkSG56WjdfcXlBRDFZSE9Uem1KeWdQN1JvdnA4MEQ5T00yNEJVOUdaUHhXNl9xVFBKaEFMVWtTOE8zT2hJSXVOX0E2eS0tcHIyZ1hPdFlmbk4?oc=5",
-   "source": "Yahoo Finance",
-   "source_type": "gnews",
-   "published": "2026-12-09T15:14:36Z",
-   "relevance": 2,
-   "why": "Wells Fargo expects slower loan growth and is trimming buybacks as interest rates remain volatile.",
-   "summary_ai": "Wells Fargo expects slower loan growth and is trimming buybacks as interest rates remain volatile.",
-   "take": null,
-   "take_kind": null,
-   "partner": null,
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": null,
-   "sections": [
-    "wells"
-   ],
-   "breaking": false,
-   "data_points": [],
-   "also": [
-    {
-     "source": "Nasdaq",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHloS0hpdWFrZXlzZnV3TFI0UE16WENLTFl6UW9hNnZyNkdabGNWXzBxOV9tb0FXZzY3Z05nd2pUSW9WVmljQTNKOTVjWnVFMHNpc0ZfNHZ0Y0RhWXZFWmowQlVVaGp1ME5KTXF5ak8xNFhUalBtaUoteEN1V1hmdVhlOU85RURseFdCMjhmNUhHRWotMm90NUVySkhDWVI0dDZrTWRfR19uMVk?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "498525b5ff0c",
-   "title": "Wells Fargo Preferred On Sale With 7.3% Yield (NYSE:WFC.PR.L)",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0RtNUJRblJqMkppSlpYZnQzX1dSMUtiM2NMUFRMTkNuTDBFV2M0UThfRWNPeHFDVFFka3dKdURGQ2tvMk5RT2Jab2JNVDNkQlhnNlJFM0RPYmdmb1lYYmJxaEpmZllVVVF0WnVFWU1uZGRFYndyYVZzc2xHdnhUR2xSMnRsOHhZbmlCMTBxdUU1c2o1LWhCTQ?oc=5",
-   "source": "Seeking Alpha",
-   "source_type": "gnews",
-   "published": "2026-12-09T15:13:05Z",
-   "relevance": 1,
-   "why": "A Wells Fargo preferred stock is trading with a 7.3% yield.",
-   "summary_ai": "A Wells Fargo preferred stock is trading with a 7.3% yield.",
-   "take": null,
-   "take_kind": null,
-   "partner": null,
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": null,
-   "sections": [],
-   "breaking": false,
-   "data_points": [
-    "7.3% yield"
    ],
    "also": []
   }

@@ -5,6 +5,31 @@
  "vets": [],
  "items": [
   {
+   "id": "22f81a675dd4",
+   "title": "Sotheby’s secures a $90 million loan",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52YjNyTl9qeUQyT0U1aWlhbHdiN0IwLXpWbmFsRG55cjMzVWx3OVd0bGlQV1llZ0dTYTVGZ25JaFBLcm9zWHZaeTEzYVYxaXI3X3YwT3VfUWRTRjA5QXRDV21pSS1ndjJiSjFZY3lOWQ?oc=5",
+   "source": "AMA",
+   "source_type": "gnews",
+   "published": "2026-12-30T17:48:32Z",
+   "relevance": 2,
+   "why": "Sotheby's has secured a $90 million loan, a financing move at the luxury auction house.",
+   "summary_ai": "Sotheby's has secured a $90 million loan, a financing move at the luxury auction house.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "luxury"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$90 million loan"
+   ],
+   "also": []
+  },
+  {
    "id": "d51d7d26c92b",
    "title": "Sotheby’s Has Taken Out a $90 Million Loan on Its Breuer Building Headquarters in New York",
    "url": "https://robbreport.com/lifestyle/news/sothebys-breuer-building-loan-1238936547/",
@@ -26,6 +51,31 @@
    "breaking": false,
    "data_points": [
     "$90 million loan"
+   ],
+   "also": []
+  },
+  {
+   "id": "8cdb20c15d39",
+   "title": "Sotheby’s Borrows $90 Million Against Breuer Building",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnh2YnBrMHYyRHpmSTc2UC1zUlcxVHNnMkE5QWFhVkVKLWFtTUFyT0E1MVQzSWpSZGFQYUNMQkVMZGw0TjNWOHJKaVdpdkZWNjZNbmNha0xBZTROYzlRRGdMb1JtY2F5Z0pFSGFacUlKMko0ZkRKMXNIYVpPR2JLUHZDM3BWeS1EY2YxY2t0SVdiU2M?oc=5",
+   "source": "Artforum",
+   "source_type": "gnews",
+   "published": "2026-12-30T16:37:38Z",
+   "relevance": 2,
+   "why": "Auction houses financing property signals how the high-end art market is funding itself, useful context for affluent asset-backed spending.",
+   "summary_ai": "Sotheby's has taken a $90 million loan secured against its Breuer building property.",
+   "take": "Auction houses financing property signals how the high-end art market is funding itself, useful context for affluent asset-backed spending.",
+   "take_kind": "read",
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": "Single community source",
+   "sections": [
+    "spending_data"
+   ],
+   "breaking": false,
+   "data_points": [
+    "$90 million"
    ],
    "also": []
   },
