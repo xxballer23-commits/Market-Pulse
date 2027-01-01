@@ -23,7 +23,12 @@
    "sections": [],
    "breaking": false,
    "data_points": [],
-   "also": []
+   "also": [
+    {
+     "source": "KMTR",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR3hRNTgwa0tLVnRjY2U3bUF2T2VESDNoNGNtOUN6Q0JISnlmXzk1UDI1azd6anpESW9nZkR0VlBCbG5TM3V1NHIxc2F4YVZaVWo3NmI4RXlrUm5qaEsxVEI1WXlhNXRlLUU5Nml3ZndUWm1DaVE0UEpKYVNEM3lGbHhqdmxfSGY0clZCNmMxTm5BYXBlUlNTYk1acW42c2w5SVlCTndJUk1YRTN0a3BxWXhKRjRVX0xxU2lqa2FNa1o0cGFwMDVGRmlvS2FNUkZPcDBVZnFhdDRuclppSnloSTduOUNzaDFnLTV0dg?oc=5"
+    }
+   ]
   },
   {
    "id": "1223a9b1f2a8",
@@ -78,6 +83,29 @@
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10U19SUW14T3drcHhKMGRrcHhKTUxWOWE1X0N4b1htMFptaVVFUF9taEdOVjdDZ25mdWlFMTMwbGZyazRfZFREdWh3RG1na2tUQzhiZ2IzUFlMcTNTYTBYejJ2SExhX0xfQzJVLW00QmRXZVRIU01vVWtB?oc=5"
     }
    ]
+  },
+  {
+   "id": "26ba76593949",
+   "title": "Gateway names Wells Fargo veteran as chief banking officer",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb1dfMl85ODc3S1dHcnQxVDRYNWpQN05kZlNkN1diWFN4WElBR0prY0FJZDhBUm9IYWJrS2JZRjdib0N5TkZOV1pzUUk0dzZ4UjkteF9IUFpCcWpnN0l6Q1dzc3lKbmpRYU9WX0hLWG5ZN2pNRFdDSjlJWXpXRkVSV3c5TU1KNFlSVjQtQTdDalBuWkFUXzVRU3hB?oc=5",
+   "source": "American Banker",
+   "source_type": "gnews",
+   "published": "2026-12-31T20:00:00Z",
+   "relevance": 2,
+   "why": "Gateway has hired a longtime Wells Fargo executive as its chief banking officer.",
+   "summary_ai": "Gateway has hired a longtime Wells Fargo executive as its chief banking officer.",
+   "take": null,
+   "take_kind": null,
+   "partner": null,
+   "benefit_move": false,
+   "benefit_type": null,
+   "low_confidence": null,
+   "sections": [
+    "wells"
+   ],
+   "breaking": false,
+   "data_points": [],
+   "also": []
   },
   {
    "id": "08c5575b1c83",
@@ -7175,33 +7203,6 @@
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUDFVazdXd0k5X0gyeUpNRmhnYzVhbHdCcFhWWllrZl9PZUYzaXh5Yy10N2hHMWJYTkd3SzZlX0VhRnozX1ZWZDBFV0dLbWFWU3U3R0RQZ051d2ZVSncwMUxSeUltUl9WLU5rOHRTdXpkVVBCQ0h4cmh2bllSblpONWxKc3hWTnI5VWVzWUhqblA3TmFwYnR0NV9FUllFb1BRdVJsZ1hZWEZ4eThoT2Vwa2VDdEpHMjYyLTZWVFEzSQ?oc=5"
     }
    ]
-  },
-  {
-   "id": "db526273ac60",
-   "title": "Wells Fargo Autograph Journey Card – Premier & Private Bank Versions (100k Bonus, Additional Benefits)",
-   "url": "https://www.doctorofcredit.com/wells-fargo-autograph-journey-card-premier-private-bank-versions-100k-bonus-additional-benefits/",
-   "source": "Doctor of Credit",
-   "source_type": "rss",
-   "published": "2026-12-09T22:15:26Z",
-   "relevance": 4,
-   "why": "Wells is pushing a tier-targeted premium upgrade; benchmark its bonus and Global Entry credit against Amex and Chase offers.",
-   "summary_ai": "Wells Fargo upgraded the Autograph Journey card for Premier and Private clients with a 100k bonus, Visa Infinite perks and a $120 Global Entry credit.",
-   "take": "Wells is pushing a tier-targeted premium upgrade; benchmark its bonus and Global Entry credit against Amex and Chase offers.",
-   "take_kind": "take",
-   "partner": "Visa",
-   "benefit_move": true,
-   "benefit_type": "credit",
-   "low_confidence": "Tier-targeted eligibility, community source",
-   "sections": [
-    "wells",
-    "premium_cards"
-   ],
-   "breaking": false,
-   "data_points": [
-    "100k signup bonus",
-    "$120 Global Entry credit"
-   ],
-   "also": []
   }
  ]
 }
