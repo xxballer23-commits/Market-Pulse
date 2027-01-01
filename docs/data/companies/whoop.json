@@ -1,30 +1,34 @@
 {
- "name": "Whoop",
+ "name": "WHOOP",
  "slug": "whoop",
  "watch": null,
  "vets": [],
  "items": [
   {
-   "id": "1643236f5231",
-   "title": "Whoop Preps AI Features to Flag Potential Illness and Call Doctors",
-   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/whoop-preps-ai-features-to-flag-potential-illness-and-call-doctors/",
-   "source": "PYMNTS",
+   "id": "24adfb414ba8",
+   "title": "Chase Sapphire Reserve: Whoop $69 off $69",
+   "url": "https://www.doctorofcredit.com/chase-sapphire-reserve-partners-with-whoop-wellness-for-free-one-year-subscription-359-statement-credit/",
+   "source": "Doctor of Credit",
    "source_type": "rss",
-   "published": "2026-12-18T15:42:48Z",
-   "relevance": 2,
-   "why": "Whoop plans AI features that flag possible illness, offer health coaching and contact doctors.",
-   "summary_ai": "Whoop plans AI features that flag possible illness, offer health coaching and contact doctors.",
-   "take": null,
-   "take_kind": null,
-   "partner": null,
-   "benefit_move": false,
-   "benefit_type": null,
-   "low_confidence": null,
+   "published": "2027-01-01T16:00:38Z",
+   "relevance": 4,
+   "why": "Card-linked wellness offers like this one are a template for premium-card partner deals with health and performance brands.",
+   "summary_ai": "Sapphire Reserve holders can activate a Chase Offer for cash back on a WHOOP Life membership purchase.",
+   "take": "Card-linked wellness offers like this one are a template for premium-card partner deals with health and performance brands.",
+   "take_kind": "take",
+   "partner": "WHOOP",
+   "benefit_move": true,
+   "benefit_type": "offer",
+   "low_confidence": "Targeted offer, eligibility unknown",
    "sections": [
+    "premium_cards",
     "partnerships"
    ],
    "breaking": false,
-   "data_points": [],
+   "data_points": [
+    "$359 minimum spend",
+    "One-year WHOOP membership"
+   ],
    "also": []
   }
  ]
