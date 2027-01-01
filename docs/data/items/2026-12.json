@@ -33,6 +33,41 @@
   "enrich_v": 3
  },
  {
+  "id": "8bb6d095a221",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRTROeWRUaDgwdUxTT2VORXlOSy1QNE1xdkRXUVBGOWpya3FHRXpUdjFRcVVjcnF2RkI1ekp0SWtTLUU1MGswbDA1Mkw5Z3JEbDQ1UVdWYnV0YjFJQmxpeVZKcE5PX3pjLXRlTmlpMFBlV05vQmlEMlAwQndXSC0tUktDYXZaY3VqVnlmTDRPLXdtOHM?oc=5",
+  "title": "Chicago’s 5 biggest restaurant closures of 2026 reflect industry struggles",
+  "source": "Crain's Chicago Business",
+  "via": "Google News: New York restaurant opening chef",
+  "source_type": "gnews",
+  "published": "2026-12-31T23:38:57Z",
+  "fetched": "2027-01-01T22:51:20Z",
+  "summary": "",
+  "hint": "nyc_dining",
+  "also": [],
+  "enriched": true,
+  "sections": [
+   "luxury"
+  ],
+  "subcategory": "dining",
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "Crain's ranks Chicago's five biggest restaurant closures of 2026 and ties them to wider industry pressures.",
+  "take_kind": null,
+  "take": null,
+  "why": "Crain's ranks Chicago's five biggest restaurant closures of 2026 and ties them to wider industry pressures.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "5 closures in 2026"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
   "id": "841f545cfbb5",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd2NkVnFrV0tnSG9jaTYyd04wWlFKWnpab2hacmRjNTlVUnJ0ZXJTOVZXS2N0WEczMUdBd3ItY09mM2xsa0xrSEwyd0RfRHAycHI2cC16YW52aFByWFRJQTFmYTM3VV9zQ1JDNXZBbWZ0aUNqeVhTdWl1ZUVmMG03a3NscGFrUnNpYlQ1dnZGSF9saHJnT3g1dFJKYm1QWE40WmcxNTBFM0M?oc=5",
   "title": "Meta, Google, TikTok Lose Bid to Block California’s Child Social-Media Law",
@@ -58,6 +93,37 @@
   "take_kind": null,
   "take": null,
   "why": "Meta, Google and TikTok failed to block California's child social-media law in court.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "de3c2767255c",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44OXQxOTc3SFVPb1V3U2toam9WMU5sU1NVaGJyZXhxSWdFZTJwMEluTHFGRC00Slh4dUhheDZ1ZnhtbUlhcngyb28wVEs4MWJHQW00NUZMWEwzc3RELWtzbkpYWnVIZVkxODJzNHdrT1c2cDlCVGlNTGx1M1VLdw?oc=5",
+  "title": "Opinion | Trump Plays With Fire on Taiwan",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-12-31T23:34:00Z",
+  "fetched": "2027-01-01T22:51:21Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "An opinion column argues the Trump administration is taking dangerous risks in its approach to Taiwan.",
+  "take_kind": null,
+  "take": null,
+  "why": "An opinion column argues the Trump administration is taking dangerous risks in its approach to Taiwan.",
   "partner": null,
   "benefit_move": false,
   "benefit_type": null,
@@ -105,6 +171,37 @@
   "enrich_v": 3,
   "story": "d9e5972208ed",
   "story_size": 2
+ },
+ {
+  "id": "cfe4a48b4f00",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2duRDlidlVCQjhoTzhUc2E3Sk1ZX0V2ZHI5aUdFc1Z2ZUhfUlZkclNIdm83bjlrUkFCc3VWbXFjZ1hzNkdfd2tUR0M0RlZIN0VXc0NIWVVndTdpREdZYXRYbjhDMkxpbV90a01ocWkxMnZWY0EzNU9mRFF2ZG1tS0Z0V2I4M2M?oc=5",
+  "title": "Opinion | Why Colombia Sees Cuba Clearly",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-12-31T23:32:00Z",
+  "fetched": "2027-01-01T22:51:21Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "An opinion column examines how Colombia views Cuba.",
+  "take_kind": null,
+  "take": null,
+  "why": "An opinion column examines how Colombia views Cuba.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "0556bf78f46f",
@@ -313,6 +410,42 @@
   "enrich_v": 3
  },
  {
+  "id": "68156e44c4fa",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU9GTV9vM0syQnF2ek5IUU50MHpfNFpYU2V0c3hjR1ljNVRwemNtaGg0X0Y0VWxuY2pkbF9MaGZEX3FyZXh0S0lFRmtpQkNBUVNKQmVKWnMyX2puSGRXTVI2d3lWaWktckdOUi1XVXVqNmlBWHlHRHRfOUZpcHNxcmhXZWJSNGlnR3JWZUZqS2FWSG9kd3RUTjNMaEdnenByN1VOTUVwdjBkRFp4dWhXRzZ3?oc=5",
+  "title": "Planet Fitness has a $1 offer with a $59 catch",
+  "source": "TheStreet",
+  "via": "Google News: \"credit card\" (Amex OR \"American Express\") (Platinum OR Cent",
+  "source_type": "gnews",
+  "published": "2026-12-31T23:03:00Z",
+  "fetched": "2027-01-01T22:51:19Z",
+  "summary": "",
+  "hint": "premium_cards",
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [
+   "Planet Fitness"
+  ],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "TheStreet reports a $1 Planet Fitness promotion that comes with a $59 catch attached.",
+  "take_kind": null,
+  "take": null,
+  "why": "TheStreet reports a $1 Planet Fitness promotion that comes with a $59 catch attached.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "$1 offer",
+   "$59 catch"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
   "id": "b82816c7a293",
   "url": "https://robbreport.com/lifestyle/news/moguls-wealth-changes-1238938372/",
   "title": "The Moguls Who Saw Their Wealth Soar or Collapse in 2026",
@@ -369,6 +502,41 @@
   "take_kind": null,
   "take": null,
   "why": "The Chief Justice called for mutual respect between the political branches and the courts.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "5e1515313795",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObVktZFF1eXRHcXVDNDdzMUdFOHVqVWlhekhGQkwzNFptMHRZNHNHVmJZRUhNdkRIY09kV29Jd1prb00welNCakdHeW42S1dCeFVnR2s3N1l4OUUzV1Q3Q3BENXVDN0N0RGE0b09od3JBY2F4UF81UlMzYTRBTVFQMXlHRzNPRTlWZjN6Wmg5QlFIWC1MV1IwZEtHcw?oc=5",
+  "title": "Bucket List Review: Japan Airlines A350-1000 First Class JFK-HND",
+  "source": "Upgraded Points",
+  "via": "Google News: Bilt card OR \"Bilt Rewards\"",
+  "source_type": "gnews",
+  "published": "2026-12-31T22:57:27Z",
+  "fetched": "2027-01-01T22:51:19Z",
+  "summary": "",
+  "hint": "premium_cards",
+  "also": [],
+  "enriched": true,
+  "sections": [
+   "luxury"
+  ],
+  "subcategory": "travel",
+  "companies": [
+   "Japan Airlines"
+  ],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "A reviewer documents a first-class flight on Japan Airlines' A350-1000 from New York JFK to Tokyo Haneda.",
+  "take_kind": null,
+  "take": null,
+  "why": "A reviewer documents a first-class flight on Japan Airlines' A350-1000 from New York JFK to Tokyo Haneda.",
   "partner": null,
   "benefit_move": false,
   "benefit_type": null,
@@ -744,8 +912,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "a016e9e84a5e",
@@ -806,6 +974,37 @@
   "take_kind": null,
   "take": null,
   "why": "An appellate court voted to uphold David Ware's sentence for the shooting of Tulsa police officers.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "c3125e8d7c09",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcW82aHBCUnhGT250X3FaeUpmeWNlTVkxeXphQ213SXVtNkp6ZUdueVlmWXI2UEVIYXptWDVsODg3aGdnRDJvcVdDMkNhSlhyX1JreWhYRWs0UFFBU295QWprdkI1bTlhNXJuVDlSRXNQS0ZTbXZ4ZEN0SjdCOC0zUm1Vajl0VFRhcWxZNE0zVnR3dF9nbnExMTVHY1EyMExVTGkxeWdxU1JmWG5MV2s4cWVXN2hQbGYx?oc=5",
+  "title": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-12-31T22:04:00Z",
+  "fetched": "2027-01-01T22:51:21Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "WSJ reports that markets closed a turbulent year with a fresh wave of uncertainty.",
+  "take_kind": null,
+  "take": null,
+  "why": "WSJ reports that markets closed a turbulent year with a fresh wave of uncertainty.",
   "partner": null,
   "benefit_move": false,
   "benefit_type": null,
@@ -994,7 +1193,12 @@
   "fetched": "2027-01-01T01:57:17Z",
   "summary": "",
   "hint": "luxury",
-  "also": [],
+  "also": [
+   {
+    "source": "The Standard (HK)",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTExyeVdaNEo0VXQ2a1dDandELUZvZGlIb0lESVc1c0hKME8zcGFIMm85Y3FMT09GanFULVZsd3c2ZzFKTkI4bXhId0ZLTENuWjBsWlgwcmZ6MEhTR3pDczlMck5VM0pjWmtWX040NjFoZUhRU3lra21DUEtzRnNlTW5sLXlEZDNvMWd1blNOXzFjbi1VUzRBdEhjZ0hsOGYtd0JBdHpscVlZSnA0eDQ3U2pyb0RFelhycnVGV29KNnRuaXBsbjNIRDdrcw?oc=5"
+   }
+  ],
   "enriched": true,
   "sections": [
    "luxury"
@@ -1362,8 +1566,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "1223a9b1f2a8",
@@ -1869,6 +2073,39 @@
   "take_kind": null,
   "take": null,
   "why": "American Express Travel is promoting the Fairmont Chicago Millennium Park hotel within its Hotel Collection.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "73265c4cae4d",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTzBKTDcyaDFZVkoxWk1MVS1UZDVCTmxmbkZsR2drdzJoV29lRHBxaGpKNldHRDVzWGxhYkRKZ0x3R2g0THhCN2dXR2l4dVRWNGVpR0xVVHJPN0hKdWhIS3BIOC03SGlXT3hMVkhtLXVvWUZhdTdidmdUTjVHNldhWmhJaWt3dWQ1Rmo2Ul81M1c5VkdUYTJScUpidHZkOXZrY3B5bm9JRnYtNGVGaHExV3BUS1Y?oc=5",
+  "title": "State Farm Agrees to Reexamine LA Wildfire Claims in Settlement",
+  "source": "Bloomberg",
+  "via": "Google News: site:bloomberg.com luxury OR \"credit card\"",
+  "source_type": "gnews",
+  "published": "2026-12-31T20:08:15Z",
+  "fetched": "2027-01-01T22:51:21Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [
+   "State Farm"
+  ],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "State Farm has agreed to re-review certain Los Angeles wildfire insurance claims as part of a settlement.",
+  "take_kind": null,
+  "take": null,
+  "why": "State Farm has agreed to re-review certain Los Angeles wildfire insurance claims as part of a settlement.",
   "partner": null,
   "benefit_move": false,
   "benefit_type": null,
@@ -2716,6 +2953,68 @@
   "story_size": 2
  },
  {
+  "id": "536df6ef129b",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzZTZiYkhhYmp6NFM2bFlBdVhDTXVrVFJxVXJKNUJ6NmlRZ1BhNXlrMVplUkpkNkFvTFZha1ZrNzNjQU15SGU4WVAySU9zYkt5ZE93RnZNMTF6bkRncGxsalV4RTVKWkVyWnBCSjZ4YkIwYzg3?oc=5",
+  "title": "Opinion | What to Watch Out for in 2027",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-12-31T18:34:00Z",
+  "fetched": "2027-01-01T22:51:21Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "An opinion column previews the risks and issues worth watching in 2027.",
+  "take_kind": null,
+  "take": null,
+  "why": "An opinion column previews the risks and issues worth watching in 2027.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "ae80f3749157",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeG1JN09lZkJZNnliZzc1S0NxaUxjTW5oWkUxa1BiUFFSRFJudENDTmp1enRZMmVfU2JSR1p3LXUxWkhWTTNhNnJ5Tm1sSWpOX0Vmd0ZsbDZBQXFkd3pjb0o0ZmZCNVlHMk9oWjByRjdCWlFlVDhTeU9IaExkQVM1QlhMYkN4SHlMVWFlYTdWSQ?oc=5",
+  "title": "Opinion | How Jihadists Understand the Quran",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-12-31T18:34:00Z",
+  "fetched": "2027-01-01T22:51:21Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "An opinion column looks at how jihadist movements interpret the Quran.",
+  "take_kind": null,
+  "take": null,
+  "why": "An opinion column looks at how jihadist movements interpret the Quran.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
   "id": "725cdfe834f6",
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNllsSW9kSGJaNkxrRkpqNGpwYnc0X2ltUVc1SXRxWFpJdmdGbU1MYXk2S3pRWHVlcUYzWmJJakdLY2wwSzdkZ0RoUnRUUEo3VzdTeGYxSHhYVmwyVXlKWlBaZmhzREZpak43NmdQZzNwQmduYUd2SVU1Z1V4QXdvNkRiaEdwclNLOWxuM2NfMGRsZHM?oc=5",
   "title": "Getty Images Expects to Emerge From Bankruptcy Soon",
@@ -2772,6 +3071,37 @@
   "take_kind": null,
   "take": null,
   "why": "Haute Living recaps the cocktail bars that opened during 2026.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "b8b1fb803159",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHSXB4THdRaUdkMWh0MFpDLWpoWHU5bjkycThZaUpjTjVpeXotX2NKVDY0ZldzcU9SdHR0Q2xlMFo3aDhVOHI2VHJNSnhOS2hCU1RXaXRya2l6RXo0T2toaEtPWDgwLUItSnptY3hOdl9zUWFXc3FaeGtqOEk0Mlk?oc=5",
+  "title": "18 Books We Read This Week",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-12-31T18:24:00Z",
+  "fetched": "2027-01-01T22:51:21Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "A WSJ weekly roundup lists the books its staff read during the week.",
+  "take_kind": null,
+  "take": null,
+  "why": "A WSJ weekly roundup lists the books its staff read during the week.",
   "partner": null,
   "benefit_move": false,
   "benefit_type": null,
@@ -3064,6 +3394,37 @@
    "kind": "other",
    "booking": null
   },
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "20467aeebb87",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWmNWS2xkN0FCb3NCWUhpNHF6amdRSmRqT1B0b2tRY1d2WnppbDZMRjRKSGRpdUNlelQwUnhJY3F4MU5mQW5mVmhrWUc3V3k0ZEpsYVNITzV4bnktZGZBTlJOQWNpQ1RDOUdPamtRM3pKYVNYT2xqdnFUbTFYTVVYV1JockJYTTc2WXdZ?oc=5",
+  "title": "Opinion | Cubans Volunteer to Handle the Nation-Building",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-12-31T18:02:00Z",
+  "fetched": "2027-01-01T22:51:21Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "An opinion column looks at Cubans who are volunteering to lead rebuilding efforts.",
+  "take_kind": null,
+  "take": null,
+  "why": "An opinion column looks at Cubans who are volunteering to lead rebuilding efforts.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3
@@ -3374,6 +3735,43 @@
    "€115 average nightly rate at Accor",
    "€180 average nightly rate at Marriott"
   ],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "e29e684f2c82",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Xd3I4VHM4X19vZ2dsY253Q1Bad2dFR3E1VnF6cnN4Unc3SkkzVXZRLVBhMUxFWHFGZk1vZjVpU2t2VHJMSzlyYVpmRjh0QVg1S1k0RnZsOXhBOFVqTTNBcHlkWXRRdldoR005Q0t2NFM1OXVMaFZUWTlTNGdfZw?oc=5",
+  "title": "Hotel groups 2026: Marriott, Hilton and Accor compared",
+  "source": "La Revue des Hôtels",
+  "via": "Google News: luxury hotel opening 2026 OR 2027",
+  "source_type": "gnews",
+  "published": "2026-12-31T17:53:07Z",
+  "fetched": "2027-01-01T22:51:20Z",
+  "summary": "",
+  "hint": "luxury",
+  "also": [],
+  "enriched": true,
+  "sections": [
+   "luxury"
+  ],
+  "subcategory": "travel",
+  "companies": [
+   "Marriott",
+   "Hilton",
+   "Accor"
+  ],
+  "relevance": 3,
+  "breaking": false,
+  "summary_ai": "A comparison of Marriott, Hilton and Accor covering how the three hotel groups are positioned heading into 2026.",
+  "take_kind": null,
+  "take": null,
+  "why": "A comparison of Marriott, Hilton and Accor covering how the three hotel groups are positioned heading into 2026.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
   "low_confidence": null,
   "enrich_v": 3
  },
@@ -4144,7 +4542,12 @@
   "fetched": "2026-12-31T17:58:28Z",
   "summary": "",
   "hint": "wells",
-  "also": [],
+  "also": [
+   {
+    "source": "Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdms1a295ZnhNU1MwYWh3NXdpSVJHUWE5dUpUSE1aWE5CRklrNXo3bHFDamlCUm0xanNGdVVtdTRDTEE2OHhIaGNlWkUyMlZNeFcwMkVxcWlaMG5yRjFkWllVbXFJQXBaNjI2QWVmV3JTcVVNY1ZndC1aWWxmVGxBclBnVUhtazZRVFpjSXZWNEJuUQ?oc=5"
+   }
+  ],
   "enriched": true,
   "sections": [
    "wells"
@@ -4374,6 +4777,39 @@
    "2027 SkyMiles changes"
   ],
   "low_confidence": "Unconfirmed blog report on 2027 changes",
+  "enrich_v": 3
+ },
+ {
+  "id": "653f8d253dd7",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVW5KdUhzS1YzaDZmMjVWTEVoNTNnenpSLW0zTm1zOTlPVE9jTXNpeW83NFFucTc4M3Y2aXA1MllvN2FkYjdFS1FBaTVhWWJwNmJvNWVkLTRRTlpkUHdBbC1rNWFmR0ZGTXJCaW9RaFV6QlFhWjJ6Vkc4YkZMc1JZa0F3RzRSSDVZQ0MzeFota2FhejV2T29EQlRFV3hwVGF0N0tHM3lsRE5lQQ?oc=5",
+  "title": "Peloton Used to Mock the Gym. Now It’s Central to the Company’s Revival.",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-12-31T16:19:00Z",
+  "fetched": "2027-01-01T22:51:21Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [
+   "Peloton"
+  ],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "Peloton's live classes and subscription model are being presented as central to the fitness company's turnaround.",
+  "take_kind": null,
+  "take": null,
+  "why": "Peloton's live classes and subscription model are being presented as central to the fitness company's turnaround.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
   "enrich_v": 3
  },
  {
@@ -5233,6 +5669,37 @@
   "enrich_v": 3
  },
  {
+  "id": "2aa09721d4f1",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSVVOdjluVUVZQ3FOTXZWRnRmQmVDX3VTamJncEVtUnlTNW04S2RXZ3Z5TDAtUm9YQW1wa1BZRmJUX05DRXlZRXdxYWNjZzdaVUM4cUd0eEtpVzZleHVjSUl2NE9ycF81T1BFaDBJcE8xRFVHeS1DWFh1Q1JPcmVDUkNNV0NZZnlRVWIzVWltZE4?oc=5",
+  "title": "The Bill Belichick NFL Coaching Debate Gets a Noisy Revival",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-12-31T15:20:41Z",
+  "fetched": "2027-01-01T22:51:21Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "Renewed debate over whether Bill Belichick should coach in the NFL again.",
+  "take_kind": null,
+  "take": null,
+  "why": "Renewed debate over whether Bill Belichick should coach in the NFL again.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
   "id": "1394ef7c31c1",
   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORUdjeVZyU0toVDV2Zkw5VjFHNjJwX09rVXVVYXdKM0h3dE9UUFphTHNwci1YM2kyUWF0WXFlZHAzY1N2REQ5T0JTZGJ4aWJ1NWZVTEU0MHZOQUc0U2Q0ZXp6WC1uZk1LMXFEX3EyTUdZUU1wRHgzYnFITDQwRjVVcmVQUjRvWjI5bkJrdE9NQkFYcGt2b0EtcWtjMmRPWWNINjJJRDV0dU4zemFHU1JyRjM5bEFvT3VxalZsQS1Dcmk0V2pMUVVHOGkzaEN1X2gtWXdRVkRXMHJWdUpvTXpTTFFrMDZLSWlTWEE?oc=5",
   "title": "‘The Emperor Incognito’ and ‘A Federal History of the Habsburg Empire, 1815-1918’: The First European Federation",
@@ -5800,6 +6267,37 @@
   "take_kind": null,
   "take": null,
   "why": "Wells Fargo shares slipped in premarket trading on the final session of 2026.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "1ab6ad2a58a5",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YVGNucEJMS3QxSTRaNURWaWZRdndkWnFKTlJyd1BNcWtPdFpGdEJwSDFWNTRhdkpOQ3FJWXR6SmVncVk0MlhPbVV3OXFwaHVtU1NQYmNHT0E1Q0h2MWM1bkVORXI4M09Scm5XYTIwXzRkcHNXVmlYZU5Vdw?oc=5",
+  "title": "10 Best Italian Spots Guy Fieri Visited On Diners, Drive-Ins And Dives",
+  "source": "The Takeout",
+  "via": "Google News: New York restaurant opening chef",
+  "source_type": "gnews",
+  "published": "2026-12-31T14:40:00Z",
+  "fetched": "2027-01-01T22:51:20Z",
+  "summary": "",
+  "hint": "nyc_dining",
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "A roundup of Italian restaurants that Guy Fieri visited on his Diners, Drive-Ins and Dives show.",
+  "take_kind": null,
+  "take": null,
+  "why": "A roundup of Italian restaurants that Guy Fieri visited on his Diners, Drive-Ins and Dives show.",
   "partner": null,
   "benefit_move": false,
   "benefit_type": null,
@@ -6614,6 +7112,43 @@
   "enrich_v": 3
  },
  {
+  "id": "dd242c52d379",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSV9aR1B2dGpvbms2WEhZZkpCR0JyZ0xFNXJsODNjcnJvMkdYQi0wdWxhRWJlSi1ocnBab1ZwTVZPSWlUU0VFUy1mUjlCY1BiQUc4czljRXVUcTlaOXhua1FnekNXY1ZSczkyOXBIN08xMmk5emNGaG9OaHY4b1JtY1VLZml2M01kMlZrYjlaUEIwdGtYTW9NSVpGbmQ0d2ZHdnpuTE1yS05BdndCU21BZjFvYw?oc=5",
+  "title": "Discover to Pay $200M Credit Card Product Settlement",
+  "source": "Top Class Actions",
+  "via": "Google News: CFPB credit card OR \"Credit Card Competition Act\" OR interch",
+  "source_type": "gnews",
+  "published": "2026-12-31T13:55:39Z",
+  "fetched": "2027-01-01T22:51:20Z",
+  "summary": "",
+  "hint": "regulatory",
+  "also": [],
+  "enriched": true,
+  "sections": [
+   "regulatory"
+  ],
+  "subcategory": null,
+  "companies": [
+   "Discover"
+  ],
+  "relevance": 3,
+  "breaking": false,
+  "summary_ai": "Discover has agreed to pay $200 million to settle claims tied to one of its credit card products.",
+  "take_kind": "take",
+  "take": "Expect heavier scrutiny of card product claims, so vet benefit marketing and disclosures closely before co-brand launches.",
+  "why": "Expect heavier scrutiny of card product claims, so vet benefit marketing and disclosures closely before co-brand launches.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "$200M settlement"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
   "id": "f8f91c6bc11a",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSkVOQVFqRHVDUUNZRjRvQ3NRWEYyS08zaVBDYmhXeWNwY3NYWHdCZHpoU2M2M0dRZ0JRWVlUNkc2a0J0b2JRWkNVY1ZQN2wwSzZEZ0hxTUhwV3R3UUIxcUxyZVM4SW51bFBqeHQtR3UtbTV3cDRkb3dnU1ZkZHQzRXg3X1h0OEpnS1d3bWM3SQ?oc=5",
   "title": "Three Trends That Defined Tech in 2026",
@@ -6817,8 +7352,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "b93c151ab2e8",
@@ -6876,6 +7411,37 @@
   "take_kind": null,
   "take": null,
   "why": "The Federal Reserve has flagged cyberattacks as a major risk to US economic stability.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "87a860515460",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSkxKaVJWX0JfLTJKNFFUc1AyUVpPQl9VdDRxVUQ3a3pLVy1QZnVXUnhxeHBUdDZLblNYZkFlenk4aFFaQ0FfQnRCR3Izc0dKOWQyMXFpelhERml6amoySFFoeTQ5VGRhM2l4aUxkaElCMmFEVEVkWktySnJzdkpoS1o2ZzQ5N1lQbmxwNWl0NWczRGFuSEg2d1VMMzJJMHZCelRTSVZXVEZjVG1VN25lWjlaYXI2OFloa3p4Xw?oc=5",
+  "title": "Glasgow Restaurant Power Rankings: The 26 places everyone was talking about in 2026",
+  "source": "ScottishNews.com",
+  "via": "Google News: New York restaurant opening chef",
+  "source_type": "gnews",
+  "published": "2026-12-31T13:30:34Z",
+  "fetched": "2027-01-01T22:51:20Z",
+  "summary": "",
+  "hint": "nyc_dining",
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "A ranking of Glasgow restaurants, published as a 2026 year-in-review list.",
+  "take_kind": null,
+  "take": null,
+  "why": "A ranking of Glasgow restaurants, published as a 2026 year-in-review list.",
   "partner": null,
   "benefit_move": false,
   "benefit_type": null,
@@ -7561,6 +8127,37 @@
   "enrich_v": 3
  },
  {
+  "id": "71278d45aba3",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ2RuUFBCVV9RckRTVC1LU0RTTDBTYWFLMmVTLV9ScEo4NV9iU2t4SERzNFFxZFVoUG56akkzTGVnRUpMdUM2UXhqV1lmVkQ1b2Z1M0h5TzllV2hDUVV5dTI0RXZ2Zld3dEZLLTA4R2w5eko1c0Y4Vldtc3VDc3FxQm8wQ3hFTFhGdGJNdWdselhHTzNxV3JsMWNn?oc=5",
+  "title": "The Undersized Quarterback Who Led Utah to Its First Ever CFP Win",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-12-31T12:39:00Z",
+  "fetched": "2027-01-01T22:51:21Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "Profile of an undersized quarterback who led Utah to its first College Football Playoff win.",
+  "take_kind": null,
+  "take": null,
+  "why": "Profile of an undersized quarterback who led Utah to its first College Football Playoff win.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
   "id": "1dfa20a4a7f5",
   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiRHFtRDAySnRLNlk5Z0hJenpfbm9GX0Z6LXp1QUlMaXpIOFJBU19mN0JiemJpWXB0RWhRRWtKSGgtd3RXOGdOazdUM3U4aTRvV0k2cWtZNVU1bkVOaDJWV194akhHU1lXUzlIUEtBLXM?oc=5",
   "title": "The 2026 #KeepClimbing and #KeepDescending Awards: Delta’s Best and Worst Moves of the Year",
@@ -7765,6 +8362,41 @@
   "enrich_v": 3
  },
  {
+  "id": "9a746f6e2625",
+  "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOYXh6MEpYaFFXc0NlYnh6RlFKOE15aF8yVHhQNTJBb0JCak5GVWlTaDUyTTJ1aDRFVVpjZm5ESU5QWmI5dHJrblg2TG5vMVZBVVdIb1ZkWjI3cndqYklEWm9hOF9yQWh2U1Y1ZFlNblIySU5pczllWENQZ0hER1FCNUF1ejg3dll5a3JsaVVXdjNTcENtUThDZXRlOXoxaWRMaFFaeXJMbXFJQjVYQV9LWElRVFJIRUpfX3pZV3hnOVBRSk5DanVfLVgtQUxNeDNrWkVDc19pSzR2MmRyd2FEWS1aVnpUUUEwN3d0TmstNGpPaEVMOUk4eEVBZEM0ZFRVWVJxdzNQLWd1X3h5aVpIdlNINUl2eS02LVBXTTByNWtxTldUOEFLT3lWUFFYMUE?oc=5",
+  "title": "CFPB Issues RFI Seeking Information On The Impact Of The CARD Act Regulations On Small Entities And On The Consumer Credit Card Market",
+  "source": "Legal 500",
+  "via": "Google News: CFPB credit card OR \"Credit Card Competition Act\" OR interch",
+  "source_type": "gnews",
+  "published": "2026-12-31T12:14:12Z",
+  "fetched": "2027-01-01T22:51:20Z",
+  "summary": "",
+  "hint": "regulatory",
+  "also": [],
+  "enriched": true,
+  "sections": [
+   "regulatory"
+  ],
+  "subcategory": null,
+  "companies": [
+   "CFPB"
+  ],
+  "relevance": 4,
+  "breaking": false,
+  "summary_ai": "The CFPB has requested public input on how CARD Act rules affect small card issuers and the consumer credit card market.",
+  "take_kind": "take",
+  "take": "Use the comment window to flag how fee and disclosure rules could reshape premium card and co-brand economics.",
+  "why": "Use the comment window to flag how fee and disclosure rules could reshape premium card and co-brand economics.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
   "id": "a856954211bf",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WRnVyQXJQVnpaTDVRSm91Q3hBMmh6NDJkOWxPTTRYZGFlVHhSRFhGQW1UeG96eW9yeXJtNW53Zk1Nemx2eGU5UkloaF9ZY3N0RURz?oc=5",
   "title": "Finance - Banking",
@@ -7830,8 +8462,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "0590a9db3c79",
@@ -7898,6 +8530,72 @@
   "take_kind": "read",
   "take": "Executive conduct can hit partner brands' reputations, so factor leadership risk into co-brand deals.",
   "why": "Executive conduct can hit partner brands' reputations, so factor leadership risk into co-brand deals.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "5bb70f37b591",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FTER2V01MZ2cwSWwwRE9ORjRCT0F0dER4LUhaVGJDMUlGUUNwb1FUX0ZxQXk4T1Vyd2R6V0JDb25NbnZkMlZIcm0zOUhtZC1FRWQ0M3RzbnRXUzhTU1VZYTMtczk3Smk3bm1VTQ?oc=5",
+  "title": "7 Midwest Restaurant Chains That Went From Hundreds of Locations to Almost None",
+  "source": "Eat This Not That",
+  "via": "Google News: New York restaurant opening chef",
+  "source_type": "gnews",
+  "published": "2026-12-31T12:03:03Z",
+  "fetched": "2027-01-01T22:51:20Z",
+  "summary": "",
+  "hint": "nyc_dining",
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "A list of Midwest restaurant chains that shrank from hundreds of locations to almost none.",
+  "take_kind": null,
+  "take": null,
+  "why": "A list of Midwest restaurant chains that shrank from hundreds of locations to almost none.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "491bf09e1a02",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRUZxWnpSV1dxQkx5VnB3a1RPdmliVzFPR2paN1VMd245OHJSQ0NfdW05VU1QZEVvemI2bHJkN24tSm44cTZsbm1pZ0tEZmt5ZVFyRGpYdnBMWGVNbHRJSVBGRzlBMHZpcHNhcGhWQ1FqV2hhaXhYN3EyamZIZVVNNGZudzJkYmFlR2g1cnJ6am1DVUpCY2FMNGhHYTVSX1Z0ajBpazZaN0JvYlVrbC1rSm01aw?oc=5",
+  "title": "European luxury remains under pressure, with Kering continuing to fall in Paris",
+  "source": "Il Sole 24 ORE",
+  "via": "Google News: luxury spending affluent consumers",
+  "source_type": "gnews",
+  "published": "2026-12-31T12:01:00Z",
+  "fetched": "2027-01-01T22:51:20Z",
+  "summary": "",
+  "hint": "luxury",
+  "also": [],
+  "enriched": true,
+  "sections": [
+   "luxury"
+  ],
+  "subcategory": "goods_retail",
+  "companies": [
+   "Kering"
+  ],
+  "relevance": 3,
+  "breaking": false,
+  "summary_ai": "European luxury names, including Kering, continue to slide in Paris trading, signaling ongoing pressure on the sector.",
+  "take_kind": "read",
+  "take": "Softer European luxury demand may temper affluent spend trends and the value of luxury retail benefits on premium cards.",
+  "why": "Softer European luxury demand may temper affluent spend trends and the value of luxury retail benefits on premium cards.",
   "partner": null,
   "benefit_move": false,
   "benefit_type": null,
@@ -8208,8 +8906,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "bb375b488946",
@@ -8281,6 +8979,40 @@
   "enrich_v": 3,
   "story": "38164d1c9119",
   "story_size": 2
+ },
+ {
+  "id": "5e02656cbb2a",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYdlRiMXVCdnlESTh1QWVLcTNwcXJBYWpMcFlpVDRNVmVIbEk4Q2FhcWF2UlJySF9Ta0lPZTBZRUtWd1lmeW5DaEh3N3V2T2pPN0gtdGJHQWRCckg5TXVkdg?oc=5",
+  "title": "Play Gun Lake Promo Code MLIVE: $500 Back + 250 Bonus Spins",
+  "source": "MLive.com",
+  "via": "Google News: \"invite-only\" credit card OR \"ultra-premium\" card",
+  "source_type": "gnews",
+  "published": "2026-12-31T11:39:00Z",
+  "fetched": "2027-01-01T22:51:20Z",
+  "summary": "",
+  "hint": "premium_cards",
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "A casino promo code offers new players cash back and bonus spins at Gun Lake.",
+  "take_kind": null,
+  "take": null,
+  "why": "A casino promo code offers new players cash back and bonus spins at Gun Lake.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "$500 back",
+   "250 bonus spins"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
  },
  {
   "id": "3ae9ad75f9e2",
@@ -8688,6 +9420,39 @@
   "enrich_v": 3
  },
  {
+  "id": "d204434d78e2",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR1hQYkFCOFAzMUxrbDJWdjJSaVdPNW1hVlhYVUVVYS1iSlprQjVWcmlEOWUyQ2JIejM1SXNZUXJlMFd6aGZNSEh1TTh4MGZCZk9MT1ZMYTdqU1lpdDlPdjNYR0lwZFdDamR2TTA5eEh2dEswemtyaDZFeVllTXpSMnJpZko1TnVidkZpaF9n?oc=5",
+  "title": "The New Starter Home in Westchester County Costs $560,000—and It’s a Condo",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-12-31T11:00:00Z",
+  "fetched": "2027-01-01T22:51:21Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "A Wall Street Journal piece looks at a condo listed as an entry-level home in Westchester County.",
+  "take_kind": null,
+  "take": null,
+  "why": "A Wall Street Journal piece looks at a condo listed as an entry-level home in Westchester County.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "$560,000 price"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
   "id": "2e87070ad130",
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNGduYWZyYmNjUS1tOGRwS1MybUtLWGlUUXBsX01FUDVlcElfS3VOT2Z3ZFJ0RmpIMFRzeVlkNkFFRmRQUmNvYk9kN2o5eTBmOFNHSEhpQlFVbC1obTB2NFVMR2t3eXlvbTFYOEJCbVBOZFNQWG5oaVJSRkt6cy1LNWFWWk92aE1PSmtRNjRLMjktbnd5YmFnTFNldHFBRVlKWUE5ckRIaExSbGdjd2pxNkEybWRzTG9JdHlVcFZmYw?oc=5",
   "title": "Gucci Owner Kering CEO Apologizes for ‘Milked Like Cows’ Remark",
@@ -8959,6 +9724,68 @@
   "take_kind": null,
   "take": null,
   "why": "A WSJ opinion piece argues that bitcoin has failed every test it has faced.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "c776b027015f",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNDRFLXpsX2gwM0FnSkRiUmhrY3p2bnltYkZRcTlBZ1FCSXNYbjNkampZdWZMNlZUc041bE1aX183SGZVb1ZQSWJmeVJ0WjVSZ3NtT1lkbW9xa3JwUUUxM1d1aGRjSG94a3YwWHhzVkpsbXZCOFd2d2JiOWtaVGxoYjdlOWRDaGE5WXJRcjdEc2Z2RV9SYXZV?oc=5",
+  "title": "Why a Remarkably Good Economy Has Only More Room to Run",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-12-31T10:30:00Z",
+  "fetched": "2027-01-01T22:51:21Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "A macro opinion piece argues the strong economy still has room to keep growing.",
+  "take_kind": null,
+  "take": null,
+  "why": "A macro opinion piece argues the strong economy still has room to keep growing.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "78666a103fb4",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYVI1dFNGaUhRbmI4SFk5amFPS3Jpal8ySV9mQ1FKZ3B5ZEdpdDIzekdaWTZwdW9IZVRCOVZfalFKWUYtTG9hVjJHYWc5SlZ6Y1dOZDdTRmRIMGdCcFdnaTZETWN4Qk1FX3pkWW54ZHk1by1JOGVmVy1hTmNHeFN2U3dmb2NDTG12VmwtVWs2MG1GX0dfQ2tWU0hQVVh1dld1MjNWX3piVGxPT3RCSnFuMXZ4ZzEtN0hPT0E4?oc=5",
+  "title": "This Simple Step Can Help You Avoid IRA and 401(k) Catastrophes",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-12-31T10:30:00Z",
+  "fetched": "2027-01-01T22:51:21Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "A personal finance piece offers a simple step to avoid costly retirement account mistakes.",
+  "take_kind": null,
+  "take": null,
+  "why": "A personal finance piece offers a simple step to avoid costly retirement account mistakes.",
   "partner": null,
   "benefit_move": false,
   "benefit_type": null,
@@ -9406,6 +10233,37 @@
   "enrich_v": 3
  },
  {
+  "id": "ff5de03d46cd",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaGZSQm5OWXFUMnFvX1BycnlUSm9NRTU1QlM3R1h0YWFfVGw5Q2FVLVhIUU9EcG5scU9yeVU0czFBQVE3c3dvSGJZZGJwRGF5d0k1YjhLVUQwUTRNUEwtWUJBNTNuYzNqZHZUUV9MSnJCeDRPd0d1YmFPZ0FJSUkxSmc4a2E2MThTY19YRWwyUklNM0lxajBPbkln?oc=5",
+  "title": "North Korean Accused of Scamming Americans Is Arrested",
+  "source": "WSJ",
+  "via": "Google News: site:wsj.com credit card OR luxury OR affluent",
+  "source_type": "gnews",
+  "published": "2026-12-31T09:29:00Z",
+  "fetched": "2027-01-01T22:51:21Z",
+  "summary": "",
+  "hint": null,
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "A North Korean national accused of scamming Americans has been arrested.",
+  "take_kind": null,
+  "take": null,
+  "why": "A North Korean national accused of scamming Americans has been arrested.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
   "id": "ea503f72e806",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTkctUUtiSGZUd3NicVNuUnhybGU2RXRHU2pRblFqdHI0Q0x6SExjUHVxelJIOGFGcnp6MXNOQnNYUFc5dUpNNEtuN19RdWhFcDR2UmczZUw5cDZaNE1MV3lHUm5aRTNGQUt2RGhoaVBqamRwcVI3TXZuMXhXQkNnSzVXSTBvLXB0SjZB?oc=5",
   "title": "Northwest Territories Mortgage Rates",
@@ -9714,6 +10572,41 @@
    "241 material cyber incident reports",
    "First 11 months of 2026"
   ],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "bfa8a03413ae",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVUFxV3N5N3AxZ2Y4NzIzNVFXcWg3eHl5U0laMGxPMXZPNWgxeXZwYWZaQjdpOE1LeXNJZFNHYk5mT3JhQzlLU3F5bUZ5R2Vicm9fQUVvZVkyMHA2UE1lS1RydVRpcUV3b20xTm5odFNhZENkdG9nV2pyS2IyU29acjBnbzVrbWthb1psLUZSU3VlaHg1YllGdmVtZ1M3SV96U3hIMURzMHp4enJVdTNJ?oc=5",
+  "title": "French Gucci Owner's CEO Apologizes for Likening Rich Clients to Cows",
+  "source": "Newswav",
+  "via": "Google News: LVMH OR Hermes OR Kering OR Richemont sales",
+  "source_type": "gnews",
+  "published": "2026-12-31T09:00:00Z",
+  "fetched": "2027-01-01T22:51:20Z",
+  "summary": "",
+  "hint": "luxury",
+  "also": [],
+  "enriched": true,
+  "sections": [
+   "luxury"
+  ],
+  "subcategory": "goods_retail",
+  "companies": [
+   "Kering"
+  ],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "The chief executive of Gucci's parent company apologized after comparing wealthy clients to cows.",
+  "take_kind": "read",
+  "take": "Client-sentiment missteps at top luxury houses can quickly become a brand story for affluent shoppers.",
+  "why": "Client-sentiment missteps at top luxury houses can quickly become a brand story for affluent shoppers.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
   "low_confidence": null,
   "enrich_v": 3
  },
@@ -10295,6 +11188,76 @@
   "enrich_v": 3
  },
  {
+  "id": "4f9fa6c34cc9",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnMlJUNjc3RXVnSGYyaUVLU20ybDZfY0FfUGd4czhqNm80bVJFTTBtc3hLWkRIMlh4T0xuVUViZDNGRkwyRHJtd3R2SGJ5WU5aaFFpS3Z1SlBUV0s0NDJoRTdjTUtmZ1RmckZaeA?oc=5",
+  "title": "5 Reasons to Never Eat at Chipotle",
+  "source": "FinanceBuzz",
+  "via": "Google News: \"Wells Fargo\" credit card",
+  "source_type": "gnews",
+  "published": "2026-12-31T08:00:00Z",
+  "fetched": "2027-01-01T22:51:20Z",
+  "summary": "",
+  "hint": "wells",
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [
+   "Chipotle"
+  ],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "A consumer finance site publishes a listicle arguing against eating at Chipotle.",
+  "take_kind": null,
+  "take": null,
+  "why": "A consumer finance site publishes a listicle arguing against eating at Chipotle.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "5 reasons"
+  ],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "0cce327c77ac",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcmZVRTJZdV96eVRrTGx3RUJGR1l4LWJjcXpyMlVHLVQ2bkRSNmRlbmFDdDRYa29fQzN0RDBvMVRvRWRHeTdWQTRReDVwenJOYlc1SFVhNU1uejRRMUFaTFJ2N3ZTT01DSnhYbjcxUWNkdkJ4bkFKSC1kcWl4ZFZQa190czVZQmhCeTJ6Wng1M3ROeVpYTHc?oc=5",
+  "title": "WFCNP - Wells Fargo & Co. | News",
+  "source": "OTC Markets",
+  "via": "Google News: \"Wells Fargo\" partnership OR \"personal loan\"",
+  "source_type": "gnews",
+  "published": "2026-12-31T08:00:00Z",
+  "fetched": "2027-01-01T22:51:20Z",
+  "summary": "",
+  "hint": "wells",
+  "also": [],
+  "enriched": true,
+  "sections": [
+   "wells"
+  ],
+  "subcategory": null,
+  "companies": [
+   "Wells Fargo"
+  ],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "A stock quote and news feed page for Wells Fargo, with no specific story in the headline.",
+  "take_kind": null,
+  "take": null,
+  "why": "A stock quote and news feed page for Wells Fargo, with no specific story in the headline.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
   "id": "b88dd3236021",
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04Ty0yNkVIbXRPUXpSZmFJd3VPZ1Y3TUtreExnQUk2SWhMSlo4NUNfeEM3blVxTVlEZ1FPSE5MY2xHemtwNlJQZ2c2M09HV1hPZnVZWmVSdkItaElqZmlnV1R1YktQakU4UHJCS3pJa3ZzODN4VlhySGNkZ2Y?oc=5",
   "title": "The Biggest Restaurant Openings of 2026 Around the World",
@@ -10324,6 +11287,43 @@
   "issuer": null,
   "nyc": null,
   "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "5cd499176cbc",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN2FRRlM4anNGX1UydEdtWGFEWmNxVkxxRklEWUc3YjhjV05iRUdiSHR3Nzd3ZXdLZVRaVmkwT0FpUUwxSmM3eE1jY0ZTa2gzRXFvWVQ4Nm1EWjFPa3VrdWxoUURtaHpoX3pBZHJDd3F4OFJjSG9LQnV5NU1tUnd1RUdpRGF2bVFVc0ViZkxiVUdWWGI3Y1JnVzd2eDVmeW1EZnVaRzVzT3JudGVBTEFQX3NWcmRkRjliUnJ1TVJFZl9mY3NpakFEUFF0cHdzQW_SAdQBQVVfeXFMT0tNcVhxN0s0VkMzQWMyMndSbjdTVEI4Nm54SnlKaXdXLV8wUmVoT2piWUFseW81MDFsenhfanRoM2RxZ0pGTWpoVWVsQUdyS29OZzJCb1BQSGd3bDlfX0tXZFd0YWNrcGhqWnlfeXhZczd3Z3hBZ3VlMml1UUE5bGlaaFNKcUJTQ1gzUy1UbmlxeGFzS1Vaa3otdTNJVHY2ZTFkU3hmakRjeElGQXlnNFdVRnpoejRhQ2Y4VUltbVFwRUtZT0c4MkpOVDlCTmYzZTJpcXk?oc=5",
+  "title": "Gucci Controversy: How The Luxury Brand's Parent Kering Lost $421 Million In A Week",
+  "source": "News18",
+  "via": "Google News: LVMH OR Hermes OR Kering OR Richemont sales",
+  "source_type": "gnews",
+  "published": "2026-12-31T07:49:02Z",
+  "fetched": "2027-01-01T22:51:20Z",
+  "summary": "",
+  "hint": "luxury",
+  "also": [],
+  "enriched": true,
+  "sections": [
+   "luxury"
+  ],
+  "subcategory": "goods_retail",
+  "companies": [
+   "Kering"
+  ],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "Kering reportedly lost $421 million in market value in a week after the Gucci controversy.",
+  "take_kind": "read",
+  "take": "The reported sell-off shows how quickly a luxury brand controversy can hit parent-company value.",
+  "why": "The reported sell-off shows how quickly a luxury brand controversy can hit parent-company value.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "$421 million lost in a week"
+  ],
   "low_confidence": null,
   "enrich_v": 3
  },
@@ -11043,8 +12043,8 @@
   "data_points": [],
   "low_confidence": "Social repost of NYT item",
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "bad3e5d7bbb5",
@@ -11365,8 +12365,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "0793aba393ec",
@@ -11553,6 +12553,39 @@
   "take_kind": null,
   "take": null,
   "why": "The Times lists what it considers the best new hotels opening worldwide for 2027.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "dfcaec36e86a",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNUF5Y0pCMHkxeWltbkhFbThUbFZYbHdoUVhiODNpYnRVMHRESGxia0dJUHFROGdlT1lNbWxxd3JyX1lRSDJKWEJHUGkwbUVOTjZyWVM5bm5TM2RjZ1FIUlBxSXpRNnp3Ti1RbnhGdVg3Ny1qaHJmRlh6VFJxY0lPNTRlZmtVX293?oc=5",
+  "title": "What Vikas Khanna wants us to remember",
+  "source": "Caterer Middle East",
+  "via": "Google News: New York restaurant opening chef",
+  "source_type": "gnews",
+  "published": "2026-12-31T05:00:00Z",
+  "fetched": "2027-01-01T22:51:20Z",
+  "summary": "",
+  "hint": "nyc_dining",
+  "also": [],
+  "enriched": true,
+  "sections": [
+   "luxury"
+  ],
+  "subcategory": "dining",
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "Chef Vikas Khanna shares a message about his work in a Caterer Middle East feature.",
+  "take_kind": null,
+  "take": null,
+  "why": "Chef Vikas Khanna shares a message about his work in a Caterer Middle East feature.",
   "partner": null,
   "benefit_move": false,
   "benefit_type": null,
@@ -12461,8 +13494,8 @@
   ],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "8514e49d3ec6",
@@ -12897,6 +13930,42 @@
   "take_kind": null,
   "take": null,
   "why": "Oil prices rose as concerns grew about possible new U.S. strikes.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "ef06591e5a81",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91V1dtUzFRa1hsU3VBUDNXUW1ucGM0d3dtam5XWlI4QUotdHdZNG5xckV5aHAxUEx5QU5tejBiSGE0MkRMS0M0NWFsWVZDQ3ZYS0RLeTBoRkRqdkk4VXhYQmhvR1FXSjY4djRUbXFGdzM5RGFyVVU4alFURTE?oc=5",
+  "title": "Gucci and Kering chiefs apologize as handbag pricing faces complaint",
+  "source": "Azat TV",
+  "via": "Google News: LVMH OR Hermes OR Kering OR Richemont sales",
+  "source_type": "gnews",
+  "published": "2026-12-31T01:30:00Z",
+  "fetched": "2027-01-01T22:51:20Z",
+  "summary": "",
+  "hint": "luxury",
+  "also": [],
+  "enriched": true,
+  "sections": [
+   "luxury"
+  ],
+  "subcategory": "goods_retail",
+  "companies": [
+   "Kering",
+   "Gucci"
+  ],
+  "relevance": 2,
+  "breaking": false,
+  "summary_ai": "Gucci and Kering executives apologized after a complaint was filed over the pricing of certain handbags.",
+  "take_kind": null,
+  "take": null,
+  "why": "Gucci and Kering executives apologized after a complaint was filed over the pricing of certain handbags.",
   "partner": null,
   "benefit_move": false,
   "benefit_type": null,
@@ -13780,6 +14849,40 @@
   "issuer": null,
   "nyc": null,
   "data_points": [],
+  "low_confidence": null,
+  "enrich_v": 3
+ },
+ {
+  "id": "06a9e8ea7f96",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ1ZBUFM3TjE3NDBZM3ZLTXE4UHRET1h3YVpxbVV5WWYycm84ckZxTkJSWnJQLWp5VE1HNUJ2bHNRSUtMbzE2UFFnTWY0MGZONnM0ZUhzcmhlUWx3MFdMY3FHODlhb0ZhVHZEcXZaNExjYzlXZnZvU0ZZOThQZWh2X09KU01fT0VBYzRYbGhwODdKYmJIS3BYajl3aTBzMUMyZG1UQm14T0VnSnh5MFVzMVFHdWtTbldH?oc=5",
+  "title": "List of 4,196 Real Estate SaaS Startups in United States & Market Trends (Dec 2026)",
+  "source": "Tracxn",
+  "via": "Google News: Bilt card OR \"Bilt Rewards\"",
+  "source_type": "gnews",
+  "published": "2026-12-30T23:45:14Z",
+  "fetched": "2027-01-01T22:51:19Z",
+  "summary": "",
+  "hint": "premium_cards",
+  "also": [],
+  "enriched": true,
+  "sections": [],
+  "subcategory": null,
+  "companies": [],
+  "relevance": 1,
+  "breaking": false,
+  "summary_ai": "Tracxn published a directory counting 4,196 US real estate software startups with market trend data as of December 2026.",
+  "take_kind": null,
+  "take": null,
+  "why": "Tracxn published a directory counting 4,196 US real estate software startups with market trend data as of December 2026.",
+  "partner": null,
+  "benefit_move": false,
+  "benefit_type": null,
+  "issuer": null,
+  "nyc": null,
+  "data_points": [
+   "4,196 startups",
+   "Dec 2026"
+  ],
   "low_confidence": null,
   "enrich_v": 3
  },
@@ -15013,8 +16116,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "23c448d66e97",
@@ -15546,8 +16649,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "65039b73773a",
@@ -17327,8 +18430,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "c34d85936fff",
@@ -20127,8 +21230,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "2b147c5df772",
@@ -20756,8 +21859,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "4b1435814475",
@@ -20778,6 +21881,10 @@
    {
     "source": "Lifestyle.INQ",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX1lOc1lnNkExWkhLbExvR2kwRGhySUhSRFZZdnhwZTVZSUwwdDZIaldlMTJLb0xscVVncVhCMTlZY2p3VHoxSU1MZTlNX3A3cU5adUQzbnZCYnRiOW9XT0lxLU1lTnhYRVF5ajVweFJnQ215RXlDVDdGcGkxbVVqWVlFT3JBYkXSAYcBQVVfeXFMUF9ZTnNZZzZBMVpIS2xMb0dpMERocklIUkRWWXZ4cGU1WUlMMHQ2SGpXZTEyS29MbHFVZ3FYQjE5WWNqd1R6MUlNTGU5TV9wN3FOWnVEM252QmJ0YjlvV09JcS1NZU54WEVReWo1cHhSZ0NteUV5Q1Q3RnBpMW1VallZRU9yQWJF?oc=5"
+   },
+   {
+    "source": "Philstar.com",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcXZ1bm53LVYyQ0Q2d3lmbWNYMm1IRmhCRmNsQTNqUzRTbEozaklLbFFYSmViYVBqQXhxZU40eHM2dkxDLWs0ZVpsek02ZDhEUmVNYXpDR1B5bEVfM1NtU2hQdGpYYldERmJ6TXdGcEdGNlUzMURDUGx2WFVsY0lHdE5oX0pFZmlqN1M0VzlDU0dNQmI2bFhKVmJhMExmVG5SZVl0eF9VLUJQYWJNNnBNNUR0YU1nM2Z4XzZvWUZWM0M?oc=5"
    }
   ],
   "enriched": true,
@@ -20802,8 +21909,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "8047148e6bb3",
@@ -21118,8 +22225,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "3c81fd02aaa5",
@@ -21582,8 +22689,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "a4d94471ded9",
@@ -21816,8 +22923,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "54a49d66bd20",
@@ -21919,8 +23026,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "c8c21101856a",
@@ -22595,8 +23702,8 @@
   ],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "5e295ad6eccd",
@@ -23967,8 +25074,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "ea8c5aecf8b7",
@@ -24759,8 +25866,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "f4c9e0a4f87b",
@@ -24830,8 +25937,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "d3a97fcd64f4",
@@ -25166,8 +26273,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "dac33ed6312b",
@@ -26144,8 +27251,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "e7f76fd23735",
@@ -27365,8 +28472,8 @@
   "data_points": [],
   "low_confidence": "Secondhand report of remarks",
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "cbd7b6928d85",
@@ -27570,8 +28677,8 @@
   "data_points": [],
   "low_confidence": "Secondhand report of remarks",
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "9e6ed8fb12ba",
@@ -28162,8 +29269,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "911fa461c528",
@@ -29356,8 +30463,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "a2b6d04288dd",
@@ -29393,7 +30500,9 @@
   "nyc": null,
   "data_points": [],
   "low_confidence": null,
-  "enrich_v": 3
+  "enrich_v": 3,
+  "story": "a2b6d04288dd",
+  "story_size": 2
  },
  {
   "id": "4859b58d8cdf",
@@ -29430,7 +30539,9 @@
   "nyc": null,
   "data_points": [],
   "low_confidence": null,
-  "enrich_v": 3
+  "enrich_v": 3,
+  "story": "a2b6d04288dd",
+  "story_size": 2
  },
  {
   "id": "48c88389542f",
@@ -29467,8 +30578,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "b11c3a55024c",
@@ -30607,8 +31718,8 @@
   "data_points": [],
   "low_confidence": null,
   "enrich_v": 3,
-  "story": "20481cb984b3",
-  "story_size": 38
+  "story": "543fff32f196",
+  "story_size": 36
  },
  {
   "id": "81170e84a994",
@@ -86888,44 +87999,6 @@
   "issuer": null,
   "nyc": null,
   "data_points": [],
-  "low_confidence": null,
-  "enrich_v": 3
- },
- {
-  "id": "dd242c52d379",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSV9aR1B2dGpvbms2WEhZZkpCR0JyZ0xFNXJsODNjcnJvMkdYQi0wdWxhRWJlSi1ocnBab1ZwTVZPSWlUU0VFUy1mUjlCY1BiQUc4czljRXVUcTlaOXhua1FnekNXY1ZSczkyOXBIN08xMmk5emNGaG9OaHY4b1JtY1VLZml2M01kMlZrYjlaUEIwdGtYTW9NSVpGbmQ0d2ZHdnpuTE1yS05BdndCU21BZjFvYw?oc=5",
-  "title": "Discover to Pay $200M Credit Card Product Settlement",
-  "source": "Top Class Actions",
-  "via": "Google News: CFPB credit card OR \"Credit Card Competition Act\" OR interch",
-  "source_type": "gnews",
-  "published": "2026-12-25T22:48:00Z",
-  "fetched": "2026-12-27T00:57:18Z",
-  "summary": "",
-  "hint": "regulatory",
-  "also": [],
-  "enriched": true,
-  "sections": [
-   "regulatory",
-   "premium_cards"
-  ],
-  "subcategory": null,
-  "companies": [
-   "Discover"
-  ],
-  "relevance": 3,
-  "breaking": false,
-  "summary_ai": "Discover agreed to a $200M settlement over a credit card product, pending court approval.",
-  "take_kind": "read",
-  "take": "Watch settlement terms for disclosure or product design requirements that could affect card benefit structures across issuers.",
-  "why": "Watch settlement terms for disclosure or product design requirements that could affect card benefit structures across issuers.",
-  "partner": null,
-  "benefit_move": false,
-  "benefit_type": null,
-  "issuer": null,
-  "nyc": null,
-  "data_points": [
-   "$200M settlement"
-  ],
   "low_confidence": null,
   "enrich_v": 3
  },
