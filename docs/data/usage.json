@@ -1497,10 +1497,10 @@
    }
   },
   "2027-01-01": {
-   "input_tokens": 170524,
-   "output_tokens": 164495,
+   "input_tokens": 237180,
+   "output_tokens": 168324,
    "web_searches": 0,
-   "calls": 38,
+   "calls": 39,
    "by_task": {
     "enrich": {
      "calls": 33,
@@ -1527,6 +1527,13 @@
      "calls": 1,
      "input_tokens": 4650,
      "output_tokens": 1135,
+     "web_searches": 0,
+     "model": "claude-sonnet-5-5"
+    },
+    "digest_friday": {
+     "calls": 1,
+     "input_tokens": 66656,
+     "output_tokens": 3829,
      "web_searches": 0,
      "model": "claude-sonnet-5-5"
     }
