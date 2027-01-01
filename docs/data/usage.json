@@ -1461,22 +1461,22 @@
    }
   },
   "2026-12-31": {
-   "input_tokens": 160623,
-   "output_tokens": 150173,
+   "input_tokens": 225012,
+   "output_tokens": 214792,
    "web_searches": 0,
-   "calls": 37,
+   "calls": 52,
    "by_task": {
     "enrich": {
-     "calls": 33,
-     "input_tokens": 104397,
-     "output_tokens": 136680,
+     "calls": 47,
+     "input_tokens": 150001,
+     "output_tokens": 197224,
      "web_searches": 0,
      "model": "claude-haiku-5-5"
     },
     "cluster": {
-     "calls": 2,
-     "input_tokens": 37672,
-     "output_tokens": 10578,
+     "calls": 3,
+     "input_tokens": 56457,
+     "output_tokens": 14653,
      "web_searches": 0,
      "model": "claude-haiku-5-5"
     },
