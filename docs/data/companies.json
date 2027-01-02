@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:04:11Z",
+ "updated": "2027-01-02T02:41:43Z",
  "companies": [
   {
    "name": "American Express",
@@ -389,24 +389,6 @@
    "has_vet": false
   },
   {
-   "name": "Affirm",
-   "slug": "affirm",
-   "count": 90,
-   "count_30d": 70,
-   "first_seen": "2026-11-19T19:23:28Z",
-   "last_seen": "2027-01-01T16:04:51Z",
-   "sections": {
-    "lending": 82,
-    "partnerships": 6,
-    "luxury": 5,
-    "regulatory": 4
-   },
-   "top_relevance": 5,
-   "latest_summary": "Affirm shares have fallen 12% this year despite 35% revenue growth, with its February holiday report seen as the next test.",
-   "watch_status": "signed",
-   "has_vet": false
-  },
-  {
    "name": "OpenAI",
    "slug": "openai",
    "count": 86,
@@ -459,6 +441,24 @@
    "has_vet": false
   },
   {
+   "name": "Affirm",
+   "slug": "affirm",
+   "count": 90,
+   "count_30d": 68,
+   "first_seen": "2026-11-19T19:23:28Z",
+   "last_seen": "2027-01-01T16:04:51Z",
+   "sections": {
+    "lending": 82,
+    "partnerships": 6,
+    "luxury": 5,
+    "regulatory": 4
+   },
+   "top_relevance": 5,
+   "latest_summary": "Affirm shares have fallen 12% this year despite 35% revenue growth, with its February holiday report seen as the next test.",
+   "watch_status": "signed",
+   "has_vet": false
+  },
+  {
    "name": "JPMorgan Chase",
    "slug": "jpmorgan-chase",
    "count": 105,
@@ -498,7 +498,7 @@
    "name": "IHG",
    "slug": "ihg",
    "count": 86,
-   "count_30d": 62,
+   "count_30d": 61,
    "first_seen": "2026-11-19T18:58:13Z",
    "last_seen": "2026-12-31T17:42:12Z",
    "sections": {
@@ -1251,24 +1251,6 @@
    "has_vet": false
   },
   {
-   "name": "SoFi",
-   "slug": "sofi",
-   "count": 24,
-   "count_30d": 18,
-   "first_seen": "2026-11-22T16:32:15Z",
-   "last_seen": "2026-12-31T08:00:00Z",
-   "sections": {
-    "lending": 11,
-    "regulatory": 5,
-    "community": 4,
-    "partnerships": 3
-   },
-   "top_relevance": 4,
-   "latest_summary": "FinanceBuzz reviews the SoFi Smart Card, covering its credit-building and grocery rewards features.",
-   "watch_status": null,
-   "has_vet": false
-  },
-  {
    "name": "Qantas",
    "slug": "qantas",
    "count": 22,
@@ -1337,6 +1319,24 @@
    "top_relevance": 5,
    "latest_summary": "A comparison of what DragonPass and Priority Pass charge for lounge access.",
    "watch_status": "emerging",
+   "has_vet": false
+  },
+  {
+   "name": "SoFi",
+   "slug": "sofi",
+   "count": 24,
+   "count_30d": 17,
+   "first_seen": "2026-11-22T16:32:15Z",
+   "last_seen": "2026-12-31T08:00:00Z",
+   "sections": {
+    "lending": 11,
+    "regulatory": 5,
+    "community": 4,
+    "partnerships": 3
+   },
+   "top_relevance": 4,
+   "latest_summary": "FinanceBuzz reviews the SoFi Smart Card, covering its credit-building and grocery rewards features.",
+   "watch_status": null,
    "has_vet": false
   },
   {
